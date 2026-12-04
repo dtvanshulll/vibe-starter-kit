@@ -22,3 +22,5 @@
 - Say "it works" without running it
 
 Each stack has its own list in `.claude/skills/vibe-stack/stacks/`. Read the one named in `docs/stack.md`.
+
+Borrowed lists for design, code and safety: [checklist repos](../.claude/skills/vibe-design/checklists.md).

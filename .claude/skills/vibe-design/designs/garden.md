@@ -5,8 +5,8 @@ colors:
   surface: "#FFFFFF"
   text: "#18211B"
   text-quiet: "#4A5A4F"
-  accent: "#1F6B43"
-  on-accent: "#FFFFFF"
+  primary: "#1F6B43"
+  on-primary: "#FFFFFF"
 typography:
   heading:
     fontFamily: Nunito
@@ -26,14 +26,27 @@ spacing:
   md: 16px
   lg: 24px
   xl: 48px
+components:
+  page:
+    backgroundColor: "{colors.background}"
+    textColor: "{colors.text}"
+  card:
+    backgroundColor: "{colors.surface}"
+    textColor: "{colors.text-quiet}"
+    rounded: "{rounded.card}"
+    padding: 24px
+  button-primary:
+    backgroundColor: "{colors.primary}"
+    textColor: "{colors.on-primary}"
+    rounded: "{rounded.control}"
+    padding: 12px
 ---
 
-# Garden
-
-For health, food, learning.
+## Overview
+Garden: for health, food, learning.
 
 ## Colors
-Use the accent only for the main button, links and the current selection. Contrast: text 15.3:1, quiet text 6.8:1, button 6.5:1. Add error and success colors only after checking their contrast.
+Use the primary color only for the main button, links and the current selection. Contrast: text 15.3:1, quiet text 6.8:1, button 6.5:1. Add error and success colors only after checking their contrast.
 
 ## Typography
 Nunito for headings, Nunito Sans for everything else (both on Google Fonts). Two weights: regular and semibold. Keep lines of reading text under about 75 characters.
@@ -41,14 +54,12 @@ Nunito for headings, Nunito Sans for everything else (both on Google Fonts). Two
 ## Layout
 Use the spacing steps above. One main action per screen. Use cards only where they group something.
 
-## Components
-Buttons and inputs share one corner size and height. Every input has a visible label. Focus is clearly outlined in the accent color.
-
-## States
-Design loading, empty, error and success for every screen that fetches or saves.
-
-## Motion
+## Motion & Micro-interaction
 150 to 250 milliseconds, ease-out, only to explain a change. Respect reduced motion.
 
-## Don't
-No extra colors, gradients, glows or emoji icons.
+## Components
+Buttons and inputs share one corner size and height. Every input has a visible label. Focus is clearly outlined in the primary color. Design loading, empty, error and success for every screen that fetches or saves.
+
+## Do's and Don'ts
+- Do keep to the listed colors
+- Don't add gradients, glows or emoji icons

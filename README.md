@@ -25,7 +25,7 @@ npx skills add dtvanshulll/vibe-starter-kit
 | `/vibe-idea` | Makes the idea clear |
 | `/vibe-stack` | Suggests tools for your kind of app |
 | `/vibe-docs` | Writes goal, requirements and other notes |
-| `/vibe-design` | Suggests colors and fonts, writes `DESIGN.md` |
+| `/vibe-design` | Suggests designs from the collections, writes `DESIGN.md` |
 | `/vibe-plan` | Splits the work into small tasks |
 | `/vibe-build` | Builds one task |
 | `/vibe-test` | Proves it works |
@@ -40,7 +40,12 @@ The `/` names work in Claude Code. Elsewhere, ask by name: "use the vibe-setup s
 | Part | Contains |
 |---|---|
 | [Stacks](.claude/skills/vibe-stack/stacks/README.md) | Suggested tools, best repos, folders, do and don't for 12 kinds of app |
-| [Designs](.claude/skills/vibe-design/designs/) | Five ready `DESIGN.md` files, plus [font pairs](.claude/skills/vibe-design/typography.md) |
+| [Design collections](.claude/skills/vibe-design/collections.md) | 134 brand and 67 style `DESIGN.md` files |
+| [DESIGN.md structure](.claude/skills/vibe-design/structure.md) | Google's format, a blank template and [Google's examples](.claude/skills/vibe-design/google-examples/README.md) |
+| [Colors](.claude/skills/vibe-design/palettes.md) | Palette repos with hundreds of schemes, tools and sites |
+| [Design skills](.claude/skills/vibe-design/design-skills.md) | Skills to install, with warnings |
+| [Checklist repos](.claude/skills/vibe-design/checklists.md) | Do and don't lists for design, code and safety |
+| [Starters](.claude/skills/vibe-design/designs/) | A few offline files, plus [font pairs](.claude/skills/vibe-design/typography.md) |
 | [Demo](.claude/skills/vibe-design/assets/demo.html) | Download and open in a browser to compare looks |
 | [Do and don't](rules/do-and-dont.md) | The short list the AI reads every time |
 | [Rules](rules/) | Code, testing, safety, web, design, animation |

@@ -7,11 +7,12 @@ disable-model-invocation: true
 # Choose the look
 
 1. Read `docs/goal.md`. Ask who uses it, where, and two apps or sites they like and why.
-2. Tell the person they can open `assets/demo.html` (next to this file) in a browser to compare looks.
-3. Suggest two looks from `designs/` and say why each fits. Font alternatives are in [typography.md](typography.md).
-4. Suggest one component library that fits `docs/stack.md`, using the [component libraries guide](https://github.com/dtvanshulll/vibe-coding-handbook/blob/main/resources/guides/component-libraries.md).
-5. On a choice, copy that file to `DESIGN.md` in the project root and adjust it. Recheck contrast for any color you change.
-6. Record the component library in `docs/stack.md`.
+2. Suggest **three** design files from [collections.md](collections.md) (by brand or by style) that fit, and say why. Link each so the person can look. For something with no network or no preference, offer the starters in `designs/` or the demo `assets/demo.html`.
+3. Every `DESIGN.md` follows Google's format in [structure.md](structure.md). Use [Google's examples](google-examples/README.md) as the reference for how detailed to be. For a custom look, start from [DESIGN.template.md](DESIGN.template.md). If a picked file uses another structure, convert it.
+4. Colors: [palettes.md](palettes.md). Fonts: [typography.md](typography.md). Components: the [component libraries guide](https://github.com/dtvanshulll/vibe-coding-handbook/blob/main/resources/guides/component-libraries.md).
+5. If a dedicated skill would help, suggest one from [design-skills.md](design-skills.md) and wait for a yes.
+6. On a choice, save it as `DESIGN.md` in the project root. Remove brand names, logos and paid fonts, adjust it to this project, and recheck contrast.
+7. Offer to check it with the command in [structure.md](structure.md), and review screens against [checklists.md](checklists.md).
 
 If there is already a brand or a `DESIGN.md`, keep it and only point out problems.
 

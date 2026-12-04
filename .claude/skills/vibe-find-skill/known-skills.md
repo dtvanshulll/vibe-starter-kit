@@ -18,3 +18,5 @@ Repos and licenses checked on GitHub on 2026-12-05. Not compared side by side.
 | Deep security review | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | MIT |
 | Security specialist tools | [trailofbits/skills](https://github.com/trailofbits/skills) | CC-BY-SA-4.0 |
 | Website speed and quality | [addyosmani/web-quality-skills](https://github.com/addyosmani/web-quality-skills) | MIT |
+
+Design, color and typography skills: [design-skills.md](../vibe-design/design-skills.md).

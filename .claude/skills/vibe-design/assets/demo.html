@@ -30,7 +30,7 @@ textarea{width:100%;height:240px;font:13px/1.5 monospace;padding:12px;background
 <body>
 <main>
 <h1>Pick a look</h1>
-<p class="quiet">Click a name. The sample changes, and so does the text to copy into DESIGN.md.</p>
+<p class="quiet">A few offline starters. Hundreds more are listed in collections.md. Click a name.</p>
 <nav id="picker" aria-label="Looks"></nav>
 <div class="grid">
 <section class="card"><h2>Save a recipe</h2><p class="quiet" id="use"></p><label for="name">Recipe name</label><input id="name" placeholder="Lemon rice"><button class="main" type="button">Save recipe</button> <button type="button">Cancel</button></section>
@@ -49,7 +49,7 @@ function show(look){
   Object.entries(values).forEach(([key,value])=>document.documentElement.style.setProperty(key,value));
   document.getElementById("use").textContent="Good for "+look.use+".";
   document.getElementById("fonts").textContent="Fonts: "+look.fonts[0]+" and "+look.fonts[1]+".";
-  document.getElementById("output").value=["# DESIGN.md: "+look.name,"","background: "+bg,"surface: "+surface,"text: "+text,"text-quiet: "+quiet,"accent: "+accent,"on-accent: "+on,"heading font: "+look.fonts[0],"body font: "+look.fonts[1],"corner size: "+look.radius+"px","spacing: 4, 8, 16, 24, 48px","","Full version: .claude/skills/vibe-design/designs/"+look.id+".md"].join("\n");
+  document.getElementById("output").value=["# DESIGN.md: "+look.name,"","background: "+bg,"surface: "+surface,"text: "+text,"text-quiet: "+quiet,"primary: "+accent,"on-primary: "+on,"heading font: "+look.fonts[0],"body font: "+look.fonts[1],"corner size: "+look.radius+"px","spacing: 4, 8, 16, 24, 48px","","Full version: .claude/skills/vibe-design/designs/"+look.id+".md"].join("\n");
   picker.querySelectorAll("button").forEach(button=>button.setAttribute("aria-pressed",button.dataset.id===look.id));
 }
 looks.forEach(look=>{const button=document.createElement("button");button.type="button";button.textContent=look.name;button.dataset.id=look.id;button.onclick=()=>show(look);picker.append(button)});
