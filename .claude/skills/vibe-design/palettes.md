@@ -1,4 +1,35 @@
-# Colors: where to get them
+# Colors
+
+## Google's references
+
+| Read | For |
+|---|---|
+| [DESIGN.md specification](https://github.com/google-labs-code/design.md/blob/main/docs/spec.md) | How to write colors into your design file |
+| [Material color overview](https://m3.material.io/styles/color/system/overview) | How Google builds a color system |
+| [Material color roles](https://m3.material.io/styles/color/roles) | What each color's job is |
+| [Material Theme Builder](https://material-foundation.github.io/material-theme-builder/) | Make a full theme from a starting color |
+| [web.dev color](https://web.dev/learn/css/color) and [contrast](https://web.dev/articles/color-and-contrast-accessibility) | Color on the web, readably |
+
+## How to write it in DESIGN.md
+
+```yaml
+colors:
+  primary: "#1F5FBF"
+  on-primary: "#FFFFFF"
+  surface: "#FFFFFF"
+  on-surface: "#16191D"
+  outline: "#4D5661"
+  error: "#BA1A1A"
+  on-error: "#FFFFFF"
+```
+
+Name colors by job, not by shade. `on-primary` means "text that sits on primary".
+
+## Collections
+
+- [Color collection](color-collection.md): 373 light and dark schemes with contrast shown
+- [Design file collections](collections.md): colors of well-known sites and styles
+- [Google's examples](google-examples/README.md): complete color systems
 
 ## Repos
 
@@ -29,12 +60,25 @@
 
 [Realtime Colors](https://www.realtimecolors.com) · [Happy Hues](https://www.happyhues.co) · [Color Hunt](https://colorhunt.co) · [Huemint](https://huemint.com) · [UI Colors](https://uicolors.app) · [Radix Colors](https://www.radix-ui.com/colors) · [shadcn themes](https://ui.shadcn.com/create)
 
+## Skills
+
+| Skill | Good for | Install |
+|---|---|---|
+| [color-palette](https://github.com/jezweb/claude-skills) | A full palette from one brand color | `npx skills add jezweb/claude-skills --skill color-palette` |
+| [color-system](https://github.com/Owl-Listener/designer-skills) | Planning color roles | `npx skills add Owl-Listener/designer-skills --skill color-system` |
+| [better-colors](https://github.com/jakubkrehel/skills) | Checking and fixing color use | `npx skills add jakubkrehel/skills --skill better-colors` |
+
+Ask before installing, and read the `SKILL.md` first.
+
 ## Do and don't
 
-- Do pick a background, text, quiet text and one main color first
-- Do check contrast: 4.5 to 1 for normal text
-- Do design dark mode separately if you offer it
-- Don't paste a terminal theme onto an app without checking every pair
-- Don't use color alone to show meaning
+| Do | Don't |
+|---|---|
+| Pick background, text, quiet text and one main color first | Start with eight accents |
+| Check contrast: 4.5 to 1 for normal text | Judge it on your own bright screen |
+| Use the main color for the main action | Paint everything with it |
+| Design dark mode separately if you offer it | Just flip the colors |
+| Add icons or words next to status colors | Use color alone to show meaning |
+| Check every pair after borrowing a theme | Paste a code editor theme onto an app |
 
 *Repos checked on 2026-12-05. Counts are file counts on that day.*

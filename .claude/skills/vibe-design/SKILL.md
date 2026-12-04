@@ -9,7 +9,7 @@ disable-model-invocation: true
 1. Read `docs/goal.md`. Ask who uses it, where, and two apps or sites they like and why.
 2. Suggest **three** design files from [collections.md](collections.md) (by brand or by style) that fit, and say why. Link each so the person can look. For something with no network or no preference, offer the starters in `designs/` or the demo `assets/demo.html`.
 3. Every `DESIGN.md` follows Google's format in [structure.md](structure.md). Use [Google's examples](google-examples/README.md) as the reference for how detailed to be. For a custom look, start from [DESIGN.template.md](DESIGN.template.md). If a picked file uses another structure, convert it.
-4. Colors: [palettes.md](palettes.md). Fonts: [typography.md](typography.md). Components: the [component libraries guide](https://github.com/dtvanshulll/vibe-coding-handbook/blob/main/resources/guides/component-libraries.md).
+4. Colors: [palettes.md](palettes.md) and [color-collection.md](color-collection.md). Fonts: [typography.md](typography.md) and [font-collection.md](font-collection.md). Offer three choices of each, not one, and recheck contrast. Components: the [component libraries guide](https://github.com/dtvanshulll/vibe-coding-handbook/blob/main/resources/guides/component-libraries.md).
 5. If a dedicated skill would help, suggest one from [design-skills.md](design-skills.md) and wait for a yes.
 6. On a choice, save it as `DESIGN.md` in the project root. Remove brand names, logos and paid fonts, adjust it to this project, and recheck contrast.
 7. Offer to check it with the command in [structure.md](structure.md), and review screens against [checklists.md](checklists.md).

@@ -42,10 +42,11 @@ The `/` names work in Claude Code. Elsewhere, ask by name: "use the vibe-setup s
 | [Stacks](.claude/skills/vibe-stack/stacks/README.md) | Suggested tools, best repos, folders, do and don't for 12 kinds of app |
 | [Design collections](.claude/skills/vibe-design/collections.md) | 134 brand and 67 style `DESIGN.md` files |
 | [DESIGN.md structure](.claude/skills/vibe-design/structure.md) | Google's format, a blank template and [Google's examples](.claude/skills/vibe-design/google-examples/README.md) |
-| [Colors](.claude/skills/vibe-design/palettes.md) | Palette repos with hundreds of schemes, tools and sites |
+| [Colors](.claude/skills/vibe-design/palettes.md) | Google's color references, [373 schemes](.claude/skills/vibe-design/color-collection.md), repos, skills, do and don't |
+| [Fonts](.claude/skills/vibe-design/typography.md) | Google's type references, [font collection](.claude/skills/vibe-design/font-collection.md), repos, skills, do and don't |
 | [Design skills](.claude/skills/vibe-design/design-skills.md) | Skills to install, with warnings |
 | [Checklist repos](.claude/skills/vibe-design/checklists.md) | Do and don't lists for design, code and safety |
-| [Starters](.claude/skills/vibe-design/designs/) | A few offline files, plus [font pairs](.claude/skills/vibe-design/typography.md) |
+| [Starters](.claude/skills/vibe-design/designs/) | A few offline design files |
 | [Demo](.claude/skills/vibe-design/assets/demo.html) | Download and open in a browser to compare looks |
 | [Do and don't](rules/do-and-dont.md) | The short list the AI reads every time |
 | [Rules](rules/) | Code, testing, safety, web, design, animation |
