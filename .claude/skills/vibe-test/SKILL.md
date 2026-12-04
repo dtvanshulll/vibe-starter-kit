@@ -1,0 +1,25 @@
+---
+name: vibe-test
+description: Tests what was just built, including empty and wrong input and other users' data, and fixes bugs with a failing test first.
+disable-model-invocation: true
+---
+
+# Stage 5: prove it works
+
+For a new project, build the plan from the matching type in [test plans](https://github.com/dtvanshulll/vibe-coding-handbook/blob/main/resources/guides/test-plans.md) and save it in `docs/testing.md`.
+
+1. Read `docs/testing.md`. Run the project's test command. Paste the real result.
+2. Try: the normal case, empty input, wrong input, very long input, double click, slow or no internet, logged out, and one user reaching another user's data. Skip what can't apply and say so.
+3. For a screen, open it and use it. If you can't, give the person exact steps and wait for what they saw.
+4. For each bug: write how to reproduce it, add a failing test, find the cause, fix it, run all tests again.
+5. Never weaken or delete a test to make it pass.
+
+**Gate:** tests pass, and anything not tested is listed plainly.
+
+## Always
+- Use plain words and explain technical ones.
+- Follow the project's `rules/` folder if it has one.
+- Never claim something works or was tested unless you ran it and saw the result.
+- Ask before installing, deleting, publishing or spending money.
+- Never ask for passwords or secret keys in the chat.
+- When this step is finished, suggest the next one and wait.

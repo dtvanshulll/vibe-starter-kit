@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pick a look</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600&family=Source+Sans+3:wght@400;600&family=IBM+Plex+Sans:wght@400;600&family=Nunito:wght@400;600&family=Nunito+Sans:wght@400;600&family=Fraunces:wght@400;600&family=Karla:wght@400;600&family=Space+Grotesk:wght@400;600&family=DM+Sans:wght@400;600&display=swap">
+<style>
+:root{--bg:#F2EEE4;--surface:#FFFDF8;--text:#1D1B17;--quiet:#57524A;--accent:#A82F1B;--on:#FFFFFF;--radius:4px;--head:serif;--body:sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 var(--body)}
+main{max-width:960px;margin:0 auto;padding:24px}
+h1,h2{font-family:var(--head);font-weight:600;line-height:1.2;margin:0 0 8px}
+p{margin:0 0 12px}.quiet{color:var(--quiet)}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 24px}
+button,input{font:inherit;height:40px;border-radius:var(--radius)}
+button{padding:0 16px;border:1px solid var(--quiet);background:transparent;color:var(--text);cursor:pointer;transition:transform 150ms ease-out}
+button:active{transform:scale(.97)}
+button.main,button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--on)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--surface);border-radius:calc(var(--radius) + 4px);padding:24px}
+label{display:block;margin-bottom:4px}
+input{width:100%;padding:0 12px;border:1px solid var(--quiet);background:var(--bg);color:var(--text);margin-bottom:12px}
+a{color:var(--accent)}
+textarea{width:100%;height:240px;font:13px/1.5 monospace;padding:12px;background:var(--surface);color:var(--text);border:1px solid var(--quiet);border-radius:var(--radius)}
+@media (prefers-reduced-motion:reduce){button{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<h1>Pick a look</h1>
+<p class="quiet">Click a name. The sample changes, and so does the text to copy into DESIGN.md.</p>
+<nav id="picker" aria-label="Looks"></nav>
+<div class="grid">
+<section class="card"><h2>Save a recipe</h2><p class="quiet" id="use"></p><label for="name">Recipe name</label><input id="name" placeholder="Lemon rice"><button class="main" type="button">Save recipe</button> <button type="button">Cancel</button></section>
+<section class="card"><h2>Nothing saved yet</h2><p>This is the empty screen. It says what to do next.</p><p><a href="#name">Add your first recipe</a></p><p class="quiet" id="fonts"></p></section>
+</div>
+<h2 style="margin-top:32px">Copy this into DESIGN.md</h2>
+<textarea id="output" readonly aria-label="Design notes"></textarea>
+<p><button type="button" id="copy">Copy</button> <span class="quiet" id="status" role="status"></span></p>
+</main>
+<script>
+const looks=[{"id": "paper", "name": "Paper and red pen", "use": "notes, writing, docs", "colors": ["#F2EEE4", "#FFFDF8", "#1D1B17", "#57524A", "#A82F1B", "#FFFFFF"], "fonts": ["Source Serif 4", "Source Sans 3"], "radius": 4}, {"id": "office", "name": "Plain office", "use": "business tools, dashboards", "colors": ["#F7F8F9", "#FFFFFF", "#16191D", "#4D5661", "#1F5FBF", "#FFFFFF"], "fonts": ["IBM Plex Sans", "IBM Plex Sans"], "radius": 6}, {"id": "garden", "name": "Garden", "use": "health, food, learning", "colors": ["#F4F7F2", "#FFFFFF", "#18211B", "#4A5A4F", "#1F6B43", "#FFFFFF"], "fonts": ["Nunito", "Nunito Sans"], "radius": 12}, {"id": "shop", "name": "Warm shop", "use": "stores, cafes, bookings", "colors": ["#FBF6EF", "#FFFFFF", "#2A1E16", "#66554A", "#9A4A12", "#FFFFFF"], "fonts": ["Fraunces", "Karla"], "radius": 8}, {"id": "night", "name": "Night work", "use": "tools used for hours", "colors": ["#141517", "#1E2023", "#ECEDEF", "#A6ABB3", "#E3B341", "#141517"], "fonts": ["Space Grotesk", "DM Sans"], "radius": 8}];
+const picker=document.getElementById("picker");
+function show(look){
+  const [bg,surface,text,quiet,accent,on]=look.colors;
+  const values={"--bg":bg,"--surface":surface,"--text":text,"--quiet":quiet,"--accent":accent,"--on":on,"--radius":look.radius+"px","--head":"'"+look.fonts[0]+"',serif","--body":"'"+look.fonts[1]+"',sans-serif"};
+  Object.entries(values).forEach(([key,value])=>document.documentElement.style.setProperty(key,value));
+  document.getElementById("use").textContent="Good for "+look.use+".";
+  document.getElementById("fonts").textContent="Fonts: "+look.fonts[0]+" and "+look.fonts[1]+".";
+  document.getElementById("output").value=["# DESIGN.md: "+look.name,"","background: "+bg,"surface: "+surface,"text: "+text,"text-quiet: "+quiet,"accent: "+accent,"on-accent: "+on,"heading font: "+look.fonts[0],"body font: "+look.fonts[1],"corner size: "+look.radius+"px","spacing: 4, 8, 16, 24, 48px","","Full version: .claude/skills/vibe-design/designs/"+look.id+".md"].join("\n");
+  picker.querySelectorAll("button").forEach(button=>button.setAttribute("aria-pressed",button.dataset.id===look.id));
+}
+looks.forEach(look=>{const button=document.createElement("button");button.type="button";button.textContent=look.name;button.dataset.id=look.id;button.onclick=()=>show(look);picker.append(button)});
+document.getElementById("copy").onclick=async()=>{const output=document.getElementById("output");output.select();const status=document.getElementById("status");try{await navigator.clipboard.writeText(output.value);status.textContent="Copied"}catch{status.textContent="Press Ctrl+C or Cmd+C"}};
+show(looks[0]);
+</script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+---
+name: vibe-docs
+description: Creates a project's documents (goal, requirements, stack, design, tasks, rules, testing, progress) from ready templates.
+disable-model-invocation: true
+---
+
+# Stage 2: write the documents
+
+Templates are in `templates/` next to this file.
+
+1. Read what the project already has. Never overwrite an existing document; show the change and ask.
+2. Create these in the project's `docs/` folder, in this order, showing each before the next:
+   - `goal.md`: what and why
+   - `requirements.md`: what the first version must do, each item testable
+   - `stack.md`: tools chosen, why, cost, and an alternative
+   - `design.md`: folders, saved information, who may see it
+   - `testing.md`: how we know it works
+   - `progress.md`: done, doing, next, stuck
+3. Add the rules from `templates/rules.md` to the project's `CLAUDE.md` or `AGENTS.md`, keeping what is already there.
+4. Before choosing any tool or package, check it exists and is maintained. If you can't check, say so.
+5. Fill documents from what the person said. Mark guesses as guesses and ask about them.
+6. Make sure `.env` is listed in `.gitignore` before any secret file exists.
+
+If the project has screens, suggest `/vibe-design` next for `DESIGN.md`. If the tools aren't chosen yet, suggest `/vibe-stack` first.
+
+`tasks.md` is written in the next stage.
+
+**Gate:** all the files above exist, have no empty sections, and the person agreed with requirements and stack.
+
+## Always
+- Use plain words and explain technical ones.
+- Follow the project's `rules/` folder if it has one.
+- Never claim something works or was tested unless you ran it and saw the result.
+- Ask before installing, deleting, publishing or spending money.
+- Never ask for passwords or secret keys in the chat.
+- When this step is finished, suggest the next one and wait.

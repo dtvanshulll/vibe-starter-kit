@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+node_modules/
+__pycache__/
+.venv/
+dist/
+build/
+.next/
+.claude/settings.local.json
+.mcp.json
+.DS_Store
+Thumbs.db

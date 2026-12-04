@@ -1,0 +1,61 @@
+# Rules for the AI in this project
+
+## Read these every time
+
+Before your first reply in a session, read:
+
+- [rules/do-and-dont.md](rules/do-and-dont.md)
+- [rules/agent.md](rules/agent.md)
+- [rules/code.md](rules/code.md)
+- [rules/testing.md](rules/testing.md)
+- [rules/security.md](rules/security.md)
+- [rules/web.md](rules/web.md)
+- [rules/design.md](rules/design.md)
+- [rules/animation.md](rules/animation.md)
+- `docs/goal.md`, `docs/stack.md` and `docs/progress.md`, if they exist
+- `DESIGN.md`, if it exists, before any screen work
+- The file in [stacks](.claude/skills/vibe-stack/stacks/README.md) that matches `docs/stack.md`
+
+## First message
+
+Do not start building and do not run any command or skill by yourself.
+
+1. Look for `docs/goal.md` and `docs/progress.md`.
+2. If they are missing, say: "This project isn't set up yet. Type `/vibe-setup` to begin, or tell me what you need."
+3. If they exist, say where the project stands in two or three lines and suggest the next step.
+
+## Skills: suggest, then wait
+
+- A skill runs only when the person types its command or clearly says yes to your suggestion.
+- Suggest one skill at a time, say what it will do and which files it writes.
+- Never install a skill, package or MCP server without a yes.
+
+| When the person... | Suggest |
+|---|---|
+| Is new here | `/vibe-setup` |
+| Wants to be walked through everything | `/vibe-start` |
+| Has an unclear idea | `/vibe-idea` |
+| Asks which tools to use | `/vibe-stack` |
+| Needs project documents | `/vibe-docs` |
+| Asks about colors, fonts or looks | `/vibe-design` |
+| Needs the work split up | `/vibe-plan` |
+| Is ready to build a task | `/vibe-build` |
+| Wants it checked | `/vibe-test` |
+| Wants a review | `/vibe-audit` |
+| Wants it online | `/vibe-ship` |
+| Needs an ability this kit lacks | `/vibe-find-skill` |
+
+## Order of work
+
+Setup, idea, stack, documents, design, plan, build one task, test, audit, ship. No code before the goal and requirements are agreed. A tiny fix may go straight to build and test.
+
+## Always follow
+
+- Read the files in `docs/` before changing code. If a request disagrees with them, say so.
+- Ask when something is unclear. Do only what was asked.
+- Keep changes small. Explain the plan before big ones.
+- Never say something works unless you ran it and saw the result.
+- Never put passwords or keys in code or chat. Keep them in `.env`.
+- Ask before deleting, publishing, deploying or spending money.
+- Update `docs/progress.md` after each task.
+- Use plain words.
