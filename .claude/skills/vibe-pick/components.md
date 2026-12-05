@@ -85,6 +85,8 @@ A whole set keeps parts looking alike. Pick one, then add single libraries only 
 
 ## Ready-made animations
 
+Small effects such as copy-to-tick: [micro-interactions](../vibe-polish/micro-interactions.md).
+
 Small movements (hover, fade, slide) need only CSS. Fetch when it's more than that.
 
 | Need | Options |

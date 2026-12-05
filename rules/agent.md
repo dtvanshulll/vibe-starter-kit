@@ -28,6 +28,9 @@ The person wants an AI that handles the details. **Decide these yourself**, then
 
 Use plain words. Log failures and refusals too. Never put passwords, keys or real people's details in it.
 
+## Use what exists first
+Before building anything (a component, effect, check, skill or tool), look for one that already exists: built in, in the project, then a maintained library or skill. Build only what is missing, and say what you looked at.
+
 ## Spend less
 - **Fetch ready parts instead of writing them:** components, icons, animations. See [libraries by part](../.claude/skills/vibe-pick/components.md). One yes covers the whole install list
 - Helper agents that build or review cost extra: start one only after a yes. Reading a web page through the tool's own page reader is fine

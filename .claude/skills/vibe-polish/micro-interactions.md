@@ -1,30 +1,30 @@
 # Micro-interactions
 
-The small answer a screen gives to what you just did: a **Copy** button turning into a tick that says **Copied**, a button sinking when pressed, a switch sliding. Also called *micro-animations* when they move.
+The small answer to an action: Copy turning into a tick, a button sinking when pressed, a switch sliding. **Don't write these from scratch, and don't keep a list of them here.** Fetch from the sources below.
 
-**Try them:** [micro-interactions.html](assets/micro-interactions.html).
+## Fetch the effect
+[transitions.dev](https://github.com/Jakubantalik/transitions.dev) has ready CSS for icon swap (copy to tick), success check, checkbox, toggle, toast, tooltip, error shake, skeleton and many more, with no framework needed ([see them](https://transitions.dev)).
 
-## Which one
-Add them where a person might wonder "did that work?". General guidance; not every site needs all.
+```bash
+npx transitions-dev@0.3.0 list
+npx transitions-dev@0.3.0 add icon-swap
+```
 
-| You do | The screen answers | Lasts |
+It saves a note with the code into `transitions/`. The free ones may be used in your projects; the license forbids republishing the collection, so fetch per project. Some effects are paid. Keep the credit comment in the code.
+
+## Get a skill that knows the rest
+Install only after a yes. Installed skills may start by themselves.
+
+| Skill | Good for | Add |
 |---|---|---|
-| Point at something clickable | Slight color or lift | While pointing |
-| Press it | Sinks a little | 100 to 150 ms |
-| **Copy** | Icon becomes a tick, words say "Copied", then back | About 2 s |
-| Save or send | Spinner, button keeps its width, then tick | Until done, tick 1.5 s |
-| Delete | Row leaves, toast offers Undo | Toast 5 s or more |
-| Flip a switch or checkbox | Slides or ticks at once | 120 ms |
-| Type something wrong | Message under the field, field outlined | Until fixed |
-| Add to a list | New row fades in, briefly highlighted | About 1 s |
+| [transitions.dev](https://github.com/Jakubantalik/transitions.dev) | Picking and applying the right effect | `npx skills add Jakubantalik/transitions.dev` |
+| [emilkowalski/skills](https://github.com/emilkowalski/skills) (MIT) | "What is this effect called?", where to animate and where not, reviews | `npx skills@latest add emilkowalski/skills` |
+| [make-interfaces-feel-better](https://github.com/jakubkrehel/make-interfaces-feel-better) (MIT) | Hover, press, icon states, small details | See its page |
 
-## Rules of thumb
-- **Show success only after it really happened.** If copying or saving fails, say so
-- Say it in words or an icon too, not by color or movement alone, and announce it to screen readers (`aria-live`)
-- Phones have no hover: nothing may depend on it
-- Timings come from the `motion` values in `DESIGN.md`; honor reduced motion
-- Same action, same answer, on every screen. One shared component each
-- Animate `transform` and `opacity`; never `transition: all`
+React, Vue or Svelte: your component library already has most states. More sources: [libraries by part](../vibe-pick/components.md).
 
-## Ready-made
-Plain CSS and a few lines of script cover most of these. For more: [libraries by part](../vibe-pick/components.md), under "Ready-made animations".
+## Two checks that stay
+- Show success only after it really happened
+- Timings follow `DESIGN.md`, and reduced motion is honored
+
+*Checked 2026-12-05: one `add icon-swap` fetch worked; the skills were read, not installed.*
