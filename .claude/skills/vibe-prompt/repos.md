@@ -12,6 +12,6 @@
 | [anthropics/prompt-eng-interactive-tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial) | Practice lessons | none stated | Reading |
 | [f/prompts.chat](https://github.com/f/prompts.chat) | Big collection of ready prompts | check license | Quality varies |
 
-`/vibe-prompt` covers the simple case with nothing to install. Ask before installing any of these.
+`/vibe-prompt`, `/vibe-plan`, `/vibe-build` and `/vibe-test` already include five Superpowers skills, so nothing needs installing. Installing the whole Superpowers plugin as well makes its skills start on their own. Ask before installing any of these.
 
-*Repos checked on 2026-12-05; none was installed or tested here.*
+*Repos checked on 2026-12-05; apart from the copied Superpowers files, none was installed or tested here.*

@@ -1,26 +1,27 @@
 ---
 name: vibe-prompt
-description: Turns a short or vague request such as 'make me an invoice app' into a clear brief by asking a few simple questions, and waits for approval before any building.
+description: Turns a short or vague request such as 'make me an invoice app' into a clear brief by finding out what the person really wants, and waits for approval before any building.
 disable-model-invocation: true
 ---
 
 # Short message in, clear plan out
 
-1. Take the person's message as it is. Read `docs/` and the code first so you don't ask what is already answered.
-2. Say back in one sentence what you think they want.
-3. Ask **only** questions whose answer changes what gets built. Usually 3 to 6, **one at a time**, each with two to four choices and your suggestion. Typical ones:
-   - Who uses it, and on what (computer, phone, both)?
-   - What is the one job it must do first?
-   - What information is saved, and who may see it?
-   - Money involved?
-   - Must it work without internet?
-   - What is not needed now?
-4. "I don't know" is fine: choose a sensible default and list it under guesses.
-5. Write the brief using [brief-template.md](brief-template.md), short and in their words. Don't add features they didn't ask for; offer them separately as "could add later".
-6. Show it and ask: "Is this right?" Change until yes. Only then save it as `docs/brief.md`.
-7. Suggest `/vibe-stack` and wait. Don't start building.
+Read [superpowers-brainstorming.md](superpowers-brainstorming.md) and follow how it talks with the person: look first, move the work forward, ask only what changes the result, one question at a time, lay out two or three approaches, and build nothing before approval. It is from [Superpowers](https://github.com/obra/superpowers) by Jesse Vincent, version 7.0.2, copied unchanged under the [MIT license](superpowers-LICENSE.txt).
 
-For a small request (a fix or one button), skip the file: restate it in two lines, ask at most one question, wait for a yes.
+**Where this kit differs, the kit wins:**
+- Nothing starts another skill or command by itself. Where the file says to invoke one, suggest the matching `/vibe-` command and wait
+- Save in this project's `docs/` folder, not `docs/superpowers/`
+- Use plain words
+- Supporting files it mentions that aren't in this folder were not copied
+- Starting helper agents costs extra; do it only if the person asks
+- The written design is `docs/brief.md`, shaped like [brief-template.md](brief-template.md), with an **Approaches** part
+- Skip its visual companion. To show looks or pieces, use `/vibe-design` and the [interface preview](../vibe-polish/assets/preview.html)
+- For the builder check, reread the brief yourself as the builder, unless the person wants a helper agent ([prompt](builder-check-prompt.md))
+- Don't add features they didn't ask for; offer them as "could add later"
+
+**Gate:** the person approved `docs/brief.md`. Then suggest `/vibe-stack` and wait.
+
+For a quick, clear request (a fix or one button), don't make a ceremony of it: say what you'll do and do it once they agree.
 
 Other tools for this: [repos.md](repos.md).
 

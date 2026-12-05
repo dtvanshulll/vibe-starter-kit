@@ -22,7 +22,7 @@ npx skills add dtvanshulll/vibe-starter-kit
 |---|---|
 | `/vibe-setup` | Asks about you and your project, suggests what you need |
 | `/vibe-start` | Walks the whole chain, asking before each step |
-| `/vibe-prompt` | Turns a short message into a clear brief by asking questions |
+| `/vibe-prompt` | Finds out what you really want from a short message, using the Superpowers brainstorming skill |
 | `/vibe-idea` | Makes the idea clear |
 | `/vibe-stack` | Suggests tools for your kind of app |
 | `/vibe-docs` | Writes goal, requirements and other notes |
@@ -72,6 +72,10 @@ The `/` names work in Claude Code. Elsewhere, ask by name: "use the vibe-setup s
 > Skills and rules are instructions your AI will follow. Read them before you use them.
 
 Learn the why in the [Vibe Coding Handbook](https://github.com/dtvanshulll/vibe-coding-handbook).
+
+## Credits
+
+`/vibe-prompt`, `/vibe-plan`, `/vibe-build` and `/vibe-test` include skills from [Superpowers](https://github.com/obra/superpowers) by Jesse Vincent (MIT), copied unchanged. The license sits beside each copy.
 
 ## License
 

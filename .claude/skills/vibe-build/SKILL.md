@@ -15,6 +15,21 @@ disable-model-invocation: true
 7. Save with one commit and a clear message, if the person uses Git and allows it.
 8. Tick the task and update `docs/progress.md`.
 
+## Test first, and debugging
+
+- For logic, follow [superpowers-test-driven-development.md](superpowers-test-driven-development.md): failing test, then code ([good tests](writing-good-tests.md))
+- When something breaks, follow [superpowers-systematic-debugging.md](superpowers-systematic-debugging.md): find the cause before fixing
+
+Both are from [Superpowers](https://github.com/obra/superpowers) by Jesse Vincent, version 7.0.2, copied unchanged under the [MIT license](superpowers-LICENSE.txt).
+
+**Where this kit differs, the kit wins:**
+- Nothing starts another skill or command by itself. Where the file says to invoke one, suggest the matching `/vibe-` command and wait
+- Save in this project's `docs/` folder, not `docs/superpowers/`
+- Use plain words
+- Supporting files it mentions that aren't in this folder were not copied
+- Starting helper agents costs extra; do it only if the person asks
+- Where it says to delete code written before its test, ask the person first
+
 **Gate:** the task's "done when" is shown to be true. Then suggest `/vibe-test`.
 
 ## While building screens

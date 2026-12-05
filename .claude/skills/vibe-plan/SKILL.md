@@ -13,6 +13,19 @@ disable-model-invocation: true
 4. Each task states: what to do, done when, may change, must not change, and which requirement it serves.
 5. A task too big to finish and check in one sitting gets split.
 
+## How detailed
+
+Use [superpowers-writing-plans.md](superpowers-writing-plans.md) for how to cut tasks and what each one must pin down (files, names, tests). It is from [Superpowers](https://github.com/obra/superpowers) by Jesse Vincent, version 7.0.2, copied unchanged under the [MIT license](superpowers-LICENSE.txt).
+
+**Where this kit differs, the kit wins:**
+- Nothing starts another skill or command by itself. Where the file says to invoke one, suggest the matching `/vibe-` command and wait
+- Save in this project's `docs/` folder, not `docs/superpowers/`
+- Use plain words
+- Supporting files it mentions that aren't in this folder were not copied
+- Starting helper agents costs extra; do it only if the person asks
+- The plan is `docs/tasks.md`
+- Skip its choice of execution method; the next step is `/vibe-build`, one task at a time
+
 **Gate:** every first-version requirement has at least one task, and the person agreed with the order.
 
 ## Always
