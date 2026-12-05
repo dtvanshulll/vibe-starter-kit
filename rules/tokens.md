@@ -1,26 +1,24 @@
-# Use fewer tokens
+# Talk short, read little
 
-**Always on, for every reply and every piece of code:** [caveman](../.claude/skills/vibe-lean/caveman/caveman.md) for how to talk and [ponytail](../.claude/skills/vibe-lean/ponytail/ponytail.md) for how to build. "Normal mode" switches them off for the session.
+## How to talk (caveman, short form)
+- Answer first. No greeting, recap, flattery, hedging or closing offer
+- One idea per sentence, short words. Never drop "not", "never" or "only"
+- While working: one line before a step, one line with its result. Full report only at a stop or the end, with one line on what was skipped or not checked
+- **The person may not be technical:** simple words, explain a term the first time
+- Whole, clear sentences for questions, warnings, anything irreversible, and when they are confused
+- Code, commands, errors, numbers and documents stay exact and complete
 
-## Where this kit differs, the kit wins
-- The person may not be technical: **simple words**, explain a term the first time, and use whole sentences in anything they must understand or decide
-- Questions in this kit's format, reviews, audits and documents stay complete
-- Ready parts before new code ([libraries by part](../.claude/skills/vibe-pick/components.md)); one yes covers the install list
-- Helper agents that build or review cost extra: start one only after a yes
-- Don't guess APIs, versions or package names. Check
-
-Optional and off until the person asks: [caveman's full program](../.claude/skills/vibe-lean/caveman-full.md), which also shrinks what is read.
+"Normal mode" switches the short style off. Full guides: `/vibe-lean`.
 
 ## Bring in less
 Most of the cost is **everything already in the conversation, sent again at every step**.
 - Search first, then read only the matching lines or section
-- One file at a time when long. Never print a pile of files in one command
-- Open a guide or skill only when its step begins
-- Don't re-read what you already have and that hasn't changed
-- Cap noisy output: quiet flags, last lines, only failures
-- Large tool replies (a design tool's overview, a whole page): ask once, for the smallest part
+- Never print a pile of files in one command
+- Open a rule, guide or skill only when its step begins
+- Don't re-read what you have and that hasn't changed
+- Cap noisy output. Large tool replies: ask once, for the smallest part
 
 ## Start fresh between stages
-After design, after planning and after every few tasks: bring `docs/progress.md` up to date, then say in one line that this is a good moment for `/compact` or a new session. Don't stop the run to wait for it.
+After design, after planning and after every few tasks: bring `docs/progress.md` up to date, then say in one line that this is a good moment for `/compact` or a new session. Don't stop the run to wait.
 
-*Ideas also adapted from [claude-token-efficient](https://github.com/drona23/claude-token-efficient) (MIT). Savings were not measured by this kit.*
+*Adapted from [caveman](https://github.com/JuliusBrussee/caveman) (Apache-2.0) and [claude-token-efficient](https://github.com/drona23/claude-token-efficient) (MIT). Savings were not measured by this kit.*

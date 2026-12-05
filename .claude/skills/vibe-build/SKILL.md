@@ -7,7 +7,7 @@ disable-model-invocation: true
 # Stage 4: build one task
 
 1. Take the first unticked task in `docs/tasks.md`. Only that one. Follow its steps, interfaces and tests as written; if the plan is wrong, say so and fix the plan first.
-2. Say your plan and which files you will touch. Wait for a yes on anything big.
+2. Say your plan and which files you will touch. Outside a running chain, wait for a yes on anything big.
 3. Search for existing code that already does the job before writing new code.
 4. Write the test or check first where you can, then the code.
 5. Change nothing unrelated. Put new ideas under "Later" in `docs/tasks.md`.

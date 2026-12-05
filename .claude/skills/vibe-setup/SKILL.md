@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # Setup
 
-Ask one question at a time, with choices where possible:
+Ask only what the documents don't already answer, **together in one message**, each with choices and your suggestion:
 
 1. Have you built software before? (never / a little / a lot)
 2. What are you making, in one sentence?
@@ -20,7 +20,7 @@ Then:
 
 1. Check what is installed (Git, Node.js, Python) by running their version commands. Report what is missing; don't install it.
 2. Suggest a stack using `../vibe-stack/stacks/`.
-3. Offer MCP servers from `.mcp.json.example` only where they help this project. Explain what each can access. On a yes, copy the chosen entries into `.mcp.json`, which Git ignores.
+3. Don't offer testing or browser helpers now; that comes at testing. Offer other MCP servers from `.mcp.json.example` only where the project needs one now. Explain what each can access. On a yes, copy the chosen entries into `.mcp.json`, which Git ignores.
 4. Offer extra skills only if there is a real gap.
 5. Make sure `.gitignore` contains `.env` before any secret file exists.
 6. Write the answers to `docs/progress.md`.

@@ -33,6 +33,16 @@ Other AI tools and self-hosted Penpot: see the help page.
 
 **Keys:** signing in this way needs no key. Penpot also offers an address with a key in it (`?userToken=...`). Treat that like a password: never paste it in the chat or save it in a file that goes to Git.
 
+## How to work with its tools
+Drawing is done by sending small pieces of code to Penpot. Do it carefully:
+1. Call the server's **overview** tool **once** per session, before anything else. It is long; don't call it again
+2. Look up only the types you need with its API lookup tool. Don't guess method names
+3. Keep helper functions and shape IDs in `storage`, so later calls stay short
+4. **One small part per call** (a header, one row, one dialog). Don't draw a whole screen in one go
+5. Layout changes apply a moment later: read back in the next call, and don't return what you also log
+6. Check with **one** picture export per finished screen
+7. **After a timeout**, don't resend the drawing: part of it may exist. Make one tiny read. If that works, check what is there and continue in smaller parts. If it fails too, the connection is gone: ask the person to bring the Penpot tab forward and reconnect, record where you stopped, and carry on with other work
+
 ## Draw the screens
 1. List the main screens from `docs/requirements.md` and agree which to draw. Start with **one**.
 2. Add the colors, fonts, sizes, spacing and corner shapes from `docs/design/DESIGN.md` to the Penpot file as shared styles, then use only those.

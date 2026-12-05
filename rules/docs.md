@@ -15,4 +15,4 @@ The documents are the project's memory. Chat is forgotten; files are not.
 - All documents live in `docs/`. One `DESIGN.md` only: `docs/design/DESIGN.md` is the look; `docs/architecture.md` is how it is built
 
 ## Every AI tool follows these
-These rules, and all of `rules/` (including [thinking.md](thinking.md), first written as a `CLAUDE.md`), apply to **whatever agent works here**: Claude, Codex, Cursor, Gemini, Copilot or another. The file name the tool reads doesn't change the rules. `AGENTS.md` is the shared one and `CLAUDE.md` points to it. If your tool reads a different file, make that file point to `AGENTS.md`.
+These rules, and all of `rules/` (including [work.md](work.md), partly first written as a `CLAUDE.md`), apply to **whatever agent works here**: Claude, Codex, Cursor, Gemini, Copilot or another. The file name the tool reads doesn't change the rules. `AGENTS.md` is the shared one and `CLAUDE.md` points to it. If your tool reads a different file, make that file point to `AGENTS.md`.

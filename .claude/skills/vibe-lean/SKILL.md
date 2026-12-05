@@ -24,7 +24,7 @@ Ask what they want, or take it from their words. Open **only** that guide.
 | Move data or change formats | [migration](caveman/migration.md) |
 | Only check that it's done | [verify-and-stop](caveman/verify-and-stop.md) |
 
-**Always on, without this command:** the caveman and ponytail guides, through the [token rules](../../../rules/tokens.md). "Normal mode" ends them for the session.
+**Always on, without this command:** short forms of caveman ([talk rules](../../../rules/tokens.md)) and ponytail ([work rules](../../../rules/work.md)). "Normal mode" ends the short talk for the session.
 
 ## Where this kit differs, the kit wins
 - Plain, simple words for the person, whatever the guide says
