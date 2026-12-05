@@ -32,6 +32,8 @@ A screen can follow every color rule and still look machine-made: everything spr
 
 Don't hide the main action in a menu. Don't use a menu for a single item. Don't use a dropdown for two choices.
 
+Libraries for each of these: [by part](../vibe-pick/components.md).
+
 ## Icons
 - Navigation, search, add, menus and row actions get an icon from the app's one set ([icons](../vibe-design/icons.md))
 - Icon **with words** for anything unfamiliar. Icon alone only for well-known ones (search, close, ⋮), with a tooltip and a name for screen readers

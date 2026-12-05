@@ -31,6 +31,9 @@ Don't add a library for something a few lines of code or the platform already do
 
 **Gate:** every first-version requirement has an agreed choice or "nothing extra" in `docs/stack.md`. Then suggest `/vibe-plan`.
 
+## Screen parts
+For every part the screens need (dropdown, menu, date, table, dialog, toast, chart and so on), use [components.md](components.md). List them in one table with your pick and an alternative.
+
 ## Always
 - Use plain words and explain technical ones.
 - Follow the project's `rules/` folder if it has one.

@@ -1,5 +1,7 @@
 # What do you need?
 
+For a screen part such as a dropdown, date picker, table or toast, see [libraries for each part](components.md).
+
 Open a section. Each has ready libraries (**repos**) and, where a good one turned up, **skills** that teach your AI to use them.
 
 <details>
