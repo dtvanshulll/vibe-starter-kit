@@ -20,3 +20,5 @@ Repos and licenses checked on GitHub on 2026-12-05. Not compared side by side.
 | Website speed and quality | [addyosmani/web-quality-skills](https://github.com/addyosmani/web-quality-skills) | MIT |
 
 Design, color and typography skills: [design-skills.md](../vibe-design/design-skills.md).
+
+Repos and skills sorted by need: [vibe-pick](../vibe-pick/by-need.md).

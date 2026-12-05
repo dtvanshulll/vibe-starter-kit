@@ -47,3 +47,5 @@ Code signing certificates can cost money.
 ---
 
 *Repo health (exists, not archived, license, last update) checked on GitHub on 2026-12-05. This is not a code or security audit of those repos, and the setup commands were not run. Check current official docs.*
+
+More: [desktop repos and skills](../../vibe-pick/desktop.md).

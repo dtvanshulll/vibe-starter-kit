@@ -28,6 +28,8 @@ This is a first look, not a professional security test. Say that in the report.
 
 **Gate:** no "must fix" finding is open.
 
+Scanners and safety skills: [quality.md](../vibe-pick/quality.md).
+
 ## Always
 - Use plain words and explain technical ones.
 - Follow the project's `rules/` folder if it has one.

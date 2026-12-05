@@ -22,6 +22,8 @@ Also offer the checks in [modern-code.md](modern-code.md) and report what they f
 ## Unfinished screens
 Check screens against [the interface rules](../vibe-polish/ui-rules.md). If pieces are missing, suggest `/vibe-polish`.
 
+Testing tools and skills: [quality.md](../vibe-pick/quality.md).
+
 ## Always
 - Use plain words and explain technical ones.
 - Follow the project's `rules/` folder if it has one.

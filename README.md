@@ -34,6 +34,7 @@ npx skills add dtvanshulll/vibe-starter-kit
 | `/vibe-test` | Proves it works |
 | `/vibe-audit` | Finds problems without changing code |
 | `/vibe-ship` | Puts it online |
+| `/vibe-pick` | Suggests repos and skills for what you need |
 | `/vibe-find-skill` | Finds or builds an extra skill |
 
 The `/` names work in Claude Code. Elsewhere, ask by name: "use the vibe-setup skill".
@@ -43,6 +44,10 @@ The `/` names work in Claude Code. Elsewhere, ask by name: "use the vibe-setup s
 | Part | Contains |
 |---|---|
 | [Stacks](.claude/skills/vibe-stack/stacks/README.md) | Suggested tools, best repos, folders, do and don't for 12 kinds of app |
+| [By need](.claude/skills/vibe-pick/by-need.md) | Repos and skills for forms, charts, payments, PDF, QR codes and more |
+| [Desktop](.claude/skills/vibe-pick/desktop.md) | Repos and skills for desktop apps |
+| [Testing and safety](.claude/skills/vibe-pick/quality.md) | Test tools, scanners and review skills |
+| [Framework skills](.claude/skills/vibe-pick/frameworks.md) | React, FastAPI, Expo, Python, plus big lists |
 | [Interface rules](.claude/skills/vibe-polish/ui-rules.md) | Which toast, loader, tooltip and words to use |
 | [Pieces and repos](.claude/skills/vibe-polish/patterns.md) | Libraries for each, plus a [preview page](.claude/skills/vibe-polish/assets/preview.html) to download and open |
 | [Icons](.claude/skills/vibe-design/icons.md) | Where to fetch real icons |
