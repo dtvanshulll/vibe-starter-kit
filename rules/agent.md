@@ -8,6 +8,7 @@
 - After two failed fixes, stop guessing: reproduce, read the error, find the cause.
 
 ## Spend less
+- Helper agents that build or review cost extra: start one only after a yes. Reading a web page through the tool's own page reader is fine
 - Read a file before writing it. Don't re-read one that hasn't changed
 - Search first; open only the files you need, and skip very large ones unless required
 - Don't guess APIs, versions, flags or package names. Check

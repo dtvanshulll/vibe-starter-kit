@@ -32,7 +32,7 @@ Do not start building and do not run any command or skill by yourself.
 - Suggest one skill at a time, say what it will do and which files it writes.
 - Never install a skill, package or MCP server without a yes.
 - When you need an approval and the next step is only writing documents or asking questions, ask once: "Do you agree, and shall I start `/vibe-...`?" One yes covers both. Building, installing, deleting, publishing and spending need their own clear yes.
-- Don't start helper agents unless the person asks.
+- Don't start helper agents to build or review unless the person asks. Reading a web page is fine, even if your tool does it through a helper.
 
 | When the person... | Suggest |
 |---|---|
