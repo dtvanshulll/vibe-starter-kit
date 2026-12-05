@@ -21,7 +21,7 @@ npx skills add dtvanshulll/vibe-starter-kit
 | Command | What it does |
 |---|---|
 | `/vibe-setup` | Asks about you and your project, suggests what you need |
-| `/vibe-start` | Walks the whole chain, asking before each step |
+| `/vibe-start` | Runs the whole chain after one yes; stops for screen review, installs and risky actions |
 | `/vibe-prompt` | Finds out what you really want from a short message, using the Superpowers brainstorming skill |
 | `/vibe-idea` | Makes the idea clear |
 | `/vibe-stack` | Suggests tools for your kind of app |
