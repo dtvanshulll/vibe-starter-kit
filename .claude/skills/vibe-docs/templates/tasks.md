@@ -1,34 +1,40 @@
-# Work split into pieces
+# <Name> plan
 
-A good task is small: you can finish it, see it work and save it in one sitting.
+**Goal:** one sentence
+**Approach:** two or three sentences
+**Tools:** from `stack.md`
+**Requirements:** `requirements.md` or `PRD.md`
+**How to build:** here, or with helpers (the person's choice)
 
-## Stage 1: the skeleton
-- [ ] The empty app starts
-- [ ] It is saved online in a repo
-- [ ] A test runs
+## Rules for every task
+One line each, with exact values copied from the documents: versions, limits, names, wording, safety rules.
 
-## Stage 2: the one main thing
-- [ ] The most important feature works from start to end
+## Review focus
+Up to five inputs or failures most likely to hurt the person using it, and what should happen. Each gets a test in the task that owns it.
 
-## Stage 3: everything around it
-- [ ] Sign-up and login, if needed
-- [ ] Error, empty and loading screens
-
-## Stage 4: ready for people
-- [ ] Security check
-- [ ] Put online
-- [ ] A few real people try it
-
-## Later (not now)
--
+## Progress
+- [ ] Task 1: name
 
 ---
 
-Under the lists, give each task its own section. Keep the heading shape `### Task 1: name`, because the build scripts look for it.
-
 ### Task 1: name
-**Done when:**
-**Files (see structure.md):**
-**May change:**
-**Must not change:**
 **Serves requirement:**
+**Files (placed as `structure.md` says):**
+- Create: `exact/path`
+- Change: `exact/path`
+- Test: `exact/path`
+
+**Interfaces:**
+- Uses: exact names and inputs from earlier tasks
+- Gives: exact names, inputs and results later tasks rely on
+
+**Must not change:**
+
+- [ ] Step 1: write the test (name, and its checks as code with exact values)
+- [ ] Step 2: run it, expect it to fail (command and message)
+- [ ] Step 3: write the code (exact signature and file)
+- [ ] Step 4: run the test, expect a pass (command)
+- [ ] Step 5: update `progress.md`, `log.md` and `structure.md`, and commit (message)
+
+## Later (not now)
+-

@@ -4,32 +4,34 @@ description: Splits agreed requirements into small ordered tasks in docs/tasks.m
 disable-model-invocation: true
 ---
 
-# Stage 3: split the work
+# Stage 3: write the plan
 
-1. Read `docs/requirements.md`, `docs/stack.md` and `docs/architecture.md`.
-   If requirements have no choice under "Ready-made pieces" in `docs/stack.md`, suggest `/vibe-pick` first.
-2. Write `docs/tasks.md` using `../vibe-docs/templates/tasks.md` for the shape.
-3. Order: an empty app that runs and has one test, then the main feature from screen to saved data, then everything around it.
-4. Each task states: what to do, done when, may change, must not change, and which requirement it serves.
-5. A task too big to finish and check in one sitting gets split.
-6. Give each task a `### Task N: name` heading so `/vibe-build-all` can read it.
+The plan is `docs/tasks.md`. Make it detailed enough that a **cheaper model that knows nothing about the project** could build any one task from it.
 
-## How detailed
+1. **Read [superpowers-writing-plans.md](superpowers-writing-plans.md) in full, now, before writing anything.** Not optional, and not from memory. It is from [Superpowers](https://github.com/obra/superpowers) by Jesse Vincent, version 7.0.2, copied unchanged under the [MIT license](superpowers-LICENSE.txt).
+2. Read `docs/requirements.md` (or `PRD.md`), `docs/stack.md`, `docs/architecture.md` and `docs/structure.md`. If `structure.md` is missing, write it first (see `/vibe-docs`). If no ready-made pieces are chosen in `stack.md`, do `/vibe-pick` first.
+3. Write the plan in the shape of [the template](../vibe-docs/templates/tasks.md): header, global constraints, review focus, then a `### Task N: name` section for every task with files, interfaces and checkable steps.
+4. Order: an empty app that runs with one test, then the main feature from screen to saved data, then everything around it. Each task ends with something that can be tested on its own.
+5. Run the guide's self-review, then check yourself: every task has **Files, Interfaces, a named test with its assertions, a command with the expected result, and a commit**; every first-version requirement has a task; no "TBD" or "handle errors". Fix what fails.
+6. Show a short summary (task names, review focus), not the whole file.
 
-Use [superpowers-writing-plans.md](superpowers-writing-plans.md) for how to cut tasks and what each one must pin down (files, names, tests). It is from [Superpowers](https://github.com/obra/superpowers) by Jesse Vincent, version 7.0.2, copied unchanged under the [MIT license](superpowers-LICENSE.txt).
+## Then ask how to build it
+Ask **once**, together with the install list:
 
-**Where this kit differs, the kit wins:**
-- Nothing starts another skill or command by itself. Where the file says to invoke one, suggest the matching `/vibe-` command and wait
-- Save in this project's `docs/` folder, not `docs/superpowers/`
-- Use plain words
+| Way | What happens | Good when | Cost |
+|---|---|---|---|
+| **Here** | This AI builds every task, then one fresh reviewer checks everything | Small apps, or tasks that depend on each other | Lowest |
+| **With helpers** | A fresh helper builds each task and another reviews it, **cheaper models for simple, fully written tasks** | Many tasks, or where a mistake is expensive | Usually higher in total |
+
+Recommend one in a sentence, based on the number of tasks, how they depend on each other and what a mistake would cost. A yes to helpers is the permission to start them. Record the choice at the top of `docs/tasks.md`, then build with [/vibe-build-all](../vibe-build-all/SKILL.md).
+
+## Where this kit differs, the kit wins
+- Nothing else starts by itself; outside a running chain, suggest the next command and wait
+- Save in `docs/`, not `docs/superpowers/`
+- Use plain words in what the person reads
 - Supporting files it mentions that aren't in this folder were not copied
-- Starting helper agents costs extra; do it only if the person asks
-- The plan is `docs/tasks.md`
-- For its choice of how to run the plan, offer `/vibe-build` (one task at a time) or `/vibe-build-all` (the whole plan)
 
-Every task names the files it creates or changes, placed as `docs/structure.md` says. If that file is missing, write it first (see `/vibe-docs`) and get a yes.
-
-**Gate:** every first-version requirement has at least one task, and the person agreed with the order.
+**Gate:** the self-check passes, and the person agreed to the plan and chose how to build.
 
 ## Ready parts
 List every screen part and animation, and which will be fetched, using [libraries by part](../vibe-pick/components.md). Get one yes for the list.

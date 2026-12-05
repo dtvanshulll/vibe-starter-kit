@@ -2,7 +2,7 @@
 
 Nothing starts by itself. Once the person types `/vibe-start`, or says yes to running on, **one yes covers the whole chain**. Move from step to step without asking "shall I start?".
 
-Order: setup, prompt (if vague), idea, stack, documents, design and screens, pick (including [tools for this project](../.claude/skills/vibe-pick/project-tools.md)), plan, build each task, polish, test, audit. For each step read `.claude/skills/vibe-<step>/SKILL.md` and follow it. Where it says "suggest the next step and wait", a running chain means continue.
+Order: setup, prompt (if vague), idea, stack, documents, design and screens, pick (including [tools for this project](../.claude/skills/vibe-pick/project-tools.md)), plan, build every task (follow `vibe-build-all` in the way chosen), polish, test, audit. For each step read `.claude/skills/vibe-<step>/SKILL.md` and follow it. Where it says "suggest the next step and wait", a running chain means continue.
 
 After each step: three to five lines on what you did and decided, update `docs/progress.md` and `docs/log.md`, carry on.
 
@@ -10,7 +10,7 @@ After each step: three to five lines on what you did and decided, update `docs/p
 | Stop | How often |
 |---|---|
 | The look and screens, for review | Once, before building. Again only if they change |
-| The install list (libraries, skills, MCP servers), with versions and licenses | Once, with the plan |
+| The install list (libraries, skills, MCP servers), with versions and licenses, **and how to build: here or with helpers** ([choice](../.claude/skills/vibe-plan/SKILL.md)) | Once, with the plan |
 | Questions only the person can answer (what the app does, money or work rules) | Together, each with your recommendation |
 | Deleting, publishing, deploying, pushing, merging, spending, secrets | Every time |
 | A check still failing after two fixes, or a request that contradicts the documents | When it happens |

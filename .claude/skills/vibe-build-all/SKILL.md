@@ -7,15 +7,8 @@ disable-model-invocation: true
 # Build the whole plan
 
 1. Check `docs/tasks.md` exists and was agreed. If not, suggest `/vibe-plan`.
-2. Ask once, then don't ask again between tasks:
-
-| Way | What happens | Cost |
-|---|---|---|
-| **In this session** (suggest this) | One AI builds task by task, with one review at the end | Lower |
-| **With helpers** | A fresh helper builds each task and another reviews it | Much higher |
-
-   Also say which installs and saves in Git the run needs, and get a yes for them now.
-3. Follow [executing plans](superpowers/executing-plans/guide.md), or for helpers [helper-driven building](superpowers/subagent-driven-development/guide.md). For several unrelated failures, see [parallel helpers](superpowers/dispatching-parallel-agents/guide.md).
+2. Use the way recorded at the top of `docs/tasks.md`. None recorded: ask once with the table in [/vibe-plan](../vibe-plan/SKILL.md). Also get one yes for the installs and saves in Git the run needs.
+3. **Read the guide for that way before the first task:** [executing plans](superpowers/executing-plans/guide.md) for "here", or [helper-driven building](superpowers/subagent-driven-development/guide.md) for helpers. With helpers, follow its "Model Selection": name a model for every helper, cheap for simple fully written tasks, mid for joining parts and debugging, the strongest for design and the final review. For several unrelated failures, see [parallel helpers](superpowers/dispatching-parallel-agents/guide.md). If this AI tool can't start helpers or pick models, say so and build here.
 4. For every task also do what `/vibe-build` asks: test first, update `docs/structure.md`, `docs/progress.md` and the tick in `docs/tasks.md`, one commit.
 5. Work on a separate branch, never straight on `main` without a yes. See `/vibe-branch`.
 6. Stop and ask before anything destructive, security-sensitive, costly or outside this project.
