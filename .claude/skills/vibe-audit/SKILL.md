@@ -42,7 +42,7 @@ Go through each of these and give a table: rule, followed or not, proof (file an
 Suggest fixes in order of how much they will hurt later. Report color problems; never recolor. If the same mistake keeps showing up, suggest one line for `CLAUDE.md` using the [guide](../vibe-docs/claude-md-guide.md).
 
 ## Does it feel like real software?
-Picture each screen and answer the six questions in [screen patterns](../vibe-polish/screen-patterns.md). Report each weak spot with a suggested fix.
+Picture each screen and answer the six questions in [screen patterns](../vibe-polish/screen-patterns.md). Report each weak spot with a suggested fix. Then run the two passes in [slop checks](../vibe-polish/slop-checks.md), judging by the kind of site.
 
 ## Always
 - Use plain words and explain technical ones.

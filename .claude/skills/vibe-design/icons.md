@@ -2,7 +2,9 @@
 
 Never invent SVG paths or use emoji as icons. Pick **one set** for the whole app and record it in `DESIGN.md`.
 
-## Buttons get icons without asking
+## Icons on buttons, without asking
+General guidance: it helps most in apps and tools. Marketing and reading pages often do better with words.
+
 A button whose meaning has a familiar picture gets that icon **beside its words**. Same meaning, same icon, everywhere. Skip it where no icon fits better than the word.
 
 | Meaning | Lucide name | Meaning | Lucide name |

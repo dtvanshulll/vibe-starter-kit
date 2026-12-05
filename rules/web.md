@@ -9,8 +9,8 @@
 - Images have a size set and a text description when they matter.
 - Each page has its own title and description.
 
-## Every app gets these without asking
-Build them in from the first screen. Leave one out only if the person says so.
+## Parts most apps need
+A general guide, no need to ask. Add each **where the screen has that situation**; a simple landing page needs few. Say in a line what you left out. Keyboard focus and reduced motion always apply.
 
 | Part | When |
 |---|---|

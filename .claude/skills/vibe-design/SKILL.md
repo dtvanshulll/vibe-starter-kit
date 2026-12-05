@@ -13,7 +13,7 @@ disable-model-invocation: true
 5. If a dedicated skill would help, suggest one from [design-skills.md](design-skills.md) and wait for a yes.
 6. Colors alone are not a design: set **text, buttons and movement** with [type-buttons-motion.md](type-buttons-motion.md): your picks, shown together, one question.
 7. On a choice, save it as `DESIGN.md` in the project root. Remove brand names, logos and paid fonts, adjust it to this project, and recheck contrast.
-8. Run `design-lock.mjs complete` and fix what is missing, then offer to check it with the command in [structure.md](structure.md), and review screens against [checklists.md](checklists.md).
+8. Run `design-lock.mjs complete` and fix what is missing (parts this site doesn't have go under `omitted:`), then offer to check it with the command in [structure.md](structure.md), and review screens against [checklists.md](checklists.md).
 
 If there is already a brand or a `DESIGN.md`, keep it and only point out problems.
 

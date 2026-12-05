@@ -8,7 +8,9 @@
 - No emoji used as icons; use one icon set.
 - No purple-to-blue gradients, random glows or fake numbers and reviews.
 
-## Layout
+## Layout (general guidance)
+Not every site needs all of this. Use what suits [this kind of site](../.claude/skills/vibe-polish/slop-checks.md).
+
 Decide layout, hidden options, controls and button icons yourself; don't ask the person each time.
 Don't put everything on show: what is used constantly stays open, the rest goes in dropdowns, menus or sections that open. Fixed sets of values become filters.
 Related details share a column. Extra row actions go in a three-dot menu. Pick the control that fits the number of choices. Add icons where they help. Details: [screen patterns](../.claude/skills/vibe-polish/screen-patterns.md), to read before any screen.

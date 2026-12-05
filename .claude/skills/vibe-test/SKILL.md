@@ -38,7 +38,7 @@ Follow [superpowers-verification.md](superpowers-verification.md): run the proof
 
 ## Default parts
 Check each screen against the six questions in [screen patterns](../vibe-polish/screen-patterns.md).
-For screens, check the list "Every app gets these without asking" in `rules/web.md`. A missing one means the task isn't done.
+For screens, go through "Parts most apps need" in `rules/web.md`. One that applies and is missing means the task isn't done.
 
 ## Always
 - Use plain words and explain technical ones.

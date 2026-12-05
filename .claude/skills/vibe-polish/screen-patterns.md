@@ -1,6 +1,6 @@
 # Screens that feel like real software
 
-A screen can follow every color rule and still look machine-made: everything spread out, every action a button, no icons. Use these **where they help**, not everywhere.
+A screen can follow every color rule and still look machine-made: everything spread out, every action a button, no icons. **This is general guidance, not law.** Not every site needs these: first see [what fits this kind of site](slop-checks.md), then use each where it helps.
 
 ## Space: put related details together
 | Instead of | Do |
