@@ -30,6 +30,9 @@ Then:
 - If the answer to question 2 is short or vague, suggest `/vibe-prompt`.
 - If the app has screens, ask whether they want to try it on a phone while building. If yes, check `cloudflared --version` and explain `/vibe-preview`.
 
+## Optional token saver
+Mention once, in a line, with the install list: [caveman's full program](../vibe-lean/caveman-full.md) can shrink what the AI reads. Say that messages pass through it and it changes every project on the computer. Install only if the person clearly asks; "no" or silence means no.
+
 ## Always
 - Use plain words and explain technical ones.
 - Follow the project's `rules/` folder if it has one.

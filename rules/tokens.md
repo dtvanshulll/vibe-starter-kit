@@ -9,6 +9,8 @@
 - Helper agents that build or review cost extra: start one only after a yes
 - Don't guess APIs, versions or package names. Check
 
+Optional and off until the person asks: [caveman's full program](../.claude/skills/vibe-lean/caveman-full.md), which also shrinks what is read.
+
 ## Bring in less
 Most of the cost is **everything already in the conversation, sent again at every step**.
 - Search first, then read only the matching lines or section

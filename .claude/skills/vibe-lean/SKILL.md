@@ -10,6 +10,7 @@ Ask what they want, or take it from their words. Open **only** that guide.
 
 | Want | Guide |
 |---|---|
+| Install caveman's full program, which also shrinks what is read | [caveman-full](caveman-full.md) |
 | Very short replies ("caveman") | [caveman](caveman/caveman.md); shorter still: [ultracave](caveman/ultracave.md) |
 | Smallest code that fully works ("ponytail") | [ponytail](ponytail/ponytail.md) |
 | Review a change | [ponytail-review](ponytail/ponytail-review.md); one line per finding: [caveman-review](caveman/caveman-review.md) |
@@ -33,4 +34,4 @@ Ask what they want, or take it from their words. Open **only** that guide.
 ## Credits
 Copied unchanged: [caveman](https://github.com/JuliusBrussee/caveman) by Julius Brussee ([Apache-2.0](caveman/LICENSE.txt), [notice](caveman/NOTICE.txt)) and [ponytail](https://github.com/DietrichGebert/ponytail) by DietrichGebert ([MIT](ponytail/LICENSE.txt)). "Caveman" is its author's trademark.
 
-**Not included:** caveman's proxy, cloud service, command-line tool and the guides that need them, and ponytail's hook scripts (the rule files make its guide always active instead). Token savings were not measured by this kit.
+**Not bundled:** caveman's program ([optional install](caveman-full.md)), its cloud service and the guides that need them, and ponytail's hook scripts (the rule files make its guide always active instead). Token savings were not measured by this kit.
