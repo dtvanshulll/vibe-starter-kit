@@ -58,7 +58,7 @@ The `/` names work in Claude Code. Elsewhere, ask by name: "use the vibe-setup s
 | [Text, buttons, movement](.claude/skills/vibe-design/type-buttons-motion.md) | Agreed one at a time, shown on a page, then written into `DESIGN.md` |
 | [Screen patterns](.claude/skills/vibe-polish/screen-patterns.md) | When to merge columns, use a menu, dropdown, tabs or icons, with a before and after page |
 | [Libraries by part](.claude/skills/vibe-pick/components.md) | Choices for dropdowns, dates, menus, tables, toasts, charts and more |
-| [Icons for buttons](.claude/skills/vibe-design/icons.md) | Which icon means what, and a small tool that fetches them |
+| [Icons for buttons](.claude/skills/vibe-design/icons.md) | Pick an icon style and fetch method per project; which icon means what |
 | [Machine-made check](.claude/skills/vibe-polish/slop-checks.md) | What fits each kind of site, habits to catch, an optional checker |
 | [Color taste](.claude/skills/vibe-design/color-taste.md) | Rules for palettes that feel chosen, and [15 ready ones](.claude/skills/vibe-design/palettes-ready.md) with a gallery |
 | [Font choosing](.claude/skills/vibe-design/font-choosing.md) | 74 pairings and 1,976 families, text sizes, and a page to compare looks |

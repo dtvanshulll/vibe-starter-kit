@@ -2,6 +2,22 @@
 
 Never invent SVG paths or use emoji as icons. Pick **one set** for the whole app and record it in `DESIGN.md`.
 
+## Choose for each project
+Ask **once per project**, in the same message as the look question, with your recommendation. Don't carry the answer over from another project.
+
+**1. Style.** Show [icon-sets.html](assets/icon-sets.html) (open in a browser) and suggest one for these people.
+
+**2. How icons are fetched.**
+
+| Choice | Good when | Cost |
+|---|---|---|
+| **Kit tool** (recommended) | Most projects | Nothing to set up. Needs Node.js |
+| **better-icons** MCP | Many screens; the AI should search and compare sets itself | Downloads and runs a package; switch on per project |
+| **The framework's icon package** | React, Vue and similar | One more dependency |
+| **No icons, or only a few** | Reading and marketing pages | Nothing |
+
+Record both answers in `docs/stack.md`, and the set in `DESIGN.md`.
+
 ## Icons on buttons, without asking
 General guidance: it helps most in apps and tools. Marketing and reading pages often do better with words.
 
@@ -29,18 +45,28 @@ A button whose meaning has a familiar picture gets that icon **beside its words*
 | Receipt | `receipt` | Warning | `triangle-alert` |
 | Money in rupees | `indian-rupee` | Success | `circle-check` |
 
-## Get the files
+## Kit tool
 Free [Iconify](https://iconify.design) service, no key, 200+ sets. Needs internet and Node.js once; the saved files then work offline.
 
 ```bash
-node .claude/skills/vibe-design/icons.mjs search receipt
-node .claude/skills/vibe-design/icons.mjs get plus search trash-2 --out static/icons
+node .claude/skills/vibe-design/icons.mjs search receipt --set tabler
+node .claude/skills/vibe-design/icons.mjs get plus search trash --set tabler --out static/icons
 ```
 
-It refuses files containing scripts or outside links. Fetch only what screens use. Prefer a tool your AI can call? The [better-icons](https://github.com/better-auth/better-icons) MCP server is in `.mcp.json.example` (switch on only after a yes).
+It refuses files containing scripts or outside links. Fetch only what screens use. The names in the table above are Lucide's; in another set, search for them.
+
+## better-icons, for this project only
+[better-auth/better-icons](https://github.com/better-auth/better-icons) (MIT). **Ask first.** Add it to this project, not to your whole computer:
+
+```bash
+claude mcp add --scope project better-icons -- npx -y better-icons@1.0.4
+```
+
+On Windows, put `cmd /c` before `npx`. Then restart the AI and approve the server. Remove it with `claude mcp remove better-icons`. Its tools can also write icons into your files; check what changed.
+
+On 2026-12-05 the server started and listed its tools, and the command (with `cmd /c`) wrote the project's `.mcp.json`. Searching icons through it was not tried.
 
 ## Sets
-
 | Set | Icons | License | Repo |
 |---|---|---|---|
 | Lucide | 2,177 | ISC | [lucide-icons/lucide](https://github.com/lucide-icons/lucide) |
@@ -54,25 +80,4 @@ It refuses files containing scripts or outside links. Fetch only what screens us
 
 Brand logos stay trademarks of their owners.
 
-## Fetch automatically
-
-The free [Iconify](https://icon-sets.iconify.design) service searches 200+ sets:
-
-```bash
-curl "https://api.iconify.design/search?query=user&prefixes=lucide"
-curl -o user.svg "https://api.iconify.design/lucide/user.svg"
-```
-
-Set names for `prefixes`: `lucide`, `tabler`, `ph`, `heroicons`, `material-symbols`, `fluent`, `ri`, `simple-icons`. License for any set: `https://api.iconify.design/collections`.
-
-Steps for the AI:
-1. Search, show the person two or three names if the choice isn't obvious.
-2. Prefer the set's own package for your framework (check the current version with `npm view <package> version` and pin it). Otherwise download the SVG into the project; don't link to the service from the live app.
-3. Open a downloaded SVG and make sure it holds only shapes: no scripts, event handlers or outside links.
-4. Keep one size and line weight. Icon-only buttons get an accessible name and a tooltip.
-
-## As a skill or MCP
-
-[better-auth/better-icons](https://github.com/better-auth/better-icons) (MIT): `npx skills add better-auth/better-icons`. Ask first; not tested here.
-
-*Counts and licenses read from the Iconify service on 2026-12-05; the two commands above were run.*
+*Counts and licenses read from the Iconify service on 2026-12-05.*

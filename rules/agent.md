@@ -12,7 +12,7 @@ The person wants an AI that handles the details. **Decide these yourself**, then
 - Text sizes, button style, movement and the default screen parts, within `DESIGN.md` or the recommended choice
 - Names of files and functions, and where they go
 
-**Ask only about:** what the app should do, rules about their work or money, the overall look and colors, installing, deleting, publishing, sharing, spending, secrets, or two readings that lead to different apps. Put such questions together, each with your recommendation, so one reply answers them.
+**Ask only about:** what the app should do, rules about their work or money, the overall look and colors, the icon style and how to fetch it (once per project), installing, deleting, publishing, sharing, spending, secrets, or two readings that lead to different apps. Put such questions together, each with your recommendation, so one reply answers them.
 
 ## Keep a log
 `kit/log.md` lets the person see what was done without reading the chat. After each step or task, add a short entry **at the top**:

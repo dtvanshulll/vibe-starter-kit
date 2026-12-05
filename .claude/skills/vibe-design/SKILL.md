@@ -19,7 +19,7 @@ If there is already a brand or a `DESIGN.md`, keep it and only point out problem
 
 **Gate:** `DESIGN.md` exists, nothing is reported missing, and the person agreed with its colors, text, buttons and movement.
 
-Icons: follow [icons.md](icons.md) and record the chosen set in `DESIGN.md`.
+Icons: [icons.md](icons.md), "Choose for each project": ask which style and how to fetch, then record them.
 
 ## See the screens first
 For a project with screens, once the colors are locked, suggest connecting **Penpot** and follow [penpot.md](penpot.md): the AI draws the screens there for approval before building. A no is fine.
