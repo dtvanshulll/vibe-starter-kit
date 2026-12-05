@@ -42,6 +42,9 @@ After a task that touches money, logins or personal details, suggest `/vibe-revi
 
 When a task needs a ready-made piece (QR codes, PDF, charts and so on), use the choice recorded in `docs/stack.md`. If there is none, or a new requirement appeared, suggest one from [the list](../vibe-pick/by-need.md) with an alternative and wait.
 
+## Ready parts
+Before writing a component or animation, check [libraries by part](../vibe-pick/components.md) and the plan's list. Fetch it if one fits.
+
 ## Default parts
 Check each screen against the six questions in [screen patterns](../vibe-polish/screen-patterns.md).
 For screens, go through "Parts most apps need" in `rules/web.md`. One that applies and is missing means the task isn't done.

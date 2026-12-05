@@ -57,7 +57,7 @@ The `/` names work in Claude Code. Elsewhere, ask by name: "use the vibe-setup s
 | [Artistic palettes](.claude/skills/vibe-design/artistic-palettes/guide.md) | A palette made for each project from real artists' combinations, with contrast checked |
 | [Text, buttons, movement](.claude/skills/vibe-design/type-buttons-motion.md) | Agreed one at a time, shown on a page, then written into `docs/design/DESIGN.md` |
 | [Screen patterns](.claude/skills/vibe-polish/screen-patterns.md) | When to merge columns, use a menu, dropdown, tabs or icons, with a before and after page |
-| [Libraries by part](.claude/skills/vibe-pick/components.md) | Choices for dropdowns, dates, menus, tables, toasts, charts and more |
+| [Libraries by part](.claude/skills/vibe-pick/components.md) | Fetch ready parts and animations instead of writing them: choices for each stack |
 | [Icons for buttons](.claude/skills/vibe-design/icons.md) | Pick an icon style and fetch method per project; which icon means what |
 | [Machine-made check](.claude/skills/vibe-polish/slop-checks.md) | What fits each kind of site, habits to catch, an optional checker |
 | [Space and focus](.claude/skills/vibe-polish/space-and-focus.md) | Spacing scale, ranking what people do most, with a before and after phone screen |

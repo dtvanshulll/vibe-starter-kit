@@ -31,6 +31,9 @@ Every task names the files it creates or changes, placed as `docs/structure.md` 
 
 **Gate:** every first-version requirement has at least one task, and the person agreed with the order.
 
+## Ready parts
+List every screen part and animation, and which will be fetched, using [libraries by part](../vibe-pick/components.md). Get one yes for the list.
+
 ## Always
 - Use plain words and explain technical ones.
 - Follow the project's `rules/` folder if it has one.

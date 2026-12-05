@@ -2,6 +2,25 @@
 
 Offer **two or three** for the part that is needed, say which fits and why, and wait for a yes. Check the built-in choice first: it costs nothing.
 
+## Fetch before you write
+A ready part costs a few words to fetch. Writing the same date picker by hand costs thousands of tokens, then more to fix it.
+
+1. **At planning,** list every part and animation the screens need
+2. For each: built into the browser or platform → from the chosen family → one single library → **write it yourself only if nothing fits**, and say why
+3. Ask **one** yes for the whole install list, with versions and licenses. Then fetch without asking again for things on the list
+4. Don't paste a library's code into the chat, and don't rewrite what you fetched; change colors and sizes through `DESIGN.md` names
+
+| Stack | Fetch command (check the current version first) |
+|---|---|
+| React | `npx shadcn@4.24.1 add button dialog dropdown-menu` |
+| React, animated pieces | `npx shadcn@4.24.1 add @magicui/globe` |
+| Vue | `npx shadcn-vue@2.9.0 add button` |
+| Svelte | `npx shadcn-svelte@1.8.2 add button` |
+| React Native | `npx @react-native-reusables/cli@0.7.1 add button` |
+| Flutter | `flutter pub add flutter_animate` |
+
+The `shadcn` tools copy code into your project and need their one-time `init` first. With the shadcn MCP server (in `.mcp.json.example`) the AI can search the parts itself. These commands were not run for this page.
+
 ## Start with one family
 A whole set keeps parts looking alike. Pick one, then add single libraries only for what it lacks.
 
@@ -51,6 +70,32 @@ A whole set keeps parts looking alike. Pick one, then add single libraries only 
 | Loading skeleton | [react-loading-skeleton](https://github.com/dvtng/react-loading-skeleton) | A few lines of CSS |
 | Movement | [motion](https://github.com/motiondivision/motion) · [auto-animate](https://github.com/formkit/auto-animate) | Built into the browser: CSS transitions · [auto-animate](https://github.com/formkit/auto-animate) |
 | Drag and drop | [dnd-kit](https://github.com/clauderic/dnd-kit) | [Sortable](https://github.com/SortableJS/Sortable) |
+
+## More stacks
+
+| Stack | Ready parts |
+|---|---|
+| Vue | [shadcn-vue](https://github.com/unovue/shadcn-vue) · [PrimeVue](https://github.com/primefaces/primevue) · [Vuetify](https://github.com/vuetifyjs/vuetify) (Material look) |
+| Svelte | [shadcn-svelte](https://github.com/huntabyte/shadcn-svelte) · [Skeleton](https://github.com/skeletonlabs/skeleton) · [Flowbite](https://github.com/themesberg/flowbite) |
+| Angular | [Angular Material](https://github.com/angular/components) · [spartan](https://github.com/spartan-ng/spartan) · [PrimeNG](https://github.com/primefaces/primeng) (read its license) |
+| React Native | [react-native-reusables](https://github.com/founded-labs/react-native-reusables) · [React Native Paper](https://github.com/callstack/react-native-paper) · [NativeWind](https://github.com/nativewind/nativewind) (styling) |
+| Flutter | Built-in widgets · [Forui](https://github.com/duobaseio/forui) · [skeletonizer](https://github.com/Milad-Akarie/skeletonizer) (loading shapes) |
+| Server pages (Flask, Django, PHP, Rails) | [daisyUI](https://github.com/saadeghi/daisyui) · [Flowbite](https://github.com/themesberg/flowbite) · Bootstrap with htmx or Alpine (above) |
+| Python desktop | [CustomTkinter](https://github.com/TomSchimansky/CustomTkinter) · [Flet](https://github.com/flet-dev/flet) · [Sun Valley theme](https://github.com/rdbende/Sun-Valley-ttk-theme) (quiet since 2025) · [PyQt-Fluent-Widgets](https://github.com/zhiyiYo/PyQt-Fluent-Widgets) (GPL: your app may have to be GPL too) |
+
+## Ready-made animations
+
+Small movements (hover, fade, slide) need only CSS. Fetch when it's more than that.
+
+| Need | Options |
+|---|---|
+| React effects | [Magic UI](https://github.com/magicuidesign/magicui) · [motion-primitives](https://github.com/ibelick/motion-primitives) · [React Bits](https://github.com/DavidHDev/react-bits) (use in your app; don't resell the parts) |
+| Any web page | [auto-animate](https://github.com/formkit/auto-animate) (lists that rearrange) · [anime.js](https://github.com/juliangarnier/anime) · [GSAP](https://github.com/greensock/GSAP) (read its license) |
+| Copy-paste CSS pieces | [Uiverse](https://github.com/uiverse-io/galaxy) (quiet since 2024) · [AOS](https://github.com/michalsnik/aos) (on scroll, quiet since 2024) · [animate.css](https://github.com/animate-css/animate.css) (unusual ethics license; read it, quiet since 2024) |
+| Drawn animations | [dotLottie](https://github.com/LottieFiles/dotlottie-web) · [lottie-web](https://github.com/airbnb/lottie-web) (quiet since 2025) (each animation file has its own license) |
+| Flutter | [flutter_animate](https://github.com/gskinner/flutter_animate) (quiet since 2024) |
+
+Business tools need little of this. Movement should answer what a person did; see [kind of site](../vibe-polish/slop-checks.md).
 
 ## Before installing
 - Read the license and current docs. Give it the colors and sizes from `docs/design/DESIGN.md`, not its own
@@ -115,6 +160,34 @@ A whole set keeps parts looking alike. Pick one, then add single libraries only 
 | transloadit/uppy | MIT | 2026-12-03 |
 | twbs/bootstrap | MIT | 2026-12-05 |
 | ueberdosis/tiptap | MIT | 2026-12-04 |
+| airbnb/lottie-web | MIT | 2025-09-01 |
+| angular/components | MIT | 2026-12-05 |
+| animate-css/animate.css | Hippocratic 2.1 | 2024-07-29 |
+| DavidHDev/react-bits | MIT with Commons Clause | 2026-12-03 |
+| duobaseio/forui | MIT | 2026-12-05 |
+| flet-dev/flet | Apache-2.0 | 2026-12-04 |
+| founded-labs/react-native-reusables | MIT | 2026-11-17 |
+| greensock/GSAP | own free license | 2026-11-04 |
+| gskinner/flutter_animate | BSD-3-Clause | 2024-11-25 |
+| huntabyte/shadcn-svelte | MIT | 2026-11-30 |
+| ibelick/motion-primitives | MIT | 2026-09-28 |
+| juliangarnier/anime | MIT | 2026-12-01 |
+| LottieFiles/dotlottie-web | MIT | 2026-12-04 |
+| magicuidesign/magicui | MIT | 2026-12-01 |
+| michalsnik/aos | MIT | 2024-03-26 |
+| Milad-Akarie/skeletonizer | MIT | 2026-09-11 |
+| nativewind/nativewind | MIT | 2026-12-04 |
+| primefaces/primeng | MIT community; paid LTS | 2026-12-03 |
+| primefaces/primevue | MIT | 2026-12-03 |
+| rdbende/Sun-Valley-ttk-theme | MIT | 2025-06-08 |
+| skeletonlabs/skeleton | MIT | 2026-12-01 |
+| spartan-ng/spartan | MIT | 2026-12-04 |
+| themesberg/flowbite | MIT | 2026-12-05 |
+| TomSchimansky/CustomTkinter | MIT | 2026-11-15 |
+| uiverse-io/galaxy | MIT | 2024-09-02 |
+| unovue/shadcn-vue | MIT | 2026-12-03 |
+| vuetifyjs/vuetify | MIT | 2026-12-05 |
+| zhiyiYo/PyQt-Fluent-Widgets | GPL-3.0 | 2026-11-01 |
 
 </details>
 

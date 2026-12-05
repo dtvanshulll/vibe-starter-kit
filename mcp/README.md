@@ -8,6 +8,7 @@ To switch one on, copy `.mcp.json.example` to `.mcp.json`, keep only what you wa
 |---|---|---|---|
 | [Penpot](https://help.penpot.app/mcp/) | Your open design file | [Seeing screens before building](../.claude/skills/vibe-design/penpot.md) | It can change and delete things in that file |
 | [better-icons](https://github.com/better-auth/better-icons) | Search and fetch icons | Many screens need icons | Downloads and runs a package |
+| [shadcn](https://ui.shadcn.com/docs/mcp) | Search and add ready components | React, Vue or Svelte projects using it | Downloads and runs a package |
 | [Playwright](https://github.com/microsoft/playwright-mcp) | A web browser | Testing screens | It can click anything on sites you let it open |
 | [Context7](https://github.com/upstash/context7) | Current library documentation | Setup commands look outdated | Sends your lookups to an online service |
 | [GitHub](https://github.com/github/github-mcp-server) | Your repositories and issues | Managing the project | Give the narrowest access token possible |

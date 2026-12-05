@@ -29,6 +29,7 @@ The person wants an AI that handles the details. **Decide these yourself**, then
 Use plain words. Log failures and refusals too. Never put passwords, keys or real people's details in it.
 
 ## Spend less
+- **Fetch ready parts instead of writing them:** components, icons, animations. See [libraries by part](../.claude/skills/vibe-pick/components.md). One yes covers the whole install list
 - Helper agents that build or review cost extra: start one only after a yes. Reading a web page through the tool's own page reader is fine
 - Read a file before writing it. Don't re-read one that hasn't changed
 - Search first; open only the files you need, and skip very large ones unless required

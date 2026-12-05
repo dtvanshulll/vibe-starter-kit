@@ -23,6 +23,14 @@
         "-y",
         "better-icons@1.0.4"
       ]
+    },
+    "shadcn": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "shadcn@4.24.1",
+        "mcp"
+      ]
     }
   }
 }
