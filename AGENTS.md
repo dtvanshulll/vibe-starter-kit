@@ -54,6 +54,7 @@ Do not start building and do not run any command or skill by yourself.
 | Wants it online | `/vibe-ship` |
 | Needs an ability this kit lacks | `/vibe-find-skill` |
 | Needs a library or skill for a feature | `/vibe-pick` |
+| Wants something this kit doesn't list (repo, source, icons, fonts, data) | `/vibe-pick`, which searches for it |
 | Sends a short or vague request | `/vibe-prompt` |
 | Has screens that work but feel unfinished | `/vibe-polish` |
 | Wants to try it on a phone or another device | `/vibe-preview` |

@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pick a look</title>
+<style>
+  body { margin: 0; padding: 24px; font-family: system-ui, sans-serif; background: #e9eaee; color: #111; }
+  .bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+  .bar button { padding: 10px 14px; border: 1px solid #555; border-radius: 6px; background: #fff; cursor: pointer; }
+  .bar button[aria-pressed="true"] { background: #111; color: #fff; }
+  .looks { display: grid; gap: 24px; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); }
+  .look { background: var(--page); color: var(--ink); border-radius: 12px; padding: var(--space); font-family: var(--body); }
+  .look h2, .look h3 { font-family: var(--heading); margin: 0 0 8px; }
+  .meta { font-size: .85rem; opacity: .8; margin: 0 0 var(--space); }
+  .number { font-family: var(--numbers); font-variant-numeric: tabular-nums; font-size: 2.4rem; font-weight: 700; margin: 4px 0 var(--space); }
+  .panel { background: var(--surface); border-radius: var(--radius); border: var(--edge); }
+  table { width: 100%; border-collapse: collapse; }
+  td { padding: calc(var(--space) / 2); border-bottom: 1px solid rgba(127, 127, 127, .3); }
+  td.amount { text-align: right; font-family: var(--numbers); font-variant-numeric: tabular-nums; }
+  .cards { display: grid; gap: calc(var(--space) / 2); }
+  .card { display: flex; justify-content: space-between; align-items: center; padding: var(--space); }
+  .split { display: flex; flex-wrap: wrap; gap: var(--space); }
+  .split > .panel { flex: 1 1 230px; min-width: 0; padding: var(--space); }
+  .action { margin-top: var(--space); padding: 12px 18px; border: 0; border-radius: var(--radius); background: var(--accent); color: var(--on-accent); font: 600 1rem var(--body); cursor: pointer; }
+</style>
+</head>
+<body>
+<h1>Pick a look</h1>
+<p>Each look changes the letters, colors, shape and layout. Fonts load from Google Fonts, so this page needs internet.</p>
+<div class="bar" id="bar"></div>
+<div class="looks" id="looks"></div>
+
+<script>
+// The AI replaces SAMPLE and LOOKS with this project's own words and choices.
+const SAMPLE = {
+  title: "Pending fees",
+  total: "₹12,500",
+  action: "Add payment",
+  note: "Check these look right: 1 l I | 0 O | ₹ 1,11,111 | नमस्ते",
+  rows: [["Student A", "Class 10", "₹0"], ["Student B", "Class 10", "₹500"], ["Student C", "Class 12", "₹1,500"]]
+};
+const LOOKS = [
+  { name: "1. Ledger", why: "Dense table, businesslike letters, square edges", heading: "IBM Plex Sans", body: "IBM Plex Sans", numbers: "JetBrains Mono", layout: "table",
+    page: "#f4f5f7", surface: "#ffffff", ink: "#14171c", accent: "#1d4ed8", onAccent: "#ffffff", radius: "2px", space: "14px", edge: "1px solid #c9ced8" },
+  { name: "2. Friendly cards", why: "One card per person, rounded letters, roomy", heading: "Quicksand", body: "Nunito Sans", numbers: "Nunito Sans", layout: "cards",
+    page: "#eef6f0", surface: "#ffffff", ink: "#14251b", accent: "#166534", onAccent: "#ffffff", radius: "18px", space: "20px", edge: "0" },
+  { name: "3. Notebook", why: "Total beside the list, bookish headings, warm paper", heading: "Fraunces", body: "Source Sans 3", numbers: "Source Sans 3", layout: "split",
+    page: "#f8f2e8", surface: "#fffdf8", ink: "#2b1d12", accent: "#8a3b12", onAccent: "#ffffff", radius: "6px", space: "16px", edge: "1px solid #e2d3bd" }
+];
+
+function element(tag, className, text) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+
+function loadFonts() {
+  const families = new Set(LOOKS.flatMap(look => [look.heading, look.body, look.numbers]));
+  // One request per family, so a misspelt name cannot stop the others loading
+  for (const family of families) {
+    const link = element("link");
+    link.rel = "stylesheet";
+    link.href = "https://fonts.googleapis.com/css2?family=" + encodeURIComponent(family) + ":wght@400;600;700&display=swap";
+    document.head.append(link);
+  }
+}
+
+function list(look) {
+  if (look.layout === "cards") {
+    const cards = element("div", "cards");
+    for (const [name, group, amount] of SAMPLE.rows) {
+      const card = element("div", "card panel");
+      const who = element("div");
+      who.append(element("h3", "", name), element("div", "", group));
+      card.append(who, element("strong", "", amount));
+      cards.append(card);
+    }
+    return cards;
+  }
+  const panel = element("div", "panel");
+  const table = element("table");
+  for (const [name, group, amount] of SAMPLE.rows) {
+    const row = element("tr");
+    row.append(element("td", "", name), element("td", "", group), element("td", "amount", amount));
+    table.append(row);
+  }
+  panel.append(table);
+  return panel;
+}
+
+function draw(look) {
+  const box = element("section", "look");
+  const variables = { page: look.page, surface: look.surface, ink: look.ink, accent: look.accent, "on-accent": look.onAccent,
+    radius: look.radius, space: look.space, edge: look.edge,
+    heading: `"${look.heading}", sans-serif`, body: `"${look.body}", sans-serif`, numbers: `"${look.numbers}", monospace` };
+  for (const [key, value] of Object.entries(variables)) box.style.setProperty("--" + key, value);
+  box.append(element("h2", "", look.name), element("p", "meta", `${look.why}. Headings: ${look.heading}. Text: ${look.body}. Numbers: ${look.numbers}.`));
+  const summary = element("div");
+  summary.append(element("h3", "", SAMPLE.title), element("div", "number", SAMPLE.total));
+  if (look.layout === "split") {
+    const split = element("div", "split");
+    const side = element("div", "panel");
+    side.append(summary);
+    split.append(side, list(look));
+    box.append(split);
+  } else {
+    box.append(summary, list(look));
+  }
+  box.append(element("button", "action", SAMPLE.action), element("p", "meta", SAMPLE.note));
+  return box;
+}
+
+function show(chosen) {
+  document.getElementById("looks").replaceChildren(...LOOKS.filter(look => chosen === "all" || look.name === chosen).map(draw));
+  for (const button of document.querySelectorAll(".bar button")) button.setAttribute("aria-pressed", String(button.dataset.look === chosen));
+}
+
+loadFonts();
+for (const name of ["all", ...LOOKS.map(look => look.name)]) {
+  const button = element("button", "", name === "all" ? "Compare all" : name);
+  button.dataset.look = name;
+  button.addEventListener("click", () => show(name));
+  document.getElementById("bar").append(button);
+}
+show("all");
+</script>
+</body>
+</html>

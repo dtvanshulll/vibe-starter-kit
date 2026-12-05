@@ -11,6 +11,7 @@ disable-model-invocation: true
    - **Otherwise, from the requirements:** read `docs/requirements.md` (or `docs/brief.md`), `docs/stack.md` and `docs/design.md`. List every requirement and the ready-made pieces it implies, including hidden ones. "Give each member a card" means QR or barcode and printing; "remind them before expiry" means dates and email.
    - No requirements written yet: ask what they need, or suggest `/vibe-docs`.
 2. Look it up:
+   - Earlier finds for this project: `docs/finds.md`
    - Features (forms, tables, charts, login, payments, PDF, QR, email and more): [by-need.md](by-need.md)
    - Desktop apps: [desktop.md](desktop.md)
    - Testing, quality and safety: [quality.md](quality.md)
@@ -26,7 +27,7 @@ disable-model-invocation: true
 
 Don't add a library for something a few lines of code or the platform already does.
 
-Nothing here fits? Search for it, check the repo exists and is maintained, and say it isn't from this kit's lists. For skills, suggest `/vibe-find-skill`.
+**Nothing here fits?** Don't stop and don't guess: follow [search.md](search.md) to search GitHub and the web, check what you find, and save the good ones in `docs/finds.md`. Say that it isn't from this kit's lists.
 
 **Gate:** every first-version requirement has an agreed choice or "nothing extra" in `docs/stack.md`. Then suggest `/vibe-plan`.
 
