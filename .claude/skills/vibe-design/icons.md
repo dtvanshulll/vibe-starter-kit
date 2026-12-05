@@ -18,6 +18,16 @@ Ask **once per project**, in the same message as the look question, with your re
 
 Record both answers in `docs/stack.md`, and the set in `docs/design/DESIGN.md`.
 
+## Icon only, with a tooltip
+Well-known small actions don't need words: **copy**, search, close, edit, more (⋮), download. Show the icon, with a tooltip on hover **and** keyboard focus, and a name for screen readers. Copy: tooltip "Copy"; on success the icon becomes a **tick** and the tooltip says "Copied". Phones have no tooltips, so the icon and the tick must make sense alone. Main actions and unfamiliar ones keep their words. Decide this yourself.
+
+| Need | Ready source |
+|---|---|
+| Copying | Built into the browser: `navigator.clipboard.writeText`. Older browsers: [clipboard.js](https://github.com/zenorocha/clipboard.js) (MIT) |
+| Icon to tick | [transitions.dev](../vibe-polish/micro-interactions.md) `icon-swap` |
+| Tooltip | [libraries by part](../vibe-pick/components.md) |
+| React copy button | [animate-ui](https://github.com/imskyleen/animate-ui) (MIT with Commons Clause: use in your app, don't resell the parts) |
+
 ## Icons on buttons, without asking
 General guidance: it helps most in apps and tools. Marketing and reading pages often do better with words.
 

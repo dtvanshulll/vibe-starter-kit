@@ -50,7 +50,7 @@ Libraries for each of these: [by part](../vibe-pick/components.md).
 
 ## Icons
 - Navigation, search, add, menus and row actions get an icon from the app's one set ([icons](../vibe-design/icons.md))
-- Icon **with words** for anything unfamiliar. Icon alone only for well-known ones (search, close, ⋮), with a tooltip and a name for screen readers
+- Icon **with words** for anything unfamiliar. Icon alone only for well-known ones (copy, search, close, ⋮), with a tooltip and a name for screen readers
 - No icon just to decorate a heading
 
 ## Signs of a real working app

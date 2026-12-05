@@ -31,6 +31,9 @@ Don't add a library for something a few lines of code or the platform already do
 
 **Gate:** every first-version requirement has an agreed choice or "nothing extra" in `docs/stack.md`. Then suggest `/vibe-plan`.
 
+## Tools for this project
+When goal, requirements and stack are agreed, suggest skills and MCP servers for this project with [project-tools.md](project-tools.md).
+
 ## Free APIs and hosting
 For outside data, a service or somewhere to run the app, use [free-resources.md](free-resources.md).
 
