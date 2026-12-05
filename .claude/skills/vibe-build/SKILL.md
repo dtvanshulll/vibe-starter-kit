@@ -31,6 +31,8 @@ Both are from [Superpowers](https://github.com/obra/superpowers) by Jesse Vincen
 - Starting helper agents costs extra; do it only if the person asks
 - Where it says to delete code written before its test, ask the person first
 
+After a task that touches money, logins or personal details, suggest `/vibe-review`.
+
 **Gate:** the task's "done when" is shown to be true. Then suggest `/vibe-test`.
 
 ## While building screens

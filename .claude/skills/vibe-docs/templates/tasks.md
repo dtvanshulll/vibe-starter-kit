@@ -24,9 +24,11 @@ A good task is small: you can finish it, see it work and save it in one sitting.
 
 ---
 
-Write each task like this:
+Under the lists, give each task its own section. Keep the heading shape `### Task 1: name`, because the build scripts look for it.
 
-**Task:**
+### Task 1: name
 **Done when:**
+**Files (see structure.md):**
 **May change:**
 **Must not change:**
+**Serves requirement:**

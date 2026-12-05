@@ -44,6 +44,11 @@ Do not start building and do not run any command or skill by yourself.
 | Asks about colors, fonts or looks | `/vibe-design` |
 | Needs the work split up | `/vibe-plan` |
 | Is ready to build a task | `/vibe-build` |
+| Wants the whole plan built | `/vibe-build-all` |
+| Wants changes reviewed, or has review comments | `/vibe-review` |
+| Starts risky work, or is done with a branch | `/vibe-branch` |
+| Wants a command of their own | `/vibe-write-skill` |
+| Asks why a session went wrong | `/vibe-diagnose` |
 | Wants it checked | `/vibe-test` |
 | Wants a review | `/vibe-audit` |
 | Wants it online | `/vibe-ship` |

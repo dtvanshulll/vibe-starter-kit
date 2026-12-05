@@ -31,6 +31,11 @@ npx skills add dtvanshulll/vibe-starter-kit
 | `/vibe-build` | Builds one task |
 | `/vibe-polish` | Adds missing loaders, toasts, hints and motion, the same way everywhere |
 | `/vibe-preview` | Opens your running app on a phone through a temporary Cloudflare link |
+| `/vibe-build-all` | Builds the whole plan, testing and saving each task |
+| `/vibe-review` | Reviews changes and handles review comments |
+| `/vibe-branch` | Keeps risky work apart, then merges or keeps it |
+| `/vibe-write-skill` | Helps you make your own command |
+| `/vibe-diagnose` | Finds why a session went wrong |
 | `/vibe-test` | Proves it works |
 | `/vibe-audit` | Finds problems without changing code |
 | `/vibe-ship` | Puts it online |
@@ -76,7 +81,7 @@ Learn the why in the [Vibe Coding Handbook](https://github.com/dtvanshulll/vibe-
 
 ## Credits
 
-`/vibe-prompt`, `/vibe-plan`, `/vibe-build` and `/vibe-test` include skills from [Superpowers](https://github.com/obra/superpowers) by Jesse Vincent (MIT), copied unchanged. The license sits beside each copy.
+`/vibe-prompt`, `/vibe-plan`, `/vibe-build`, `/vibe-test`, `/vibe-build-all`, `/vibe-review`, `/vibe-branch`, `/vibe-write-skill` and `/vibe-diagnose` include 14 skills from [Superpowers](https://github.com/obra/superpowers) by Jesse Vincent (MIT), text unchanged. The one left out, `using-superpowers`, makes skills start by themselves. The license sits beside each copy.
 
 ## License
 

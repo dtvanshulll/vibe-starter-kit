@@ -12,6 +12,7 @@ disable-model-invocation: true
 3. Order: an empty app that runs and has one test, then the main feature from screen to saved data, then everything around it.
 4. Each task states: what to do, done when, may change, must not change, and which requirement it serves.
 5. A task too big to finish and check in one sitting gets split.
+6. Give each task a `### Task N: name` heading so `/vibe-build-all` can read it.
 
 ## How detailed
 
@@ -24,7 +25,7 @@ Use [superpowers-writing-plans.md](superpowers-writing-plans.md) for how to cut 
 - Supporting files it mentions that aren't in this folder were not copied
 - Starting helper agents costs extra; do it only if the person asks
 - The plan is `docs/tasks.md`
-- Skip its choice of execution method; the next step is `/vibe-build`, one task at a time
+- For its choice of how to run the plan, offer `/vibe-build` (one task at a time) or `/vibe-build-all` (the whole plan)
 
 Every task names the files it creates or changes, placed as `docs/structure.md` says. If that file is missing, write it first (see `/vibe-docs`) and get a yes.
 
