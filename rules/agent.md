@@ -7,6 +7,20 @@
 - Search for existing code before writing new code.
 - After two failed fixes, stop guessing: reproduce, read the error, find the cause.
 
+## Keep a log
+`kit/log.md` lets the person see what was done without reading the chat. After each step or task, add a short entry **at the top**:
+
+```markdown
+## 2026-01-31 14:05 - design: drew the home screen in Penpot
+- Asked: show me the screens
+- Did: what you actually did
+- Changed: files, or things outside the project such as a Penpot page
+- Checked: what you ran or looked at, and the result. "Not checked" if nothing
+- Problems / next: what went wrong, and what comes next
+```
+
+Use plain words. Log failures and refusals too. Never put passwords, keys or real people's details in it.
+
 ## Spend less
 - Helper agents that build or review cost extra: start one only after a yes. Reading a web page through the tool's own page reader is fine
 - Read a file before writing it. Don't re-read one that hasn't changed

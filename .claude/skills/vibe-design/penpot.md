@@ -39,7 +39,7 @@ Other AI tools and self-hosted Penpot: see the help page.
 3. Draw the screen with realistic made-up content, at phone and desktop width. No real people's data.
 4. Export a picture, look at it yourself, fix what is wrong, then ask the person.
 5. After the first is approved, draw the rest.
-6. Record in `docs/design.md` which screens were approved.
+6. Record in `docs/design.md` which screens were approved, and add a `kit/log.md` entry for each screen drawn.
 
 ## Colors stay locked
 If someone changes a color in Penpot, **do not copy it** into `DESIGN.md` or the code. Point out the difference and follow [color-lock.md](color-lock.md). The lock guards the project's files, not the Penpot file.
