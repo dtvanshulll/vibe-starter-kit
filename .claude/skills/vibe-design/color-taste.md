@@ -1,5 +1,7 @@
 # Picking colors with taste
 
+For a palette made for *this* project, use [artistic-palettes](artistic-palettes/guide.md). These rules judge the result.
+
 "Readable" is the floor. These make a palette feel chosen.
 
 ## Start from the feeling

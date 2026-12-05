@@ -66,6 +66,7 @@ Name colors by job, not by shade. `on-primary` means "text that sits on primary"
 |---|---|---|
 | [color-palette](https://github.com/jezweb/claude-skills) | A full palette from one brand color | `npx skills add jezweb/claude-skills --skill color-palette` |
 | [color-system](https://github.com/Owl-Listener/designer-skills) | Planning color roles | `npx skills add Owl-Listener/designer-skills --skill color-system` |
+| [color-expert](https://github.com/meodai/skill.color-expert) | Deep color knowledge: theory, spaces, mixing. Large; check source rights | read its README |
 | [better-colors](https://github.com/jakubkrehel/skills) | Checking and fixing color use | `npx skills add jakubkrehel/skills --skill better-colors` |
 
 Ask before installing, and read the `SKILL.md` first.

@@ -87,7 +87,10 @@ function check() {
   const strays = [];
   const scattered = [];
   for (const path of sourceFiles(root)) {
-    readFileSync(path, "utf8").split("\n").forEach((line, index) => {
+    const content = readFileSync(path, "utf8");
+    // A generated token file defines the full color ramps, so its shades are the source and not strays
+    if (content.startsWith("/* acp:tokens")) continue;
+    content.split("\n").forEach((line, index) => {
       for (const match of line.matchAll(/(?<![&\w])#(?:[0-9a-fA-F]{6}|[0-9a-fA-F]{3})\b/g)) {
         const where = `${relative(root, path)}:${index + 1} ${match[0]}`;
         if (!allowed.has(normalise(match[0]))) strays.push(where);
@@ -116,6 +119,8 @@ function hook() {
     const writes = input.command.split(/&&|\|\||;|\n|\|/).map(part => part.trim())
       .some(part => redirected.test(part) || (writer.test(part) && named.test(part)));
     if (writes) refuse(["a command would write to or remove DESIGN.md or the color lock"]);
+    const handoff = input.command.split(/&&|\|\||;|\n|\|/).some(part => /^\S*(?:python[\d.]*|py)(?:\.exe)?\b.*handoff\.py/.test(part.trim()) && !part.includes("--dry-run"));
+    if (handoff) refuse(["the palette hand-off would rewrite the colors in DESIGN.md. Use --dry-run to see what would differ"]);
     return;
   }
   if (!input.file_path) return;
