@@ -56,6 +56,7 @@ The `/` names work in Claude Code. Elsewhere, ask by name: "use the vibe-setup s
 | [Project map](.claude/skills/vibe-docs/templates/structure.md) | A layout chosen for your project, with what every file does, kept current |
 | [Artistic palettes](.claude/skills/vibe-design/artistic-palettes/guide.md) | A palette made for each project from real artists' combinations, with contrast checked |
 | [Text, buttons, movement](.claude/skills/vibe-design/type-buttons-motion.md) | Agreed one at a time, shown on a page, then written into `DESIGN.md` |
+| [Screen patterns](.claude/skills/vibe-polish/screen-patterns.md) | When to merge columns, use a menu, dropdown, tabs or icons, with a before and after page |
 | [Color taste](.claude/skills/vibe-design/color-taste.md) | Rules for palettes that feel chosen, and [15 ready ones](.claude/skills/vibe-design/palettes-ready.md) with a gallery |
 | [Font choosing](.claude/skills/vibe-design/font-choosing.md) | 74 pairings and 1,976 families, text sizes, and a page to compare looks |
 | [Penpot screens](.claude/skills/vibe-design/penpot.md) | After the design is agreed, the AI can draw your screens for you to approve |

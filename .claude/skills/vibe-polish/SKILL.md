@@ -7,7 +7,7 @@ disable-model-invocation: true
 # Make it feel finished
 
 1. Read [ui-rules.md](ui-rules.md), `DESIGN.md` and `docs/words.md` if present.
-2. List the screens. For each, note what is missing: loading, empty, error, success, hints, confirmations, motion, wording.
+2. Picture each screen and run the six questions in [screen-patterns.md](screen-patterns.md). List the screens. For each, note what is missing: loading, empty, error, success, hints, confirmations, motion, wording.
 3. Report as a table: screen, what's missing, suggested piece (code like `T3`), why.
 4. For each suggestion give the person two ways to see it: the code in [assets/preview.html](assets/preview.html) (they open the file in a browser) and the repo or demo link from [patterns.md](patterns.md).
 5. Ask which to add. Add one shared version of each piece and reuse it everywhere. Never two toast systems.

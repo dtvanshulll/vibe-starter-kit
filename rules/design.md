@@ -8,6 +8,9 @@
 - No emoji used as icons; use one icon set.
 - No purple-to-blue gradients, random glows or fake numbers and reviews.
 
+## Layout
+Related details share a column. Extra row actions go in a three-dot menu. Pick the control that fits the number of choices. Add icons where they help. Details: [screen patterns](../.claude/skills/vibe-polish/screen-patterns.md), to read before any screen.
+
 ## Read more
 
 - [Apple Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines)
