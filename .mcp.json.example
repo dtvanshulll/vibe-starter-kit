@@ -16,6 +16,13 @@
     "penpot": {
       "type": "http",
       "url": "https://design.penpot.app/mcp/stream"
+    },
+    "better-icons": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "better-icons@1.0.4"
+      ]
     }
   }
 }

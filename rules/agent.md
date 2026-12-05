@@ -3,6 +3,17 @@
 - Search for existing code before writing new code.
 - After two failed fixes, stop guessing: reproduce, read the error, find the cause.
 
+## Decide, don't ask
+The person wants an AI that handles the details. **Decide these yourself**, then say what you chose in a few lines so they can change it:
+
+- What stays on screen and what goes in menus, filters or sections that open
+- Which options a screen needs at all. Leave out what the requirements don't call for
+- Which control, which icon, how details share columns
+- Text sizes, button style, movement and the default screen parts, within `DESIGN.md` or the recommended choice
+- Names of files and functions, and where they go
+
+**Ask only about:** what the app should do, rules about their work or money, the overall look and colors, installing, deleting, publishing, sharing, spending, secrets, or two readings that lead to different apps. Put such questions together, each with your recommendation, so one reply answers them.
+
 ## Keep a log
 `kit/log.md` lets the person see what was done without reading the chat. After each step or task, add a short entry **at the top**:
 

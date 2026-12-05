@@ -2,6 +2,41 @@
 
 Never invent SVG paths or use emoji as icons. Pick **one set** for the whole app and record it in `DESIGN.md`.
 
+## Buttons get icons without asking
+A button whose meaning has a familiar picture gets that icon **beside its words**. Same meaning, same icon, everywhere. Skip it where no icon fits better than the word.
+
+| Meaning | Lucide name | Meaning | Lucide name |
+|---|---|---|---|
+| Add, create | `plus` | History | `history` |
+| Add a person | `user-plus` | Date | `calendar` |
+| Search | `search` | Phone | `phone` |
+| Filter | `list-filter` | People | `users` |
+| Edit | `pencil` | Groups | `layers` |
+| Remove | `trash-2` | Home | `house` |
+| Save | `save` | Settings | `settings` |
+| Done, confirm | `check` | Back | `arrow-left` |
+| Close, cancel | `x` | Undo | `undo-2` |
+| More actions | `ellipsis-vertical` | Refresh | `refresh-cw` |
+| Send | `send` | Open elsewhere | `external-link` |
+| Message, reminder | `message-circle` | Share | `share-2` |
+| Copy | `copy` | Show | `eye` |
+| Download | `download` | Hide | `eye-off` |
+| Upload | `upload` | Sign in | `log-in` |
+| Backup | `hard-drive-download` | Sign out | `log-out` |
+| Print | `printer` | Information | `info` |
+| Receipt | `receipt` | Warning | `triangle-alert` |
+| Money in rupees | `indian-rupee` | Success | `circle-check` |
+
+## Get the files
+Free [Iconify](https://iconify.design) service, no key, 200+ sets. Needs internet and Node.js once; the saved files then work offline.
+
+```bash
+node .claude/skills/vibe-design/icons.mjs search receipt
+node .claude/skills/vibe-design/icons.mjs get plus search trash-2 --out static/icons
+```
+
+It refuses files containing scripts or outside links. Fetch only what screens use. Prefer a tool your AI can call? The [better-icons](https://github.com/better-auth/better-icons) MCP server is in `.mcp.json.example` (switch on only after a yes).
+
 ## Sets
 
 | Set | Icons | License | Repo |

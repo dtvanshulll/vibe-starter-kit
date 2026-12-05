@@ -1,6 +1,6 @@
 # Agree the text, buttons and movement
 
-Colors are only part of a look. After colors are picked and **before** saving `DESIGN.md` as final, take these one at a time. Show each on [parts.html](assets/parts.html) or on a Penpot board, say which you'd pick and why, then wait.
+Colors are only part of a look. After colors are picked, **choose all three yourself** to suit the people and the app, show them together on [parts.html](assets/parts.html) or one Penpot board, say why in a line each, and ask once: "Keep these, or change any?"
 
 ## 1. Text
 | Choice | Body | Page title | Fits |
