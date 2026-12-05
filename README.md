@@ -22,12 +22,15 @@ npx skills add dtvanshulll/vibe-starter-kit
 |---|---|
 | `/vibe-setup` | Asks about you and your project, suggests what you need |
 | `/vibe-start` | Walks the whole chain, asking before each step |
+| `/vibe-prompt` | Turns a short message into a clear brief by asking questions |
 | `/vibe-idea` | Makes the idea clear |
 | `/vibe-stack` | Suggests tools for your kind of app |
 | `/vibe-docs` | Writes goal, requirements and other notes |
 | `/vibe-design` | Suggests designs from the collections, writes `DESIGN.md` |
 | `/vibe-plan` | Splits the work into small tasks |
 | `/vibe-build` | Builds one task |
+| `/vibe-polish` | Adds missing loaders, toasts, hints and motion, the same way everywhere |
+| `/vibe-preview` | Opens your running app on a phone through a temporary Cloudflare link |
 | `/vibe-test` | Proves it works |
 | `/vibe-audit` | Finds problems without changing code |
 | `/vibe-ship` | Puts it online |
@@ -40,6 +43,11 @@ The `/` names work in Claude Code. Elsewhere, ask by name: "use the vibe-setup s
 | Part | Contains |
 |---|---|
 | [Stacks](.claude/skills/vibe-stack/stacks/README.md) | Suggested tools, best repos, folders, do and don't for 12 kinds of app |
+| [Interface rules](.claude/skills/vibe-polish/ui-rules.md) | Which toast, loader, tooltip and words to use |
+| [Pieces and repos](.claude/skills/vibe-polish/patterns.md) | Libraries for each, plus a [preview page](.claude/skills/vibe-polish/assets/preview.html) to download and open |
+| [Icons](.claude/skills/vibe-design/icons.md) | Where to fetch real icons |
+| [Current code](.claude/skills/vibe-test/modern-code.md) | Catch old-style code, with Google's Modern Web Guidance |
+| [Choosing a stack](.claude/skills/vibe-stack/repos.md) | What each tool is good and weak at |
 | [Design collections](.claude/skills/vibe-design/collections.md) | 134 brand and 67 style `DESIGN.md` files |
 | [DESIGN.md structure](.claude/skills/vibe-design/structure.md) | Google's format, a blank template and [Google's examples](.claude/skills/vibe-design/google-examples/README.md) |
 | [Colors](.claude/skills/vibe-design/palettes.md) | Google's color references, [373 schemes](.claude/skills/vibe-design/color-collection.md), repos, skills, do and don't |

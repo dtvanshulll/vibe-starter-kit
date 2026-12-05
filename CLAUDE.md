@@ -8,6 +8,7 @@
 @rules/web.md
 @rules/design.md
 @rules/animation.md
+@.claude/skills/vibe-polish/ui-rules.md
 
 ## Claude Code
 

@@ -1,12 +1,14 @@
 ---
 name: vibe-start
-description: Walks through the whole workflow one step at a time (setup, idea, stack, documents, design, plan, build, test, audit, ship), asking before each step.
+description: Walks through the whole workflow one step at a time (setup, prompt, idea, stack, documents, design, plan, build, polish, test, audit, ship), asking before each step.
 disable-model-invocation: true
 ---
 
 # The whole chain
 
-Order: **setup → idea → stack → docs → design → plan → build → test → audit → ship**
+Order: **setup → prompt → idea → stack → docs → design → plan → build → polish → test → audit → ship**
+
+`/vibe-preview` (see it on a phone) can happen any time the app runs.
 
 1. Read `docs/progress.md` if it exists.
 2. Check each step's gate against the real files, in order. The first gate that fails is where the project is.

@@ -1,0 +1,24 @@
+---
+name: vibe-polish
+description: Reviews screens for missing loading, empty, error, toast, tooltip and animation pieces, suggests which to use with preview and repo links, and adds the ones the person picks.
+disable-model-invocation: true
+---
+
+# Make it feel finished
+
+1. Read [ui-rules.md](ui-rules.md), `DESIGN.md` and `docs/words.md` if present.
+2. List the screens. For each, note what is missing: loading, empty, error, success, hints, confirmations, motion, wording.
+3. Report as a table: screen, what's missing, suggested piece (code like `T3`), why.
+4. For each suggestion give the person two ways to see it: the code in [assets/preview.html](assets/preview.html) (they open the file in a browser) and the repo or demo link from [patterns.md](patterns.md).
+5. Ask which to add. Add one shared version of each piece and reuse it everywhere. Never two toast systems.
+6. Check each in the running app: slow network, empty data, a forced failure, keyboard only, phone width.
+
+**Gate:** the screens the person picked pass the list at the end of ui-rules.md.
+
+## Always
+- Use plain words and explain technical ones.
+- Follow the project's `rules/` folder if it has one.
+- Never claim something works or was tested unless you ran it and saw the result.
+- Ask before installing, deleting, publishing, sharing or spending money.
+- Never ask for passwords or secret keys in the chat.
+- When done, suggest the next step and wait.

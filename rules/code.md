@@ -11,3 +11,5 @@
 
 - [Google Style Guides](https://google.github.io/styleguide/)
 - [Airbnb JavaScript guide](https://github.com/airbnb/javascript)
+
+- Write code for the versions installed now. Check current docs before using a library from memory ([how](../.claude/skills/vibe-test/modern-code.md))

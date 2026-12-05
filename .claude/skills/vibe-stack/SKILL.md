@@ -16,6 +16,8 @@ Pick what the person can maintain, not what is fashionable.
 
 **Gate:** the person agreed with `docs/stack.md`.
 
+For comparing tools or looking beyond these pages: [repos.md](repos.md).
+
 ## Always
 - Use plain words and explain technical ones.
 - Follow the project's `rules/` folder if it has one.

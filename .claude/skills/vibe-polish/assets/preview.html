@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interface pieces preview</title>
+<style>
+:root{--bg:#F7F8F9;--surface:#FFFFFF;--text:#16191D;--quiet:#4D5661;--primary:#1F5FBF;--on:#FFFFFF;--line:#C9CFD6;--bad:#A82F1B;--good:#1F6B43}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,sans-serif}
+main{max-width:1040px;margin:0 auto;padding:24px 24px 240px}
+h1{margin:0 0 4px;line-height:1.2}h2{font-size:1rem;margin:0 0 12px}
+p{margin:0 0 12px}.quiet{color:var(--quiet);font-size:.875rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:20px}
+button,input{font:inherit;min-height:40px;border-radius:6px}
+button{padding:0 14px;border:1px solid var(--line);background:var(--surface);color:var(--text);cursor:pointer;transition:transform 120ms ease-out}
+button:active{transform:scale(.97)}
+button.main{background:var(--primary);border-color:var(--primary);color:var(--on)}
+button.bad{background:var(--bad);border-color:var(--bad);color:#fff}
+button:disabled{opacity:.6;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+input{width:100%;border:1px solid var(--line);padding:0 12px;margin-bottom:4px}
+input[aria-invalid="true"]{border-color:var(--bad)}
+.error{color:var(--bad);font-size:.875rem}
+:focus-visible{outline:3px solid var(--primary);outline-offset:2px}
+#toasts,#alerts{position:fixed;right:16px;display:flex;flex-direction:column;gap:8px;width:min(360px,calc(100% - 32px));bottom:16px}
+#alerts{bottom:auto;top:16px}
+.toast{background:var(--text);color:#fff;border-radius:8px;padding:12px 16px;display:flex;gap:12px;align-items:center;justify-content:space-between;animation:in 200ms ease-out}
+.toast.bad{background:var(--bad)}
+.toast button{background:transparent;color:inherit;border-color:currentColor;min-height:32px}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+.bar{height:12px;border-radius:6px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;width:100%;background:var(--primary);transform-origin:left;transform:scaleX(0);transition:transform 300ms}
+.bone{height:14px;border-radius:4px;background:var(--line);margin-bottom:10px;animation:pulse 1.2s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.45}}
+.spin{display:inline-block;width:14px;height:14px;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;animation:turn .7s linear infinite;vertical-align:-2px}
+@keyframes turn{to{transform:rotate(360deg)}}
+.tipwrap{position:relative;display:inline-block}
+.tip{position:absolute;left:50%;bottom:calc(100% + 8px);transform:translateX(-50%);background:var(--text);color:#fff;font-size:.8125rem;padding:4px 8px;border-radius:4px;white-space:nowrap;visibility:hidden}
+.tipwrap:hover .tip,.tipwrap:focus-within .tip{visibility:visible}
+.tipwrap.closed .tip{visibility:hidden}
+.pop{border:1px solid var(--line);border-radius:8px;padding:16px;max-width:280px;color:var(--text)}
+.banner{background:#FFF4D6;border:1px solid #8A6A00;border-radius:6px;padding:10px 12px;margin-bottom:12px}
+dialog{border:1px solid var(--line);border-radius:10px;padding:24px;max-width:360px}
+dialog::backdrop{background:rgba(0,0,0,.45)}
+.box{border:1px dashed var(--line);border-radius:8px;padding:20px;text-align:center;margin-bottom:12px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<h1>Interface pieces</h1>
+<p class="quiet">Click things. Each code matches the rules in ui-rules.md. Tell your AI "use T3 here".</p>
+<div class="grid">
+<section class="card"><h2>Toasts</h2><div class="row">
+<button type="button" data-toast="ok">T1 Success</button>
+<button type="button" data-toast="fail">T2 Error</button>
+<button type="button" data-toast="undo">T3 Undo</button></div>
+<p class="quiet" style="margin-top:12px">T1 leaves in 4s, T3 in 8s, T2 stays. Hover pauses.</p></section>
+
+<section class="card"><h2>L1 Button loading</h2><button type="button" class="main" id="save">Save member</button><p class="quiet" style="margin-top:12px">Same width while busy.</p></section>
+
+<section class="card"><h2>L2 Skeleton</h2><div id="list" aria-live="polite"><p>Asha Rao, active</p><p>Dev Shah, expires soon</p><p>Mia Cole, active</p></div><button type="button" id="reload">Reload list</button></section>
+
+<section class="card"><h2>L3 Progress</h2><div class="bar" role="progressbar" aria-label="Import" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="bar"><i></i></div><p class="quiet" id="progress" style="margin-top:8px">Not started</p><button type="button" id="import">Import members</button></section>
+
+<section class="card"><h2>H1 Icon button tooltip</h2><span class="tipwrap"><button type="button" aria-label="Print card">&#9113;</button><span class="tip" role="tooltip">Print card</span></span><p class="quiet" style="margin-top:12px">Hover or Tab to it. Esc closes.</p></section>
+
+<section class="card"><h2>H2 and F1 Field hint and error</h2><form id="form" novalidate><label for="email">Email</label><input id="email" type="email" aria-describedby="hint"><p class="quiet" id="hint">We send the receipt here</p><button>Add member</button></form></section>
+
+<section class="card"><h2>H3 Popover</h2><button type="button" popovertarget="pop">What is a grace period?</button><div class="pop" id="pop" popover>Days after expiry when a member can still enter. Set it in Settings.</div></section>
+
+<section class="card"><h2>H4 Why it's disabled</h2><button type="button" disabled>Renew membership</button><p class="quiet" style="margin-top:8px">Add a payment method first</p></section>
+
+<section class="card"><h2>D1 Delete forever</h2><button type="button" id="delete">Delete member</button>
+<dialog id="confirm" aria-labelledby="confirm-title"><h2 id="confirm-title">Delete Asha Rao?</h2><p>Their payment history is deleted too. This can't be undone.</p><form method="dialog" class="row"><button value="cancel" autofocus>Cancel</button><button class="bad" value="delete">Delete member</button></form></dialog></section>
+
+<section class="card"><h2>B1 Page banner</h2><div class="banner" role="status">You're offline. Changes will save when you reconnect.</div></section>
+
+<section class="card"><h2>E1 First time</h2><div class="box"><p><b>No members yet</b></p><button type="button" class="main">Add member</button></div></section>
+
+<section class="card"><h2>E2 No results and E3 Failed</h2><div class="box"><p>No members match "zed"</p><button type="button">Clear search</button></div><div class="box"><p>Couldn't load members</p><button type="button">Try again</button></div></section>
+</div>
+</main>
+<div id="toasts" role="status"></div>
+<div id="alerts" role="alert"></div>
+<script>
+const byId=id=>document.getElementById(id);
+function toast(text,{bad=false,action,life}={}){
+  const area=byId(bad?"alerts":"toasts");
+  const item=document.createElement("div");item.className="toast"+(bad?" bad":"");
+  const label=document.createElement("span");label.textContent=text;item.append(label);
+  const button=document.createElement("button");button.type="button";button.textContent=action||"Close";
+  button.onclick=()=>{item.remove();if(action==="Undo")toast("Member restored",{life:4000});if(action==="Try again")toast("Member saved",{life:4000})};
+  item.append(button);area.append(item);
+  while(area.children.length>3)area.firstChild.remove();
+  if(!life)return;
+  let timer;const start=()=>timer=setTimeout(()=>item.remove(),life);const stop=()=>clearTimeout(timer);
+  item.onmouseenter=stop;item.onmouseleave=start;item.addEventListener("focusin",stop);item.addEventListener("focusout",start);start();
+}
+const toasts={ok:()=>toast("Reminder sent",{life:4000}),fail:()=>toast("Couldn't save. Check your connection.",{bad:true,action:"Try again"}),undo:()=>toast("Member archived",{action:"Undo",life:8000})};
+document.querySelectorAll("[data-toast]").forEach(button=>button.onclick=toasts[button.dataset.toast]);
+byId("save").onclick=event=>{const button=event.currentTarget;button.style.width=button.offsetWidth+"px";button.disabled=true;const spinner=document.createElement("span");spinner.className="spin";spinner.setAttribute("aria-label","Saving");button.replaceChildren(spinner);setTimeout(()=>{button.disabled=false;button.textContent="Save member";button.style.width=""},900)};
+byId("reload").onclick=()=>{const list=byId("list");const rows=[...list.children];list.replaceChildren(...[70,90,60].map(width=>{const bone=document.createElement("div");bone.className="bone";bone.style.width=width+"%";return bone}));setTimeout(()=>list.replaceChildren(...rows),2000)};
+byId("import").onclick=event=>{const button=event.currentTarget;button.disabled=true;let done=0;const timer=setInterval(()=>{done+=10;byId("bar").setAttribute("aria-valuenow",done);byId("bar").firstElementChild.style.transform="scaleX("+done/100+")";byId("progress").textContent=done+" of 100 members";if(done===100){clearInterval(timer);button.disabled=false;toast("100 members imported",{life:4000})}},1100)};
+byId("delete").onclick=()=>{const dialog=byId("confirm");dialog.returnValue="";dialog.showModal();dialog.onclose=()=>{if(dialog.returnValue==="delete")toast("Member deleted",{life:4000})}};
+byId("form").onsubmit=event=>{event.preventDefault();const input=byId("email"),hint=byId("hint"),good=input.value.includes("@")&&input.validity.valid;input.setAttribute("aria-invalid",String(!good));hint.className=good?"quiet":"error";hint.textContent=good?"We send the receipt here":"Enter an email like name@example.com";if(good)toast("Member added",{life:4000})};
+const wrap=document.querySelector(".tipwrap");
+document.addEventListener("keydown",event=>{if(event.key==="Escape")wrap.classList.add("closed")});
+wrap.addEventListener("mouseleave",()=>wrap.classList.remove("closed"));wrap.addEventListener("focusout",()=>wrap.classList.remove("closed"));
+</script>
+</body>
+</html>

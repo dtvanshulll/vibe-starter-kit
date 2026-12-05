@@ -17,6 +17,11 @@ disable-model-invocation: true
 
 **Gate:** the task's "done when" is shown to be true. Then suggest `/vibe-test`.
 
+## While building screens
+- Follow [the interface rules](../vibe-polish/ui-rules.md). When a screen needs a piece, say which one and why, with its preview code and repo link from [patterns](../vibe-polish/patterns.md), for example: "Use T3 (undo toast) here". Wait for the choice if it isn't settled yet.
+- Before writing a web screen piece, offer to look up the current way with [modern-code.md](../vibe-test/modern-code.md).
+- Once the app runs, mention `/vibe-preview` to try it on a phone.
+
 ## Always
 - Use plain words and explain technical ones.
 - Follow the project's `rules/` folder if it has one.

@@ -25,6 +25,10 @@ Then:
 5. Make sure `.gitignore` contains `.env` before any secret file exists.
 6. Write the answers to `docs/progress.md`.
 
+## Also
+- If the answer to question 2 is short or vague, suggest `/vibe-prompt`.
+- If the app has screens, ask whether they want to try it on a phone while building. If yes, check `cloudflared --version` and explain `/vibe-preview`.
+
 ## Always
 - Use plain words and explain technical ones.
 - Follow the project's `rules/` folder if it has one.

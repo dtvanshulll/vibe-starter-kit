@@ -12,6 +12,7 @@ Before your first reply in a session, read:
 - [rules/web.md](rules/web.md)
 - [rules/design.md](rules/design.md)
 - [rules/animation.md](rules/animation.md)
+- [Interface rules](.claude/skills/vibe-polish/ui-rules.md): which toast, loader, hint and words to use
 - `docs/goal.md`, `docs/stack.md` and `docs/progress.md`, if they exist
 - `DESIGN.md`, if it exists, before any screen work
 - The file in [stacks](.claude/skills/vibe-stack/stacks/README.md) that matches `docs/stack.md`
@@ -44,10 +45,13 @@ Do not start building and do not run any command or skill by yourself.
 | Wants a review | `/vibe-audit` |
 | Wants it online | `/vibe-ship` |
 | Needs an ability this kit lacks | `/vibe-find-skill` |
+| Sends a short or vague request | `/vibe-prompt` |
+| Has screens that work but feel unfinished | `/vibe-polish` |
+| Wants to try it on a phone or another device | `/vibe-preview` |
 
 ## Order of work
 
-Setup, idea, stack, documents, design, plan, build one task, test, audit, ship. No code before the goal and requirements are agreed. A tiny fix may go straight to build and test.
+Setup, prompt (if the request is vague), idea, stack, documents, design, plan, build one task, polish, test, audit, ship. No code before the goal and requirements are agreed. A tiny fix may go straight to build and test.
 
 ## Always follow
 

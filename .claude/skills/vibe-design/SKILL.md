@@ -18,6 +18,8 @@ If there is already a brand or a `DESIGN.md`, keep it and only point out problem
 
 **Gate:** `DESIGN.md` exists and the person agreed with it.
 
+Icons: follow [icons.md](icons.md) and record the chosen set in `DESIGN.md`.
+
 ## Always
 - Use plain words.
 - Follow `rules/design.md` and `rules/animation.md` if the project has them.

@@ -16,6 +16,12 @@ For a new project, build the plan from the matching type in [test plans](https:/
 
 **Gate:** tests pass, and anything not tested is listed plainly.
 
+## Old-style code
+Also offer the checks in [modern-code.md](modern-code.md) and report what they find.
+
+## Unfinished screens
+Check screens against [the interface rules](../vibe-polish/ui-rules.md). If pieces are missing, suggest `/vibe-polish`.
+
 ## Always
 - Use plain words and explain technical ones.
 - Follow the project's `rules/` folder if it has one.
