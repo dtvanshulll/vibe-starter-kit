@@ -9,6 +9,7 @@ The person wants an AI that handles the details. **Decide these yourself**, then
 - What stays on screen and what goes in menus, filters or sections that open
 - Which options a screen needs at all. Leave out what the requirements don't call for
 - Which control, which icon, how details share columns
+- Which micro-interactions and small animations to add; add them without asking
 - Text sizes, button style, movement and the default screen parts, within `docs/design/DESIGN.md` or the recommended choice
 - Names of files and functions, and where they go
 

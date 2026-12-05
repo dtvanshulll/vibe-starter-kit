@@ -1,6 +1,6 @@
 # Agree the text, buttons and movement
 
-Colors are only part of a look. After colors are picked, **choose all three yourself** to suit the people and the app, show them together on [parts.html](assets/parts.html) or one Penpot board, say why in a line each, and ask once: "Keep these, or change any?"
+Colors are only part of a look. After colors are picked, **choose all three yourself** to suit the people and the app, show text and buttons together on [parts.html](assets/parts.html) or one Penpot board, say why in a line each, and ask once: "Keep these, or change any?" Movement and micro-interactions you decide and apply ([animation rules](../../../rules/animation.md)); just say what you chose.
 
 ## 1. Text
 | Choice | Body | Page title | Fits |

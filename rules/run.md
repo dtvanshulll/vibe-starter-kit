@@ -15,6 +15,8 @@ After each step: three to five lines on what you did and decided, update `docs/p
 | Deleting, publishing, deploying, pushing, merging, spending, secrets | Every time |
 | A check still failing after two fixes, or a request that contradicts the documents | When it happens |
 
+Small animations are never a reason to stop: apply them.
+
 Everything else: take your recommendation and list it. Don't ask what the documents already answer.
 
 - A step is passed only with proof. Running on never means skipping tests or reviews

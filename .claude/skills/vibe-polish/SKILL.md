@@ -10,10 +10,10 @@ disable-model-invocation: true
 2. Picture each screen and run the six questions in [screen-patterns.md](screen-patterns.md). List the screens. For each, note what is missing: loading, empty, error, success, hints, confirmations, motion, wording.
 3. Report as a table: screen, what's missing, suggested piece (code like `T3`), why.
 4. For each suggestion give the person two ways to see it: the code in [assets/preview.html](assets/preview.html) (they open the file in a browser) and the repo or demo link from [patterns.md](patterns.md).
-5. Ask which to add. Add one shared version of each piece and reuse it everywhere. Never two toast systems.
+5. **Add micro-interactions and small animations directly** ([animation rules](../../../rules/animation.md)). Ask only about larger pieces or anything that needs a paid item or a new install. Add one shared version of each and reuse it everywhere. Never two toast systems.
 6. Check each in the running app: slow network, empty data, a forced failure, keyboard only, phone width.
 
-**Gate:** the screens the person picked pass the list at the end of ui-rules.md.
+**Gate:** the screens pass the list at the end of ui-rules.md.
 
 Locked colors stay as they are; see [color lock](../vibe-design/color-lock.md). Check [micro-interactions](micro-interactions.md) on copy, save, delete and switches. Run the two passes in [slop-checks.md](slop-checks.md). Check screens against [signs of generic design](../vibe-design/design-rules/unslop/signs.md).
 

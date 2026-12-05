@@ -2,6 +2,8 @@
 
 The small answer to an action: Copy turning into a tick, a button sinking when pressed, a switch sliding. **Don't write these from scratch, and don't keep a list of them here.** Fetch from the sources below.
 
+**Choose and apply them yourself, without asking**, following [what looks good](../../../rules/animation.md).
+
 ## Fetch the effect
 [transitions.dev](https://github.com/Jakubantalik/transitions.dev) has ready CSS for icon swap (copy to tick), success check, checkbox, toggle, toast, tooltip, error shake, skeleton and many more, with no framework needed ([see them](https://transitions.dev)).
 

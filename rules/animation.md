@@ -7,6 +7,19 @@
 - Never use `transition: all`.
 - The person can click or type without waiting for it to end.
 - Respect `prefers-reduced-motion`.
+
+## Apply small animations without asking
+Choose and add micro-interactions yourself, wherever they fit, and say in a line what you added. A person who wants a different one will ask. This includes fetching free effects from [the ready sources](../.claude/skills/vibe-polish/micro-interactions.md). Paid items, installing skills or adding packages still need a yes.
+
+## What looks good
+- **Answer something the person did.** No movement just to decorate
+- The more often an action happens, the quieter and faster it is; keyboard actions barely move
+- Press feedback about 100 to 150 ms, opening 150 to 250 ms, closing faster. Use the `motion` values in `DESIGN.md`
+- Things appear from where they came: a menu from its button, a panel from its side
+- One character across the app; the same action always gets the same effect
+- Work tools stay calm: no bounce, tilt, particles or shimmering headings. Playful or showpiece sites may, in a few places
+- Never make someone wait for an animation, or move what they are about to click
+- Unsure? Use less
 - Nothing loops forever without a reason.
 - Actions repeated all day get little or no movement.
 
