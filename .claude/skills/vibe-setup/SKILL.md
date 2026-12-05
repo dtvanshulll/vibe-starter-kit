@@ -24,6 +24,7 @@ Then:
 4. Offer extra skills only if there is a real gap.
 5. Make sure `.gitignore` contains `.env` before any secret file exists.
 6. Write the answers to `docs/progress.md`.
+7. If their AI tool doesn't read `AGENTS.md` or `CLAUDE.md`, create the file it does read with a line pointing to `AGENTS.md` (Gemini CLI: `GEMINI.md` containing `@AGENTS.md`). Check the tool's current documentation first.
 
 ## Also
 - If the answer to question 2 is short or vague, suggest `/vibe-prompt`.

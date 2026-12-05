@@ -1,6 +1,6 @@
 ---
 name: vibe-docs
-description: Creates a project's documents (goal, requirements, stack, design, tasks, rules, testing, progress) from ready templates.
+description: Creates a project's documents (goal, requirements, stack, architecture, tasks, rules, testing, progress) from ready templates.
 disable-model-invocation: true
 ---
 
@@ -13,16 +13,17 @@ Templates are in `templates/` next to this file.
    - `goal.md`: what and why
    - `requirements.md`: what the first version must do, each item testable
    - `stack.md`: tools chosen, why, cost, and an alternative
-   - `design.md`: folders, saved information, who may see it
+   - `architecture.md`: folders, saved information, who may see it. How it **looks** is `docs/design/DESIGN.md`; never create a second design file
    - `structure.md`: the folder layout that suits **this** project, and what every file does. Start from the "Folders" part of the matching [stack page](../vibe-stack/stacks/README.md), keep only what this project needs, say why, name one alternative and get a yes. In a project that already has code, map what is there instead of rearranging it
-   - `testing.md`: how we know it works
+   - `testing/plan.md` (from `templates/testing-plan.md`): how we know it works
    - `progress.md`: done, doing, next, stuck
+   Every document goes inside `docs/`. Only `README.md`, `CLAUDE.md`, `AGENTS.md` and `LICENSE` stay at the top.
 3. Add the rules from `templates/rules.md` to the project's `CLAUDE.md` or `AGENTS.md`, keeping what is already there. Then suggest a few project lines (test and run commands, hard limits) using the [guide](claude-md-guide.md), and wait for a yes.
 4. Before choosing any tool or package, check it exists and is maintained. If you can't check, say so.
 5. Fill documents from what the person said. Mark guesses as guesses and ask about them.
 6. Make sure `.env` is listed in `.gitignore` before any secret file exists.
 
-If the project has screens, suggest `/vibe-design` next for `DESIGN.md`. If the tools aren't chosen yet, suggest `/vibe-stack` first.
+If the project has screens, suggest `/vibe-design` next for `docs/design/DESIGN.md`. If the tools aren't chosen yet, suggest `/vibe-stack` first.
 
 After requirements and stack are agreed, `/vibe-pick` suggests repos for them.
 

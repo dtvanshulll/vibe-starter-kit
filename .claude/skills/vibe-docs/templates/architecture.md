@@ -1,5 +1,7 @@
 # How it is built
 
+How it looks is in `design/DESIGN.md`.
+
 Tools are listed in [stack.md](stack.md).
 
 **Folders** (change to match your project):

@@ -3,6 +3,7 @@
 > **The kit wins where they differ:**
 > - `<skill>` is this folder: `.claude/skills/vibe-design/artistic-palettes`. If `python3` is missing, use `python`. No Python at all? Use [ready palettes](../palettes-ready.md)
 > - **Locked colors:** if `docs/design-lock.json` exists, don't run `handoff.py` except with `--dry-run`. Show what would differ instead
+> - Our design file is `docs/design/DESIGN.md`: always pass `--project-dir docs/design --design-dir palette`.
 > - Don't use `--claude-md yes`. The kit already tells the AI to read `DESIGN.md`
 > - Show three candidates that differ in warmth, lightness and mood, on this app's own screen when you can
 > - Talk in plain words: say "main color" and "page color", and keep color-science terms out unless asked
@@ -139,8 +140,8 @@ mechanism (`prefers-color-scheme` plus a `[data-theme]` override).
 ### 8. Hand off
 
 ```bash
-python3 <skill>/scripts/handoff.py --tokens <tmp>/tokens.json --project-dir . --dry-run
-python3 <skill>/scripts/handoff.py --tokens <tmp>/tokens.json --project-dir . --claude-md yes --user-confirmed [--notes FILE]
+python3 <skill>/scripts/handoff.py --tokens <tmp>/tokens.json --project-dir docs/design --design-dir palette --dry-run
+python3 <skill>/scripts/handoff.py --tokens <tmp>/tokens.json --project-dir docs/design --design-dir palette --claude-md yes --user-confirmed [--notes FILE]
 ```
 
 This writes `design/palette.json` (source of truth), `design/tokens.css` (primitives, semantic `--color-*`,

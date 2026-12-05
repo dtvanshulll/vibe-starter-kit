@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 1. Find out what is needed:
    - **They asked for something:** use that.
-   - **Otherwise, from the requirements:** read `docs/requirements.md` (or `docs/brief.md`), `docs/stack.md` and `docs/design.md`. List every requirement and the ready-made pieces it implies, including hidden ones. "Give each member a card" means QR or barcode and printing; "remind them before expiry" means dates and email.
+   - **Otherwise, from the requirements:** read `docs/requirements.md` (or `docs/brief.md`), `docs/stack.md` and `docs/architecture.md`. List every requirement and the ready-made pieces it implies, including hidden ones. "Give each member a card" means QR or barcode and printing; "remind them before expiry" means dates and email.
    - No requirements written yet: ask what they need, or suggest `/vibe-docs`.
 2. Look it up:
    - Earlier finds for this project: `docs/finds.md`

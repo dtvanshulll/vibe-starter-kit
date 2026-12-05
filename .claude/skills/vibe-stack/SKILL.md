@@ -10,7 +10,7 @@ disable-model-invocation: true
 2. Open [stacks/README.md](stacks/README.md), then only the one or two matching files.
 3. Recommend one stack and one alternative in plain words. Say why, for this person.
 4. Check current official docs for setup commands, versions and pricing. If you can't, say the information may be out of date.
-5. On agreement, write `docs/stack.md` and the folder plan in `docs/design.md`. Run setup commands only after a yes, and pin the versions installed.
+5. On agreement, write `docs/stack.md` and the folder plan in `docs/architecture.md`. Run setup commands only after a yes, and pin the versions installed.
 
 Pick what the person can maintain, not what is fashionable.
 

@@ -6,7 +6,7 @@ General guidance. Same content and same colors can look messy or clear depending
 Before drawing any screen:
 1. List the main **journeys** (things a person does from start to finish).
 2. Rank each by **how important** and **how often**. Use `docs/goal.md`; don't make up usage numbers, say it is your estimate.
-3. Show the ranking as a short table and carry on; the person corrects it if wrong. Keep it in `docs/design.md`.
+3. Show the ranking as a short table and carry on; the person corrects it if wrong. Keep it in `docs/architecture.md`.
 
 | Rank | Gets | Example: coaching fees |
 |---|---|---|
@@ -25,7 +25,7 @@ Before drawing any screen:
 | Cards | Equal padding on all sides |
 | Thumbs, on phones | Main buttons and rows 48 tall, 8 between buttons |
 
-Desktop tools can be tighter. A target should never be under 24 by 24 ([WCAG](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html)); phones want about 44 to 48 ([Apple](https://developer.apple.com/design/human-interface-guidelines/buttons), [Material](https://m3.material.io/foundations/designing/structure)). Name the values in `DESIGN.md`.
+Desktop tools can be tighter. A target should never be under 24 by 24 ([WCAG](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html)); phones want about 44 to 48 ([Apple](https://developer.apple.com/design/human-interface-guidelines/buttons), [Material](https://m3.material.io/foundations/designing/structure)). Name the values in `docs/design/DESIGN.md`.
 
 **Compare:** [space-and-focus.html](assets/space-and-focus.html).
 

@@ -26,7 +26,7 @@ npx skills add dtvanshulll/vibe-starter-kit
 | `/vibe-idea` | Makes the idea clear |
 | `/vibe-stack` | Suggests tools for your kind of app |
 | `/vibe-docs` | Writes goal, requirements and other notes |
-| `/vibe-design` | Suggests designs from the collections, writes `DESIGN.md` |
+| `/vibe-design` | Suggests designs from the collections, writes `docs/design/DESIGN.md` |
 | `/vibe-plan` | Splits the work into small tasks |
 | `/vibe-build` | Builds one task |
 | `/vibe-polish` | Adds missing loaders, toasts, hints and motion, the same way everywhere |
@@ -55,16 +55,18 @@ The `/` names work in Claude Code. Elsewhere, ask by name: "use the vibe-setup s
 | [Framework skills](.claude/skills/vibe-pick/frameworks.md) | React, FastAPI, Expo, Python, plus big lists |
 | [Project map](.claude/skills/vibe-docs/templates/structure.md) | A layout chosen for your project, with what every file does, kept current |
 | [Artistic palettes](.claude/skills/vibe-design/artistic-palettes/guide.md) | A palette made for each project from real artists' combinations, with contrast checked |
-| [Text, buttons, movement](.claude/skills/vibe-design/type-buttons-motion.md) | Agreed one at a time, shown on a page, then written into `DESIGN.md` |
+| [Text, buttons, movement](.claude/skills/vibe-design/type-buttons-motion.md) | Agreed one at a time, shown on a page, then written into `docs/design/DESIGN.md` |
 | [Screen patterns](.claude/skills/vibe-polish/screen-patterns.md) | When to merge columns, use a menu, dropdown, tabs or icons, with a before and after page |
 | [Libraries by part](.claude/skills/vibe-pick/components.md) | Choices for dropdowns, dates, menus, tables, toasts, charts and more |
 | [Icons for buttons](.claude/skills/vibe-design/icons.md) | Pick an icon style and fetch method per project; which icon means what |
 | [Machine-made check](.claude/skills/vibe-polish/slop-checks.md) | What fits each kind of site, habits to catch, an optional checker |
 | [Space and focus](.claude/skills/vibe-polish/space-and-focus.md) | Spacing scale, ranking what people do most, with a before and after phone screen |
+| [Visual hierarchy](.claude/skills/vibe-polish/visual-hierarchy.md) | Text levels, color jobs, buttons, and how to audit them |
 | [Color taste](.claude/skills/vibe-design/color-taste.md) | Rules for palettes that feel chosen, and [15 ready ones](.claude/skills/vibe-design/palettes-ready.md) with a gallery |
 | [Font choosing](.claude/skills/vibe-design/font-choosing.md) | 74 pairings and 1,976 families, text sizes, and a page to compare looks |
 | [Penpot screens](.claude/skills/vibe-design/penpot.md) | After the design is agreed, the AI can draw your screens for you to approve |
-| [Kit log](kit/log.md) | A plain record of what the AI did in your project |
+| [Your documents](docs/README.md) | Everything about your project, in `docs/`: design, audits, tests, progress and the AI's log |
+| [Documents rule](rules/docs.md) | Every AI tool reads them before a task and updates them after |
 | [Color lock](.claude/skills/vibe-design/color-lock.md) | Once agreed, colors can't be changed by accident |
 | [Design rules](.claude/skills/vibe-design/design-rules/README.md) | Checks borrowed from Unslop, Hallmark and Meng To |
 | [Good CLAUDE.md](.claude/skills/vibe-docs/claude-md-guide.md) | What to put in your AI's instruction file, and what it costs |

@@ -26,7 +26,7 @@ Ten text pairs in each were calculated from the color codes and all reach at lea
 
 ## Codes
 
-Copy a block into the `colors:` part of `DESIGN.md`.
+Copy a block into the `colors:` part of `docs/design/DESIGN.md`.
 
 <details>
 <summary><b>Mango</b>: orange, sand gray, amber highlight</summary>

@@ -10,7 +10,7 @@
 | [Material Theme Builder](https://material-foundation.github.io/material-theme-builder/) | Make a full theme from a starting color |
 | [web.dev color](https://web.dev/learn/css/color) and [contrast](https://web.dev/articles/color-and-contrast-accessibility) | Color on the web, readably |
 
-## How to write it in DESIGN.md
+## How to write it in docs/design/DESIGN.md
 
 ```yaml
 colors:

@@ -8,8 +8,8 @@ import { existsSync, readFileSync, readdirSync, writeFileSync, mkdirSync } from 
 import { dirname, extname, join, relative, resolve } from "node:path";
 
 const root = resolve(process.env.CLAUDE_PROJECT_DIR || process.cwd());
-const designFile = join(root, "DESIGN.md");
-const lockFile = join(root, "docs", "design-lock.json");
+const designFile = join(root, "docs", "design", "DESIGN.md");
+const lockFile = join(root, "docs", "design", "design-lock.json");
 const styleTypes = new Set([".css", ".scss", ".less", ".html", ".jsx", ".tsx", ".vue", ".svelte", ".js", ".ts", ".py", ".dart"]);
 const skippedFolders = new Set(["node_modules", ".git", ".venv", "venv", "dist", "build", ".next", "target", ".claude", "docs", "example", "data", "__pycache__"]);
 
@@ -102,7 +102,7 @@ function complete() {
 }
 
 function lock() {
-  if (existsSync(lockFile)) return fail("Colors are already locked. Only the person may unlock them, by deleting docs/design-lock.json.");
+  if (existsSync(lockFile)) return fail("Colors are already locked. Only the person may unlock them, by deleting docs/design/design-lock.json.");
   const colors = paletteOf(readFileSync(designFile, "utf8"));
   if (!Object.keys(colors).length) return fail("No colors found in the block at the top of DESIGN.md.");
   mkdirSync(dirname(lockFile), { recursive: true });
@@ -142,7 +142,7 @@ function hook() {
   const input = request.tool_input ?? {};
   const { colors } = readLock();
   if (typeof input.command === "string") {
-    const guarded = String.raw`["']?[^\s"';|&]*(?:design-lock\.json|(?<!docs[\\/])\bDESIGN\.md)`;
+    const guarded = String.raw`["']?[^\s"';|&]*(?:design-lock\.json|\bDESIGN\.md|docs[\\/]design[\\/]?(?=["\'\s;|&]|$))`;
     const redirected = new RegExp(String.raw`>\s*` + guarded);
     const writer = /^(?:rm|mv|cp|del|tee|truncate|sed\s+(?:\S+\s+)*-i\S*|Set-Content|Add-Content|Out-File|Remove-Item|Move-Item|Copy-Item|Clear-Content)\b/;
     const named = new RegExp(guarded);
@@ -170,7 +170,7 @@ function hook() {
 
 function refuse(problems) {
   console.error("Blocked: the colors are final.\n" + problems.map(problem => "- " + problem).join("\n") +
-    "\nTell the person what you wanted to change and why. Adding new things is fine. Only they can unlock, by deleting docs/design-lock.json.");
+    "\nTell the person what you wanted to change and why. Adding new things is fine. Only they can unlock, by deleting docs/design/design-lock.json.");
   process.exit(2);
 }
 

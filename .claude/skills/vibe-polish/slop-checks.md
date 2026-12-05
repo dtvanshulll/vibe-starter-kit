@@ -1,6 +1,6 @@
 # Does it look machine-made?
 
-**General guidance, not law.** A habit below is a problem when it was reached for without thinking. If the brief asks for it, keep it. `DESIGN.md` and the person's choices come first.
+**General guidance, not law.** A habit below is a problem when it was reached for without thinking. If the brief asks for it, keep it. `docs/design/DESIGN.md` and the person's choices come first.
 
 ## Start from the kind of site
 | Kind | Usually fits | Usually doesn't |

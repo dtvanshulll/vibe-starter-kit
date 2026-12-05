@@ -34,7 +34,7 @@ Use every part of [DESIGN.template.md](DESIGN.template.md), which follows [Googl
 
 ```bash
 node .claude/skills/vibe-design/design-lock.mjs complete
-npx -p @google/design.md@0.4.0 designmd lint DESIGN.md
+npx -p @google/design.md@0.4.0 designmd lint docs/design/DESIGN.md
 ```
 
 The first lists what is missing. Google's tool checks references and contrast, but **passes files with no button states or movement at all**, so don't rely on it alone. Fix, then [lock the colors](color-lock.md).

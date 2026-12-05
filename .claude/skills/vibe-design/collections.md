@@ -6,13 +6,13 @@ Hundreds of ready design files. Pick one close to what you want, then make it yo
 
 ## Grab one
 
-Open a name below, copy the file into your project root as `DESIGN.md`. Or from the terminal (swap `linear.app` for another folder name):
+Open a name below, copy the file to `docs/design/DESIGN.md`. Or from the terminal (swap `linear.app` for another folder name):
 
 ```bash
-curl -o DESIGN.md https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/linear.app/DESIGN.md
+curl -o docs/design/DESIGN.md https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/linear.app/DESIGN.md
 ```
 
-*It overwrites an existing `DESIGN.md` without asking. Look first.*
+*It overwrites an existing file without asking. Look first.*
 
 > The brand files are studies of public websites, not official brand kits. Borrow the thinking. Don't ship a copy of someone's brand, logo or paid font.
 

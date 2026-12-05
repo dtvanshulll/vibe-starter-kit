@@ -11,7 +11,7 @@ Ask the person before installing. Read the `SKILL.md` first.
 | [ui-ux-pro-max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Searchable styles, palettes, font pairs | `npx skills add nextlevelbuilder/ui-ux-pro-max-skill --skill ui-ux-pro-max` | Runs Python scripts; MIT |
 | [design-taste-frontend](https://github.com/Leonxlnx/taste-skill) | Company and landing sites that look less AI-made | `npx skills add Leonxlnx/taste-skill --skill design-taste-frontend` | Runs Node scripts, opinionated; MIT |
 | [design-md (brands)](https://github.com/arumwu/design-md-skill) | "Make it feel like this brand" | `npx skills add arumwu/design-md-skill` | Few installs so far; MIT |
-| [design-md (Stitch)](https://github.com/google-labs-code/stitch-skills) | Writing `DESIGN.md` from Google Stitch screens | `npx skills add google-labs-code/stitch-skills --skill design-md` | Needs Stitch and its MCP server; Apache-2.0 |
+| [design-md (Stitch)](https://github.com/google-labs-code/stitch-skills) | Writing `docs/design/DESIGN.md` from Google Stitch screens | `npx skills add google-labs-code/stitch-skills --skill design-md` | Needs Stitch and its MCP server; Apache-2.0 |
 | [color-palette](https://github.com/jezweb/claude-skills) | A full palette from one brand color | `npx skills add jezweb/claude-skills --skill color-palette` | Writes Tailwind v4 styles; MIT |
 | [better-typography](https://github.com/jakubkrehel/skills) | Type scale, spacing, wrapping | `npx skills add jakubkrehel/skills --skill better-typography` | MIT |
 | [emil-design-eng](https://github.com/emilkowalski/skills) | Animation and small interaction details | `npx skills add emilkowalski/skills --skill emil-design-eng` | MIT |

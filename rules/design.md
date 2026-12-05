@@ -1,10 +1,11 @@
 # Looks
 
-- Follow `DESIGN.md`. If it is missing, suggest `/vibe-design`.
+- Follow `docs/design/DESIGN.md`. If it is missing, suggest `/vibe-design`.
 - Use only the colors and sizes named there.
 - One accent color, used rarely.
 - Normal text has at least 4.5:1 contrast.
 - Spacing from one scale, usually 8, 16, 24 (4 for tiny gaps). Closer inside a group than between groups.
+- Text levels must be distinct at a glance: [visual hierarchy](../.claude/skills/vibe-polish/visual-hierarchy.md).
 - What people do most stands out most: [space and focus](../.claude/skills/vibe-polish/space-and-focus.md).
 - No emoji used as icons; use one icon set.
 - No purple-to-blue gradients, random glows or fake numbers and reviews.
@@ -27,4 +28,4 @@ Related details share a column. Extra row actions go in a three-dot menu. Pick t
 - Colors, text sizes, spacing, corner shapes and shadows are named variables in **one** theme file. Screens use the names, never raw values
 - Buttons and inputs come in a few named sizes, defined once. No one-off heights
 - A piece used twice (button, card, status label, empty state) becomes one shared component
-- Once `docs/design-lock.json` exists, colors don't change. Say what you would change and why
+- Once `docs/design/design-lock.json` exists, colors don't change. Say what you would change and why

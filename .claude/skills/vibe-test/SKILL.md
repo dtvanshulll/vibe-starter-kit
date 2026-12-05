@@ -6,13 +6,15 @@ disable-model-invocation: true
 
 # Stage 5: prove it works
 
-For a new project, build the plan from the matching type in [test plans](https://github.com/dtvanshulll/vibe-coding-handbook/blob/main/resources/guides/test-plans.md) and save it in `docs/testing.md`.
+For a new project, build the plan from the matching type in [test plans](https://github.com/dtvanshulll/vibe-coding-handbook/blob/main/resources/guides/test-plans.md) and save it in `docs/testing/plan.md`.
 
-1. Read `docs/testing.md`. Run the project's test command. Paste the real result.
+1. Read `docs/testing/plan.md`. Run the project's test command. Paste the real result.
 2. Try: the normal case, empty input, wrong input, very long input, double click, slow or no internet, logged out, and one user reaching another user's data. Skip what can't apply and say so.
 3. For a screen, open it and use it. If you can't, give the person exact steps and wait for what they saw.
 4. For each bug: write how to reproduce it, add a failing test, find the cause, fix it, run all tests again.
 5. Never weaken or delete a test to make it pass.
+
+6. Save the results in `docs/testing/YYYY-MM-DD-report.md`: what ran, what passed, what failed, what wasn't tested.
 
 **Gate:** tests pass, and anything not tested is listed plainly.
 
@@ -30,7 +32,7 @@ List the project's real files and compare them with `docs/structure.md` both way
 
 ## Design checks
 
-If `docs/design-lock.json` exists, run the [color check](../vibe-design/color-lock.md) and show the output. Design checks may add things; they never change locked colors.
+If `docs/design/design-lock.json` exists, run the [color check](../vibe-design/color-lock.md) and show the output. Design checks may add things; they never change locked colors.
 
 ## Before saying it works
 

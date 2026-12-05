@@ -3,7 +3,7 @@
 **Pick a look**
 
 ```text
-My app is [what] for [who]. Suggest two looks from my DESIGN.md options and say why. Don't change code.
+My app is [what] for [who]. Suggest two looks from my docs/design/DESIGN.md options and say why. Don't change code.
 ```
 
 **Find the generic bits**

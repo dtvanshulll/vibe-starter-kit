@@ -1,6 +1,6 @@
 # Text sizes, line height and length
 
-A starting scale for apps. Put the chosen numbers in `DESIGN.md` and in **one** place in the code.
+A starting scale for apps. Put the chosen numbers in `docs/design/DESIGN.md` and in **one** place in the code.
 
 | Role | Used for | Size | Line height | Weight |
 |---|---|---|---|---|

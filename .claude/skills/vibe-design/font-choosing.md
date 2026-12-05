@@ -7,7 +7,7 @@ Don't offer the same safe font every time. Work it out:
 3. **Pick three that are far apart**, for example one serif, one rounded, one sharp. Not three similar sans fonts, and not the same three as last time.
 4. **Show them** in [font-picker.html](assets/font-picker.html): copy it to `docs/`, replace `SAMPLE` with this project's real words and `LOOKS` with your three, each with its own layout, shape and colors. The page warns when two looks are too alike.
 5. **Check** in that page: `1 l I` and `0 O` look different, numbers line up, the currency sign and other languages show in the chosen font.
-6. **Set sizes and line heights** for every text role in `DESIGN.md`, following [type sizes](type-sizes.md).
+6. **Set sizes and line heights** for every text role in `docs/design/DESIGN.md`, following [type sizes](type-sizes.md).
 7. **In the real app**, keep the font files with the app (from Fontsource, version pinned, after a yes) so it works offline and under strict security headers.
 
 Want to see more? Offer three new ones, as often as they like.

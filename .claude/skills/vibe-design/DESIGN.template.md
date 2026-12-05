@@ -219,7 +219,7 @@ components:
 ---
 
 ## Overview
-Who uses this, where, and how it should feel. Two or three sentences.
+Who uses this and where. Then one **specific** reference, a real object, place or tradition rather than adjectives, and what that thing would never do. Say the main journey and what must stand out.
 
 ## Colors
 What each color is for. `primary` marks the main action and the current place, nothing else. `line` divides; `field-line` outlines inputs.

@@ -24,7 +24,7 @@ A general guide, no need to ask. Add each **where the screen has that situation*
 | Hover, pressed, focus and disabled looks | Every button, link, row and field |
 | No movement when the device asks for reduced motion | Always |
 
-Looks and timings come from `DESIGN.md`; which one to use is in [interface rules](../.claude/skills/vibe-polish/ui-rules.md).
+Looks and timings come from `docs/design/DESIGN.md`; which one to use is in [interface rules](../.claude/skills/vibe-polish/ui-rules.md).
 
 ## Read more
 

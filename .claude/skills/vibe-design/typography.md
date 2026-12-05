@@ -10,7 +10,7 @@
 | [Fonts Knowledge](https://fonts.google.com/knowledge) | Lessons on choosing and pairing |
 | [web.dev typography](https://web.dev/learn/design/typography) | Text on real screens |
 
-## How to write it in DESIGN.md
+## How to write it in docs/design/DESIGN.md
 
 ```yaml
 typography:

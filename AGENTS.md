@@ -1,9 +1,12 @@
 # Rules for the AI in this project
 
+**For every AI tool**, whatever instruction file it normally reads. Everything in `rules/` applies to you.
+
 ## Read these every time
 
 Before your first reply in a session, read these. Skip any your tool has already loaded:
 
+- [rules/docs.md](rules/docs.md): use the documents every time
 - [rules/do-and-dont.md](rules/do-and-dont.md)
 - [rules/thinking.md](rules/thinking.md)
 - [rules/agent.md](rules/agent.md)
@@ -15,8 +18,8 @@ Before your first reply in a session, read these. Skip any your tool has already
 - [rules/design.md](rules/design.md)
 - [rules/animation.md](rules/animation.md)
 - Before screen work only: [interface rules](.claude/skills/vibe-polish/ui-rules.md), for which toast, loader, hint and words to use
-- `docs/goal.md`, `docs/stack.md`, `docs/structure.md` and `docs/progress.md`, if they exist
-- `DESIGN.md`, if it exists, before any screen work
+- `docs/goal.md`, `docs/stack.md`, `docs/structure.md` and `docs/progress.md`, if they exist (and again before each task, see rules/docs.md)
+- `docs/design/DESIGN.md`, if it exists, before any screen work
 - The file in [stacks](.claude/skills/vibe-stack/stacks/README.md) that matches `docs/stack.md`
 
 ## First message

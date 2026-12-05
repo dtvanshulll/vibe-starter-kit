@@ -1,5 +1,6 @@
 @AGENTS.md
 
+@rules/docs.md
 @rules/do-and-dont.md
 @rules/thinking.md
 @rules/agent.md
@@ -15,6 +16,6 @@
 
 The files above are already loaded: don't open them again.
 
-Before any screen work, read `DESIGN.md` and [the interface rules](.claude/skills/vibe-polish/ui-rules.md).
+Before any screen work, read `docs/design/DESIGN.md` and [the interface rules](.claude/skills/vibe-polish/ui-rules.md).
 
 The commands in `.claude/skills/` are started only by the person typing them. If the person says yes to a step you suggested, read that skill's `SKILL.md` and follow it.

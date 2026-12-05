@@ -53,7 +53,7 @@ A whole set keeps parts looking alike. Pick one, then add single libraries only 
 | Drag and drop | [dnd-kit](https://github.com/clauderic/dnd-kit) | [Sortable](https://github.com/SortableJS/Sortable) |
 
 ## Before installing
-- Read the license and current docs. Give it the colors and sizes from `DESIGN.md`, not its own
+- Read the license and current docs. Give it the colors and sizes from `docs/design/DESIGN.md`, not its own
 - One library per job. Never two toast or two dialog systems
 - Offline apps and strict safety headers: install it into the project and serve the files yourself, no outside links
 - Record the choice and exact version in `docs/stack.md`

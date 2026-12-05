@@ -1,6 +1,6 @@
 # Icons: fetch real ones, don't draw them
 
-Never invent SVG paths or use emoji as icons. Pick **one set** for the whole app and record it in `DESIGN.md`.
+Never invent SVG paths or use emoji as icons. Pick **one set** for the whole app and record it in `docs/design/DESIGN.md`.
 
 ## Choose for each project
 Ask **once per project**, in the same message as the look question, with your recommendation. Don't carry the answer over from another project.
@@ -16,7 +16,7 @@ Ask **once per project**, in the same message as the look question, with your re
 | **The framework's icon package** | React, Vue and similar | One more dependency |
 | **No icons, or only a few** | Reading and marketing pages | Nothing |
 
-Record both answers in `docs/stack.md`, and the set in `DESIGN.md`.
+Record both answers in `docs/stack.md`, and the set in `docs/design/DESIGN.md`.
 
 ## Icons on buttons, without asking
 General guidance: it helps most in apps and tools. Marketing and reading pages often do better with words.

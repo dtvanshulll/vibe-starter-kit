@@ -22,7 +22,7 @@ Check, citing file and line for every finding:
 - **Speed:** measured, not guessed.
 - **Documents:** anything in `docs/` that no longer matches the code.
 
-Write `docs/audit.md`: each finding with how serious (must fix, should fix, nice to have), where, why it matters, and the fix. List what you could not check. Then ask which to fix, and fix one at a time.
+Write `docs/audits/YYYY-MM-DD-audit.md` (a new file each time): each finding with how serious (must fix, should fix, nice to have), where, why it matters, and the fix. List what you could not check. Then ask which to fix, and fix one at a time.
 
 This is a first look, not a professional security test. Say that in the report.
 
@@ -34,12 +34,15 @@ Scanners and safety skills: [quality.md](../vibe-pick/quality.md).
 Go through each of these and give a table: rule, followed or not, proof (file and line).
 
 1. Every rule in `CLAUDE.md`, `AGENTS.md` and `rules/`
-2. `DESIGN.md`: colors, fonts, text sizes, spacing, shapes, components, words. Run the [color check](../vibe-design/color-lock.md)
+2. `docs/design/DESIGN.md`: colors, fonts, text sizes, spacing, shapes, components, words. Run the [color check](../vibe-design/color-lock.md)
 3. **One place for shared values:** colors, text sizes, spacing, corner shapes, button and input sizes. List every raw value or one-off size, and every piece copied instead of shared
 4. Documents match the code: `docs/structure.md` against real files, and no outdated or contradicting lines in `docs/progress.md`
 5. Screens against [signs of generic design](../vibe-design/design-rules/unslop/signs.md)
 
 Suggest fixes in order of how much they will hurt later. Report color problems; never recolor. If the same mistake keeps showing up, suggest one line for `CLAUDE.md` using the [guide](../vibe-docs/claude-md-guide.md).
+
+## Is the order of importance right?
+Audit every screen with the table in [visual hierarchy](../vibe-polish/visual-hierarchy.md), including text levels and buttons. Use installed design skills as a second opinion.
 
 ## Does it feel like real software?
 Picture each screen and answer the six questions in [screen patterns](../vibe-polish/screen-patterns.md). Report each weak spot with a suggested fix. Then run the two passes in [slop checks](../vibe-polish/slop-checks.md), judging by the kind of site.
