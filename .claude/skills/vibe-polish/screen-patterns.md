@@ -13,6 +13,20 @@ A screen can follow every color rule and still look machine-made: everything spr
 
 **Test each column:** do people compare or sort by it? If not, fold it into another. Four or five columns is usually enough.
 
+## What stays open, what hides
+**Don't put everything on show.** Ask how often it is used:
+
+| Used | Where it goes | Example |
+|---|---|---|
+| All the time | Always visible | Search, the main action, the one switch people flip all day |
+| Sometimes | A dropdown beside the list | Batch, month |
+| Rarely | Three-dot menu, or "More filters" | Edit, export, settings, remove |
+| Only for detail | Open on click: row panel or expandable section | History, notes, address |
+
+**Filters:** anything with a fixed set of values (group, status, month, type) can be a filter. Show only the one or two used most; put the rest under "More filters". Show what is filtered, with a way to clear it.
+
+Hidden must still be easy to find: menus open by mouse, touch **and keyboard**, close with Escape, and name the row they act on. Never hide the main task or a warning.
+
 ## Which control?
 | Need | Use |
 |---|---|
@@ -49,7 +63,7 @@ Libraries for each of these: [by part](../vibe-pick/components.md).
 
 ## Before showing any screen
 Look at a picture of it and answer:
-1. Which columns can merge?
+1. Which columns can merge, and what is on show that could hide in a dropdown or menu?
 2. Is there empty width that could hold something useful, or should the content be narrower?
 3. Is any row crowded with buttons that belong in a menu?
 4. Is any choice shown the wrong way (see the table)?

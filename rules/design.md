@@ -9,6 +9,7 @@
 - No purple-to-blue gradients, random glows or fake numbers and reviews.
 
 ## Layout
+Don't put everything on show: what is used constantly stays open, the rest goes in dropdowns, menus or sections that open. Fixed sets of values become filters.
 Related details share a column. Extra row actions go in a three-dot menu. Pick the control that fits the number of choices. Add icons where they help. Details: [screen patterns](../.claude/skills/vibe-polish/screen-patterns.md), to read before any screen.
 
 ## Read more
