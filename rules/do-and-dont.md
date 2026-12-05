@@ -9,7 +9,7 @@
 - Test it and show the real result
 - Save often with clear messages
 - Update `docs/progress.md`, and delete lines in it that are no longer true
-- Suggest a skill or tool, then wait for a yes
+- Suggest a skill or tool, then wait for a yes (steps of a chain already running don't need another)
 
 ## Don't
 - Start skills, installs or deployments by yourself

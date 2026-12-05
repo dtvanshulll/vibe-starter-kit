@@ -29,4 +29,4 @@ The files in `superpowers/` come from [Superpowers](https://github.com/obra/supe
 - Never claim something works or was tested unless you ran it and saw the result.
 - Ask before installing, deleting, merging, publishing or spending money.
 - Never ask for passwords or secret keys in the chat.
-- When done, suggest the next step and wait.
+- When finished, continue if a chain is running ([run rules](../../../rules/run.md)); otherwise suggest the next step and wait.

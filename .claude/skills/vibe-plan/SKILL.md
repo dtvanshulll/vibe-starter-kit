@@ -42,4 +42,4 @@ List every screen part and animation, and which will be fetched, using [librarie
 - Never claim something works or was tested unless you ran it and saw the result.
 - Ask before installing, deleting, publishing or spending money.
 - Never ask for passwords or secret keys in the chat.
-- When this step is finished, suggest the next one and wait.
+- When finished, continue if a chain is running ([run rules](../../../rules/run.md)); otherwise suggest the next step and wait.

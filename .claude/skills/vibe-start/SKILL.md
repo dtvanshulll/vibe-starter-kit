@@ -1,6 +1,6 @@
 ---
 name: vibe-start
-description: Walks through the whole workflow one step at a time (setup, prompt, idea, stack, documents, design, pick, plan, build, polish, test, audit, ship), asking before each step.
+description: Runs the whole workflow (setup, prompt, idea, stack, documents, design, pick, plan, build, polish, test, audit) after one yes, stopping only for reviews, installs and risky actions.
 disable-model-invocation: true
 ---
 
@@ -16,11 +16,11 @@ Order: **setup → prompt → idea → stack → docs → design → pick → pl
 
 1. Read `docs/progress.md` if it exists.
 2. Check each step's gate against the real files, in order. The first gate that fails is where the project is.
-3. Say which step is next, what it will do and what it writes. Ask: "Start it?"
-4. On a yes, read `../vibe-<step>/SKILL.md` and follow it.
-5. When its gate passes, update `docs/progress.md`, report briefly and go back to step 3.
+3. Say where it will start and where it will stop (see [run rules](../../../rules/run.md)). Ask once: "Run on from here?"
+4. On a yes, follow each step's `../vibe-<step>/SKILL.md` and keep going.
+5. When a gate passes, update `docs/progress.md`, report briefly and start the next step. If they prefer step by step, wait after each one.
 
-Build and test repeat for each task. Skip design for projects with no screens. If the person skips a gate, write that and the risk in `docs/progress.md`.
+Build and test repeat for each task. Skip design for projects with no screens. `/vibe-ship` always needs its own yes. If the person skips a gate, write that and the risk in `docs/progress.md`.
 
 ## Always
 - Use plain words and explain technical ones.
@@ -30,4 +30,4 @@ Build and test repeat for each task. Skip design for projects with no screens. I
 - Never claim something works or was tested unless you ran it and saw the result.
 - Ask before installing, deleting, publishing or spending money.
 - Never ask for passwords or secret keys in the chat.
-- When this step is finished, suggest the next one and wait.
+- When finished, continue if a chain is running ([run rules](../../../rules/run.md)); otherwise suggest the next step and wait.

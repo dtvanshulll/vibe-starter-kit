@@ -1,0 +1,22 @@
+# Run on, don't keep asking
+
+Nothing starts by itself. Once the person types `/vibe-start`, or says yes to running on, **one yes covers the whole chain**. Move from step to step without asking "shall I start?".
+
+Order: setup, prompt (if vague), idea, stack, documents, design and screens, pick, plan, build each task, polish, test, audit. For each step read `.claude/skills/vibe-<step>/SKILL.md` and follow it. Where it says "suggest the next step and wait", a running chain means continue.
+
+After each step: three to five lines on what you did and decided, update `docs/progress.md` and `docs/log.md`, carry on.
+
+## Stop only for these
+| Stop | How often |
+|---|---|
+| The look and screens, for review | Once, before building. Again only if they change |
+| The install list, with versions and licenses | Once, with the plan |
+| Questions only the person can answer (what the app does, money or work rules) | Together, each with your recommendation |
+| Deleting, publishing, deploying, pushing, merging, spending, secrets | Every time |
+| A check still failing after two fixes, or a request that contradicts the documents | When it happens |
+
+Everything else: take your recommendation and list it. Don't ask what the documents already answer.
+
+- A step is passed only with proof. Running on never means skipping tests or reviews
+- Never ship without a separate yes
+- "Stop" stops at once. "Step by step" means wait after every step from then on

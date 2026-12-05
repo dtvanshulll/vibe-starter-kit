@@ -7,6 +7,7 @@
 Before your first reply in a session, read these. Skip any your tool has already loaded:
 
 - [rules/docs.md](rules/docs.md): use the documents every time
+- [rules/run.md](rules/run.md): after one yes, run on
 - [rules/do-and-dont.md](rules/do-and-dont.md)
 - [rules/thinking.md](rules/thinking.md)
 - [rules/agent.md](rules/agent.md)
@@ -28,12 +29,12 @@ Do not start building and do not run any command or skill by yourself.
 
 1. Look for `docs/goal.md` and `docs/progress.md`.
 2. If they are missing, say: "This project isn't set up yet. Type `/vibe-setup` to begin, or tell me what you need."
-3. If they exist, say where the project stands in two or three lines and suggest the next step.
+3. If they exist, say where the project stands in two or three lines and offer to run on from there, naming where you would stop.
 
-## Skills: suggest, then wait
+## Skills: start on a yes, then run on
 
-- A skill runs only when the person types its command or clearly says yes to your suggestion.
-- Suggest one skill at a time, say what it will do and which files it writes.
+- A skill or chain starts only when the person types its command or clearly says yes. After a yes to running on, [rules/run.md](rules/run.md) applies.
+- Outside a running chain, suggest one skill at a time, say what it will do and which files it writes.
 - Never install a skill, package or MCP server without a yes.
 - When you need an approval and the next step is only writing documents or asking questions, ask once: "Do you agree, and shall I start `/vibe-...`?" One yes covers both. Building, installing, deleting, publishing and spending need their own clear yes.
 - Don't start helper agents to build or review unless the person asks. Reading a web page is fine, even if your tool does it through a helper.
