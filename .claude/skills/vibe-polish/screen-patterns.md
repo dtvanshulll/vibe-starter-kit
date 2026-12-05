@@ -68,7 +68,9 @@ Look at a picture of it and answer:
 3. Is any row crowded with buttons that belong in a menu?
 4. Is any choice shown the wrong way (see the table)?
 5. Where are icons missing, and where are they only noise?
-6. Would the person find their most common task in one click?
+6. Would the person find their most common task in one click, and does it [stand out most](space-and-focus.md)?
+
+Also check spacing against the same page.
 
 Fix, then show, and say what you changed.
 

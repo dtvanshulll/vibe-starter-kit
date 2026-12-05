@@ -38,7 +38,7 @@ Other AI tools and self-hosted Penpot: see the help page.
 2. Add the colors, fonts, sizes, spacing and corner shapes from `DESIGN.md` to the Penpot file as shared styles, then use only those.
 3. First draw a **parts board**: every text role with its size, buttons in each state, a field with an error, status chips and a notice. Get it approved.
 4. Draw the screen with realistic made-up content, at phone and desktop width. No real people's data.
-Lay screens out with [screen patterns](../vibe-polish/screen-patterns.md).
+Lay screens out with [screen patterns](../vibe-polish/screen-patterns.md) and [space and focus](../vibe-polish/space-and-focus.md).
 5. Export a picture, look at it yourself, fix what is wrong, then ask the person.
 6. After the first is approved, draw the rest.
 7. Record in `docs/design.md` which screens were approved, and add a `kit/log.md` entry for each screen drawn.

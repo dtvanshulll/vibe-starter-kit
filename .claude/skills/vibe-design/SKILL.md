@@ -21,6 +21,9 @@ If there is already a brand or a `DESIGN.md`, keep it and only point out problem
 
 Icons: [icons.md](icons.md), "Choose for each project": ask which style and how to fetch, then record them.
 
+## What stands out
+Before drawing screens, rank the main journeys and set spacing with [space and focus](../vibe-polish/space-and-focus.md).
+
 ## See the screens first
 For a project with screens, once the colors are locked, suggest connecting **Penpot** and follow [penpot.md](penpot.md): the AI draws the screens there for approval before building. A no is fine.
 

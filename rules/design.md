@@ -4,7 +4,8 @@
 - Use only the colors and sizes named there.
 - One accent color, used rarely.
 - Normal text has at least 4.5:1 contrast.
-- Spacing in steps of 4 pixels.
+- Spacing from one scale, usually 8, 16, 24 (4 for tiny gaps). Closer inside a group than between groups.
+- What people do most stands out most: [space and focus](../.claude/skills/vibe-polish/space-and-focus.md).
 - No emoji used as icons; use one icon set.
 - No purple-to-blue gradients, random glows or fake numbers and reviews.
 

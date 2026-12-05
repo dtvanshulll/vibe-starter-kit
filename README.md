@@ -60,6 +60,7 @@ The `/` names work in Claude Code. Elsewhere, ask by name: "use the vibe-setup s
 | [Libraries by part](.claude/skills/vibe-pick/components.md) | Choices for dropdowns, dates, menus, tables, toasts, charts and more |
 | [Icons for buttons](.claude/skills/vibe-design/icons.md) | Pick an icon style and fetch method per project; which icon means what |
 | [Machine-made check](.claude/skills/vibe-polish/slop-checks.md) | What fits each kind of site, habits to catch, an optional checker |
+| [Space and focus](.claude/skills/vibe-polish/space-and-focus.md) | Spacing scale, ranking what people do most, with a before and after phone screen |
 | [Color taste](.claude/skills/vibe-design/color-taste.md) | Rules for palettes that feel chosen, and [15 ready ones](.claude/skills/vibe-design/palettes-ready.md) with a gallery |
 | [Font choosing](.claude/skills/vibe-design/font-choosing.md) | 74 pairings and 1,976 families, text sizes, and a page to compare looks |
 | [Penpot screens](.claude/skills/vibe-design/penpot.md) | After the design is agreed, the AI can draw your screens for you to approve |
