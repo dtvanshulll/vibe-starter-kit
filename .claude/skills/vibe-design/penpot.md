@@ -5,7 +5,13 @@
 It's optional. Skip it for projects with no screens.
 
 ## When to suggest it
-Right after `DESIGN.md` is agreed and the colors are locked. Say: "Want to see your screens in Penpot before we build? I can help you connect it." Then wait.
+Right after `DESIGN.md` is agreed and the colors are locked. Most people don't know the name, so **explain it first**, in words like these:
+
+> **Penpot** is a free-to-start, open-source design tool that runs in your web browser, a bit like Figma. It's a drawing board for app screens. If you connect it, I can draw your screens there so you can look at them and ask for changes before I write any code. Changing a drawing is much cheaper than changing a built app. You'll need an account, and it's optional.
+>
+> Want to try it?
+
+Then wait. If they ask what MCP is: it's the plug that lets me work inside another tool.
 
 ## Tell the person first
 - They need a Penpot account. The hosted site listed a free plan when checked on 2026-12-05; current limits are on [the pricing page](https://penpot.app/pricing)
