@@ -3,6 +3,8 @@
 @rules/docs.md
 @rules/run.md
 @rules/tokens.md
+@.claude/skills/vibe-lean/caveman/caveman.md
+@.claude/skills/vibe-lean/ponytail/ponytail.md
 @rules/do-and-dont.md
 @rules/thinking.md
 @rules/agent.md

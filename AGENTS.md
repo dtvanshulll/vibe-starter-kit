@@ -9,6 +9,7 @@ Before your first reply in a session, read these. Skip any your tool has already
 - [rules/docs.md](rules/docs.md): use the documents every time
 - [rules/run.md](rules/run.md): after one yes, run on
 - [rules/tokens.md](rules/tokens.md): read little, say little
+- Always active: [caveman](.claude/skills/vibe-lean/caveman/caveman.md) (how to talk) and [ponytail](.claude/skills/vibe-lean/ponytail/ponytail.md) (how to build); the kit's rules win where they differ
 - [rules/do-and-dont.md](rules/do-and-dont.md)
 - [rules/thinking.md](rules/thinking.md)
 - [rules/agent.md](rules/agent.md)

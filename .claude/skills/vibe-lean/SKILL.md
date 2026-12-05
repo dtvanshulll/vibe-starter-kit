@@ -23,7 +23,7 @@ Ask what they want, or take it from their words. Open **only** that guide.
 | Move data or change formats | [migration](caveman/migration.md) |
 | Only check that it's done | [verify-and-stop](caveman/verify-and-stop.md) |
 
-**Normally on, without this command:** the short [token rules](../../../rules/tokens.md). The caveman voice itself starts only when asked; "normal mode" ends it.
+**Always on, without this command:** the caveman and ponytail guides, through the [token rules](../../../rules/tokens.md). "Normal mode" ends them for the session.
 
 ## Where this kit differs, the kit wins
 - Plain, simple words for the person, whatever the guide says
@@ -33,4 +33,4 @@ Ask what they want, or take it from their words. Open **only** that guide.
 ## Credits
 Copied unchanged: [caveman](https://github.com/JuliusBrussee/caveman) by Julius Brussee ([Apache-2.0](caveman/LICENSE.txt), [notice](caveman/NOTICE.txt)) and [ponytail](https://github.com/DietrichGebert/ponytail) by DietrichGebert ([MIT](ponytail/LICENSE.txt)). "Caveman" is its author's trademark.
 
-**Not included:** caveman's proxy, cloud service, command-line tool and the guides that need them, and ponytail's automatic hooks. Token savings were not measured by this kit.
+**Not included:** caveman's proxy, cloud service, command-line tool and the guides that need them, and ponytail's hook scripts (the rule files make its guide always active instead). Token savings were not measured by this kit.

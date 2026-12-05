@@ -69,7 +69,7 @@ The `/` names work in Claude Code. Elsewhere, ask by name: "use the vibe-setup s
 | [Free APIs and hosting](.claude/skills/vibe-pick/free-resources.md) | Where to find free APIs and free tiers, and what to check first |
 | [Micro-interactions](.claude/skills/vibe-polish/micro-interactions.md) | Ready sources and skills for copy-to-tick, press and hover effects |
 | [Tools for this project](.claude/skills/vibe-pick/project-tools.md) | Finds skills and MCP servers that fit your project and installs them there only, after a yes |
-| [Lean mode](.claude/skills/vibe-lean/SKILL.md) | `/vibe-lean`: the caveman and ponytail guides |
+| [Lean mode](.claude/skills/vibe-lean/SKILL.md) | Caveman and ponytail are always on; `/vibe-lean` for reviews, audits and more |
 | [Fewer tokens](rules/tokens.md) | Read only what is needed, short updates, fresh sessions between stages |
 | [Run on](rules/run.md) | One yes runs the steps; it stops for screen review, installs and risky actions |
 | [Documents rule](rules/docs.md) | Every AI tool reads them before a task and updates them after |
