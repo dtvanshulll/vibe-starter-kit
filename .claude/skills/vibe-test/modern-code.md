@@ -18,6 +18,17 @@ npx modern-web-guidance@1.0.3 legacy-scan .
 
 As an installed skill: `npx skills add GoogleChrome/modern-web-guidance --skill modern-web-guidance`. Note that its own instructions tell the AI to use it automatically for web work.
 
+## Android and Material Design
+
+| Skill | By | Use for | Install |
+|---|---|---|---|
+| [android/skills](https://github.com/android/skills) (Apache-2.0) | Google's Android team | Current Android patterns: moving old XML screens to Jetpack Compose, edge-to-edge, navigation, Material 3 on watches | `npx skills add android/skills --skill <name>` |
+| [hamen/material-3-skill](https://github.com/hamen/material-3-skill) (MIT) | A community author, **not Google** | Material Design 3 components and an audit mode | `npx skills add hamen/material-3-skill --skill material-3` |
+
+Google's own Material web library, [material-components/material-web](https://github.com/material-components/material-web), says it is in **maintenance mode**. Don't pick it for something new without reading that notice.
+
+Offer these only when the project is Android or uses Material Design. Ask before installing; neither was tested here.
+
 ## Libraries and everything else
 
 | Check | How |

@@ -19,6 +19,8 @@ Ask the person before installing. Read the `SKILL.md` first.
 | [checklist-design](https://github.com/checklist-design/skills) | Reviewing screens against ready checklists | `npx skills add checklist-design/skills --skill checklist-design` | Checklists are bundled; MIT |
 | [design-qa-checklist](https://github.com/Owl-Listener/designer-skills) | Does the build match the design? | `npx skills add Owl-Listener/designer-skills --skill design-qa-checklist` | One of many designer skills there; MIT |
 
+Material Design and Android skills, including Google's: see [current code](../vibe-test/modern-code.md).
+
 Search for others: `npx skills find <words>`.
 
 *Repos and skill files looked at on 2026-12-05; scripts were skimmed for, not audited, and none of these installs was tested here.*
