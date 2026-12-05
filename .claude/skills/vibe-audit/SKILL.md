@@ -47,6 +47,9 @@ Audit every screen with the table in [visual hierarchy](../vibe-polish/visual-hi
 ## Does it feel like real software?
 Picture each screen and answer the six questions in [screen patterns](../vibe-polish/screen-patterns.md). Report each weak spot with a suggested fix. Then run the two passes in [slop checks](../vibe-polish/slop-checks.md), judging by the kind of site.
 
+## Keep it lean
+For code quality and what to delete, [ponytail audit](../vibe-lean/ponytail/ponytail-audit.md).
+
 ## Always
 - Use plain words and explain technical ones.
 - Follow the project's `rules/` folder if it has one.

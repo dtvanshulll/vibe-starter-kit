@@ -24,6 +24,9 @@ disable-model-invocation: true
 
 The files in `superpowers/` come from [Superpowers](https://github.com/obra/superpowers) by Jesse Vincent, version 7.0.2, under the [MIT license](superpowers/LICENSE.txt). Their text is unchanged; each `SKILL.md` is renamed `guide.md`.
 
+## Keep it lean
+Check for bloat as in [ponytail review](../vibe-lean/ponytail/ponytail-review.md); list [shortcuts left](../vibe-lean/ponytail/ponytail-debt.md).
+
 ## Always
 - Use plain words and explain technical ones.
 - Follow the project's `rules/` folder if it has one.

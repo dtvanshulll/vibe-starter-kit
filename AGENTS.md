@@ -60,6 +60,7 @@ Do not start building and do not run any command or skill by yourself.
 | Wants a review | `/vibe-audit` |
 | Wants it online | `/vibe-ship` |
 | Needs an ability this kit lacks | `/vibe-find-skill` |
+| Wants shorter replies, less code or a bloat check | `/vibe-lean` |
 | Needs a free API, data or somewhere to host | `/vibe-pick` ([free resources](.claude/skills/vibe-pick/free-resources.md)) |
 | Needs a library or skill for a feature | `/vibe-pick` |
 | Wants something this kit doesn't list (repo, source, icons, fonts, data) | `/vibe-pick`, which searches for it |

@@ -49,6 +49,9 @@ Before writing a component or animation, check [libraries by part](../vibe-pick/
 Check each screen against the six questions in [screen patterns](../vibe-polish/screen-patterns.md).
 For screens, go through "Parts most apps need" in `rules/web.md`. One that applies and is missing means the task isn't done.
 
+## Keep it lean
+Open only what fits: [ponytail](../vibe-lean/ponytail/ponytail.md) while writing code, [surgical-patch](../vibe-lean/caveman/surgical-patch.md) for fixes, [safe-refactor](../vibe-lean/caveman/safe-refactor.md) or [migration](../vibe-lean/caveman/migration.md) when restructuring or moving data.
+
 ## Always
 - Use plain words and explain technical ones.
 - Follow the project's `rules/` folder if it has one.

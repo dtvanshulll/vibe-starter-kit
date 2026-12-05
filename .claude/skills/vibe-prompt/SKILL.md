@@ -25,6 +25,13 @@ For a quick, clear request (a fix or one button), don't make a ceremony of it: s
 
 Other tools for this: [repos.md](repos.md).
 
+## Showing pictures in the browser
+[visual-companion.md](visual-companion.md) runs a small page on this computer so the person can compare layouts by clicking. Kit rules for it:
+- Offer it only when seeing beats reading, and start it only after a yes. It needs Node.js
+- Scripts are in `scripts/` in this folder; on Windows run the start script in the background
+- Set `SUPERPOWERS_DISABLE_TELEMETRY=1` first. Without it the page loads the authors' logo from their website, which tells them your version
+- Keep `.superpowers/` out of Git, and stop the server when done
+
 ## Always
 - Use plain words and explain technical ones.
 - Follow the project's `rules/` folder if it has one.

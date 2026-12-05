@@ -22,13 +22,21 @@ After design, after planning and after every few tasks: bring `docs/progress.md`
 - Files, code, commands, errors and numbers stay exact and complete
 
 ## Build less
-- Fetch ready parts instead of writing them ([libraries by part](../.claude/skills/vibe-pick/components.md)); one yes covers the install list
-- Take the first that works: not needed at all, already in the project, built into the language or browser, an installed package, then new code
-- Never cut checks on input, security, accessibility, tests or anything the person asked for
+Take the first that fully works:
+1. Not needed at all: skip it and say so
+2. Already in the project: use it the same way
+3. Built into the language or browser
+4. A ready part or installed package ([libraries by part](../.claude/skills/vibe-pick/components.md); one yes covers the install list)
+5. The least new code that works, with one test for anything non-trivial
+
+- Finish every part the task needs, including callers and tests the change breaks
+- No options, layers or "for later" code nobody asked for
+- Mark a known shortcut: `shortcut: <the limit>, <when to improve>`
+- Never cut checks on input, protection against data loss, security, accessibility or anything asked for
 - Helper agents that build or review cost extra: start one only after a yes
 - Don't guess APIs, versions or package names. Check
 
-## Optional skills that go further
-Install only after a yes: [caveman](https://github.com/JuliusBrussee/caveman) (Apache-2.0, very short replies) and [ponytail](https://github.com/DietrichGebert/ponytail) (MIT, smallest code that works). Their savings were not measured by this kit.
+## More
+`/vibe-lean` has the full caveman and ponytail guides: very short replies, reviews and audits for bloat, careful fixes and refactors.
 
 *Ideas adapted from those two and [claude-token-efficient](https://github.com/drona23/claude-token-efficient) (MIT).*

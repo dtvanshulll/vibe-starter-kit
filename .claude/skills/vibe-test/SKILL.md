@@ -42,6 +42,9 @@ Follow [superpowers-verification.md](superpowers-verification.md): run the proof
 Check each screen against the six questions in [screen patterns](../vibe-polish/screen-patterns.md).
 For screens, go through "Parts most apps need" in `rules/web.md`. One that applies and is missing means the task isn't done.
 
+## Keep it lean
+When only proof is wanted, [verify and stop](../vibe-lean/caveman/verify-and-stop.md).
+
 ## Always
 - Use plain words and explain technical ones.
 - Follow the project's `rules/` folder if it has one.
