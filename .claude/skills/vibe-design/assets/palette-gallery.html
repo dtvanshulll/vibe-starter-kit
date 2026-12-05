@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Palette gallery</title>
+<style>
+body{margin:0;padding:24px;background:#e9e9ec;color:#1c1c20;font:15px/1.45 system-ui,sans-serif}
+h1{font-size:22px;margin:0 0 4px}p.lead{margin:0 0 20px}
+main{display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.card{background:#fff;border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.card>header{display:flex;justify-content:space-between;gap:8px;padding:12px 14px}
+.card>header span{color:#55555c;font-size:13px}
+.screen{background:var(--background);color:var(--on-surface);padding:14px;display:grid;gap:8px}
+nav{display:flex;justify-content:space-between;align-items:center}
+nav strong{color:var(--accent-text)}
+nav em{font-style:normal;background:var(--tint);color:var(--on-tint);border-radius:99px;padding:2px 10px;font-size:13px}
+.hero{background:var(--highlight);color:var(--on-highlight);border-radius:12px;padding:12px 14px}
+.hero b{display:block;font-size:30px;line-height:1.2}
+.row{background:var(--surface);border:1px solid var(--outline);border-radius:10px;padding:8px 12px;display:flex;justify-content:space-between;align-items:center}
+.row small{display:block;color:var(--on-surface-muted)}
+mark{background:var(--surface);font-size:13px;font-weight:600}
+.bad{color:var(--error)}.mid{color:var(--warning)}.good{color:var(--success)}
+.note{margin:0;background:var(--tint);color:var(--on-tint);border-radius:10px;padding:8px 12px}
+.actions{display:flex;gap:8px}
+button{font:inherit;cursor:pointer;border-radius:10px;padding:9px 14px}
+.actions button{background:var(--surface);color:var(--on-surface);border:1px solid var(--outline-strong)}
+.actions .main{background:var(--primary);color:var(--on-primary);border-color:var(--primary);font-weight:600}
+.card>footer{display:flex;justify-content:space-between;align-items:center;padding:10px 14px}
+.dots i{display:inline-block;width:20px;height:20px;border-radius:50%;margin-right:4px;border:1px solid #0002}
+.copy{background:#fff;border:1px solid #8b8b93;font-size:13px;padding:5px 10px}
+</style></head><body>
+<h1>Palette gallery</h1>
+<p class="lead">The same screen in every palette, with made-up content. Pick by how it feels, then press Copy colors and paste it to your AI.</p>
+<main>
+<section class="card" style="--primary:#CC4E00;--on-primary:#FFFFFF;--accent-text:#CC4E00;--tint:#FFEFD6;--on-tint:#582D1D;--highlight:#FFF7C2;--on-highlight:#4F3422;--background:#F9F9F8;--surface:#FFFFFF;--on-surface:#21201C;--on-surface-muted:#63635E;--outline:#DAD9D6;--outline-strong:#8D8D86;--success:#2A7E3B;--warning:#AB6400;--error:#CE2C31">
+<header><b>Mango</b><span>warm, cheerful</span></header>
+<div class="screen">
+<nav><strong>My app</strong><em>Today</em></nav>
+<div class="hero"><small>Still to collect</small><b>12,400</b></div>
+<div class="row"><span>Sample person A<small>Morning group</small></span><mark class="bad">Due 800</mark></div>
+<div class="row"><span>Sample person B<small>Evening group</small></span><mark class="mid">Part paid</mark></div>
+<div class="row"><span>Sample person C<small>Morning group</small></span><mark class="good">Paid</mark></div>
+<p class="note">3 reminders are ready to copy.</p>
+<div class="actions"><button class="main">Record payment</button><button>Add person</button></div>
+</div>
+<footer><div class="dots"><i style="background:#CC4E00" title="primary #CC4E00"></i><i style="background:#FFEFD6" title="tint #FFEFD6"></i><i style="background:#FFF7C2" title="highlight #FFF7C2"></i><i style="background:#F9F9F8" title="background #F9F9F8"></i><i style="background:#21201C" title="on-surface #21201C"></i></div><button class="copy" data-yaml="colors:
+  primary: &quot;#CC4E00&quot;
+  on-primary: &quot;#FFFFFF&quot;
+  accent-text: &quot;#CC4E00&quot;
+  tint: &quot;#FFEFD6&quot;
+  on-tint: &quot;#582D1D&quot;
+  highlight: &quot;#FFF7C2&quot;
+  on-highlight: &quot;#4F3422&quot;
+  background: &quot;#F9F9F8&quot;
+  surface: &quot;#FFFFFF&quot;
+  on-surface: &quot;#21201C&quot;
+  on-surface-muted: &quot;#63635E&quot;
+  outline: &quot;#DAD9D6&quot;
+  outline-strong: &quot;#8D8D86&quot;
+  success: &quot;#2A7E3B&quot;
+  warning: &quot;#AB6400&quot;
+  error: &quot;#CE2C31&quot;">Copy colors</button></footer>
+</section>
+<section class="card" style="--primary:#008573;--on-primary:#FFFFFF;--accent-text:#008573;--tint:#E0F8F3;--on-tint:#0D3D38;--highlight:#FFEFD6;--on-highlight:#582D1D;--background:#F7F9F8;--surface:#FFFFFF;--on-surface:#1A211E;--on-surface-muted:#5F6563;--outline:#D7DAD9;--outline-strong:#868E8B;--success:#2A7E3B;--warning:#AB6400;--error:#CE2C31">
+<header><b>Lagoon</b><span>calm with a peach spark</span></header>
+<div class="screen">
+<nav><strong>My app</strong><em>Today</em></nav>
+<div class="hero"><small>Still to collect</small><b>12,400</b></div>
+<div class="row"><span>Sample person A<small>Morning group</small></span><mark class="bad">Due 800</mark></div>
+<div class="row"><span>Sample person B<small>Evening group</small></span><mark class="mid">Part paid</mark></div>
+<div class="row"><span>Sample person C<small>Morning group</small></span><mark class="good">Paid</mark></div>
+<p class="note">3 reminders are ready to copy.</p>
+<div class="actions"><button class="main">Record payment</button><button>Add person</button></div>
+</div>
+<footer><div class="dots"><i style="background:#008573" title="primary #008573"></i><i style="background:#E0F8F3" title="tint #E0F8F3"></i><i style="background:#FFEFD6" title="highlight #FFEFD6"></i><i style="background:#F7F9F8" title="background #F7F9F8"></i><i style="background:#1A211E" title="on-surface #1A211E"></i></div><button class="copy" data-yaml="colors:
+  primary: &quot;#008573&quot;
+  on-primary: &quot;#FFFFFF&quot;
+  accent-text: &quot;#008573&quot;
+  tint: &quot;#E0F8F3&quot;
+  on-tint: &quot;#0D3D38&quot;
+  highlight: &quot;#FFEFD6&quot;
+  on-highlight: &quot;#582D1D&quot;
+  background: &quot;#F7F9F8&quot;
+  surface: &quot;#FFFFFF&quot;
+  on-surface: &quot;#1A211E&quot;
+  on-surface-muted: &quot;#5F6563&quot;
+  outline: &quot;#D7DAD9&quot;
+  outline-strong: &quot;#868E8B&quot;
+  success: &quot;#2A7E3B&quot;
+  warning: &quot;#AB6400&quot;
+  error: &quot;#CE2C31&quot;">Copy colors</button></footer>
+</section>
+<section class="card" style="--primary:#CB1D63;--on-primary:#FFFFFF;--accent-text:#CB1D63;--tint:#FFE9F0;--on-tint:#621639;--highlight:#FFEFD6;--on-highlight:#582D1D;--background:#FAF9FB;--surface:#FFFFFF;--on-surface:#211F26;--on-surface-muted:#65636D;--outline:#DBD8E0;--outline-strong:#8E8C99;--success:#2A7E3B;--warning:#AB6400;--error:#CE2C31">
+<header><b>Berry</b><span>bold, lively</span></header>
+<div class="screen">
+<nav><strong>My app</strong><em>Today</em></nav>
+<div class="hero"><small>Still to collect</small><b>12,400</b></div>
+<div class="row"><span>Sample person A<small>Morning group</small></span><mark class="bad">Due 800</mark></div>
+<div class="row"><span>Sample person B<small>Evening group</small></span><mark class="mid">Part paid</mark></div>
+<div class="row"><span>Sample person C<small>Morning group</small></span><mark class="good">Paid</mark></div>
+<p class="note">3 reminders are ready to copy.</p>
+<div class="actions"><button class="main">Record payment</button><button>Add person</button></div>
+</div>
+<footer><div class="dots"><i style="background:#CB1D63" title="primary #CB1D63"></i><i style="background:#FFE9F0" title="tint #FFE9F0"></i><i style="background:#FFEFD6" title="highlight #FFEFD6"></i><i style="background:#FAF9FB" title="background #FAF9FB"></i><i style="background:#211F26" title="on-surface #211F26"></i></div><button class="copy" data-yaml="colors:
+  primary: &quot;#CB1D63&quot;
+  on-primary: &quot;#FFFFFF&quot;
+  accent-text: &quot;#CB1D63&quot;
+  tint: &quot;#FFE9F0&quot;
+  on-tint: &quot;#621639&quot;
+  highlight: &quot;#FFEFD6&quot;
+  on-highlight: &quot;#582D1D&quot;
+  background: &quot;#FAF9FB&quot;
+  surface: &quot;#FFFFFF&quot;
+  on-surface: &quot;#211F26&quot;
+  on-surface-muted: &quot;#65636D&quot;
+  outline: &quot;#DBD8E0&quot;
+  outline-strong: &quot;#8E8C99&quot;
+  success: &quot;#2A7E3B&quot;
+  warning: &quot;#AB6400&quot;
+  error: &quot;#CE2C31&quot;">Copy colors</button></footer>
+</section>
+<section class="card" style="--primary:#3E63DD;--on-primary:#FFFFFF;--accent-text:#3A5BC7;--tint:#EDF2FE;--on-tint:#1F2D5C;--highlight:#FFF7C2;--on-highlight:#4F3422;--background:#F9F9FB;--surface:#FFFFFF;--on-surface:#1C2024;--on-surface-muted:#60646C;--outline:#D9D9E0;--outline-strong:#8B8D98;--success:#2A7E3B;--warning:#AB6400;--error:#CE2C31">
+<header><b>Ink and amber</b><span>trustworthy, not cold</span></header>
+<div class="screen">
+<nav><strong>My app</strong><em>Today</em></nav>
+<div class="hero"><small>Still to collect</small><b>12,400</b></div>
+<div class="row"><span>Sample person A<small>Morning group</small></span><mark class="bad">Due 800</mark></div>
+<div class="row"><span>Sample person B<small>Evening group</small></span><mark class="mid">Part paid</mark></div>
+<div class="row"><span>Sample person C<small>Morning group</small></span><mark class="good">Paid</mark></div>
+<p class="note">3 reminders are ready to copy.</p>
+<div class="actions"><button class="main">Record payment</button><button>Add person</button></div>
+</div>
+<footer><div class="dots"><i style="background:#3E63DD" title="primary #3E63DD"></i><i style="background:#EDF2FE" title="tint #EDF2FE"></i><i style="background:#FFF7C2" title="highlight #FFF7C2"></i><i style="background:#F9F9FB" title="background #F9F9FB"></i><i style="background:#1C2024" title="on-surface #1C2024"></i></div><button class="copy" data-yaml="colors:
+  primary: &quot;#3E63DD&quot;
+  on-primary: &quot;#FFFFFF&quot;
+  accent-text: &quot;#3A5BC7&quot;
+  tint: &quot;#EDF2FE&quot;
+  on-tint: &quot;#1F2D5C&quot;
+  highlight: &quot;#FFF7C2&quot;
+  on-highlight: &quot;#4F3422&quot;
+  background: &quot;#F9F9FB&quot;
+  surface: &quot;#FFFFFF&quot;
+  on-surface: &quot;#1C2024&quot;
+  on-surface-muted: &quot;#60646C&quot;
+  outline: &quot;#D9D9E0&quot;
+  outline-strong: &quot;#8B8D98&quot;
+  success: &quot;#2A7E3B&quot;
+  warning: &quot;#AB6400&quot;
+  error: &quot;#CE2C31&quot;">Copy colors</button></footer>
+</section>
+<section class="card" style="--primary:#208368;--on-primary:#FFFFFF;--accent-text:#208368;--tint:#E6F7ED;--on-tint:#1D3B31;--highlight:#EEF6D6;--on-highlight:#37401C;--background:#F7F9F8;--surface:#FFFFFF;--on-surface:#1A211E;--on-surface-muted:#5F6563;--outline:#D7DAD9;--outline-strong:#868E8B;--success:#2A7E3B;--warning:#AB6400;--error:#CE2C31">
+<header><b>Jade</b><span>fresh, clean</span></header>
+<div class="screen">
+<nav><strong>My app</strong><em>Today</em></nav>
+<div class="hero"><small>Still to collect</small><b>12,400</b></div>
+<div class="row"><span>Sample person A<small>Morning group</small></span><mark class="bad">Due 800</mark></div>
+<div class="row"><span>Sample person B<small>Evening group</small></span><mark class="mid">Part paid</mark></div>
+<div class="row"><span>Sample person C<small>Morning group</small></span><mark class="good">Paid</mark></div>
+<p class="note">3 reminders are ready to copy.</p>
+<div class="actions"><button class="main">Record payment</button><button>Add person</button></div>
+</div>
+<footer><div class="dots"><i style="background:#208368" title="primary #208368"></i><i style="background:#E6F7ED" title="tint #E6F7ED"></i><i style="background:#EEF6D6" title="highlight #EEF6D6"></i><i style="background:#F7F9F8" title="background #F7F9F8"></i><i style="background:#1A211E" title="on-surface #1A211E"></i></div><button class="copy" data-yaml="colors:
+  primary: &quot;#208368&quot;
+  on-primary: &quot;#FFFFFF&quot;
+  accent-text: &quot;#208368&quot;
+  tint: &quot;#E6F7ED&quot;
+  on-tint: &quot;#1D3B31&quot;
+  highlight: &quot;#EEF6D6&quot;
+  on-highlight: &quot;#37401C&quot;
+  background: &quot;#F7F9F8&quot;
+  surface: &quot;#FFFFFF&quot;
+  on-surface: &quot;#1A211E&quot;
+  on-surface-muted: &quot;#5F6563&quot;
+  outline: &quot;#D7DAD9&quot;
+  outline-strong: &quot;#868E8B&quot;
+  success: &quot;#2A7E3B&quot;
+  warning: &quot;#AB6400&quot;
+  error: &quot;#CE2C31&quot;">Copy colors</button></footer>
+</section>
+<section class="card" style="--primary:#5B5BD6;--on-primary:#FFFFFF;--accent-text:#5753C6;--tint:#F0F1FE;--on-tint:#272962;--highlight:#DDF9F2;--on-highlight:#16433C;--background:#F9F9FB;--surface:#FFFFFF;--on-surface:#1C2024;--on-surface-muted:#60646C;--outline:#D9D9E0;--outline-strong:#8B8D98;--success:#2A7E3B;--warning:#AB6400;--error:#CE2C31">
+<header><b>Iris and mint</b><span>modern, light</span></header>
+<div class="screen">
+<nav><strong>My app</strong><em>Today</em></nav>
+<div class="hero"><small>Still to collect</small><b>12,400</b></div>
+<div class="row"><span>Sample person A<small>Morning group</small></span><mark class="bad">Due 800</mark></div>
+<div class="row"><span>Sample person B<small>Evening group</small></span><mark class="mid">Part paid</mark></div>
+<div class="row"><span>Sample person C<small>Morning group</small></span><mark class="good">Paid</mark></div>
+<p class="note">3 reminders are ready to copy.</p>
+<div class="actions"><button class="main">Record payment</button><button>Add person</button></div>
+</div>
+<footer><div class="dots"><i style="background:#5B5BD6" title="primary #5B5BD6"></i><i style="background:#F0F1FE" title="tint #F0F1FE"></i><i style="background:#DDF9F2" title="highlight #DDF9F2"></i><i style="background:#F9F9FB" title="background #F9F9FB"></i><i style="background:#1C2024" title="on-surface #1C2024"></i></div><button class="copy" data-yaml="colors:
+  primary: &quot;#5B5BD6&quot;
+  on-primary: &quot;#FFFFFF&quot;
+  accent-text: &quot;#5753C6&quot;
+  tint: &quot;#F0F1FE&quot;
+  on-tint: &quot;#272962&quot;
+  highlight: &quot;#DDF9F2&quot;
+  on-highlight: &quot;#16433C&quot;
+  background: &quot;#F9F9FB&quot;
+  surface: &quot;#FFFFFF&quot;
+  on-surface: &quot;#1C2024&quot;
+  on-surface-muted: &quot;#60646C&quot;
+  outline: &quot;#D9D9E0&quot;
+  outline-strong: &quot;#8B8D98&quot;
+  success: &quot;#2A7E3B&quot;
+  warning: &quot;#AB6400&quot;
+  error: &quot;#CE2C31&quot;">Copy colors</button></footer>
+</section>
+<section class="card" style="--primary:#AB4ABA;--on-primary:#FFFFFF;--accent-text:#953EA3;--tint:#FBEBFB;--on-tint:#53195D;--highlight:#FFF7C2;--on-highlight:#4F3422;--background:#FAF9FB;--surface:#FFFFFF;--on-surface:#211F26;--on-surface-muted:#65636D;--outline:#DBD8E0;--outline-strong:#8E8C99;--success:#2A7E3B;--warning:#AB6400;--error:#CE2C31">
+<header><b>Plum</b><span>rich, confident</span></header>
+<div class="screen">
+<nav><strong>My app</strong><em>Today</em></nav>
+<div class="hero"><small>Still to collect</small><b>12,400</b></div>
+<div class="row"><span>Sample person A<small>Morning group</small></span><mark class="bad">Due 800</mark></div>
+<div class="row"><span>Sample person B<small>Evening group</small></span><mark class="mid">Part paid</mark></div>
+<div class="row"><span>Sample person C<small>Morning group</small></span><mark class="good">Paid</mark></div>
+<p class="note">3 reminders are ready to copy.</p>
+<div class="actions"><button class="main">Record payment</button><button>Add person</button></div>
+</div>
+<footer><div class="dots"><i style="background:#AB4ABA" title="primary #AB4ABA"></i><i style="background:#FBEBFB" title="tint #FBEBFB"></i><i style="background:#FFF7C2" title="highlight #FFF7C2"></i><i style="background:#FAF9FB" title="background #FAF9FB"></i><i style="background:#211F26" title="on-surface #211F26"></i></div><button class="copy" data-yaml="colors:
+  primary: &quot;#AB4ABA&quot;
+  on-primary: &quot;#FFFFFF&quot;
+  accent-text: &quot;#953EA3&quot;
+  tint: &quot;#FBEBFB&quot;
+  on-tint: &quot;#53195D&quot;
+  highlight: &quot;#FFF7C2&quot;
+  on-highlight: &quot;#4F3422&quot;
+  background: &quot;#FAF9FB&quot;
+  surface: &quot;#FFFFFF&quot;
+  on-surface: &quot;#211F26&quot;
+  on-surface-muted: &quot;#65636D&quot;
+  outline: &quot;#DBD8E0&quot;
+  outline-strong: &quot;#8E8C99&quot;
+  success: &quot;#2A7E3B&quot;
+  warning: &quot;#AB6400&quot;
+  error: &quot;#CE2C31&quot;">Copy colors</button></footer>
+</section>
+<section class="card" style="--primary:#D13415;--on-primary:#FFFFFF;--accent-text:#D13415;--tint:#FEEBE7;--on-tint:#5C271F;--highlight:#FFFAB8;--on-highlight:#473B1F;--background:#FAF9FB;--surface:#FFFFFF;--on-surface:#211F26;--on-surface-muted:#65636D;--outline:#DBD8E0;--outline-strong:#8E8C99;--success:#2A7E3B;--warning:#AB6400;--error:#CE2C31">
+<header><b>Tomato</b><span>energetic, friendly</span></header>
+<div class="screen">
+<nav><strong>My app</strong><em>Today</em></nav>
+<div class="hero"><small>Still to collect</small><b>12,400</b></div>
+<div class="row"><span>Sample person A<small>Morning group</small></span><mark class="bad">Due 800</mark></div>
+<div class="row"><span>Sample person B<small>Evening group</small></span><mark class="mid">Part paid</mark></div>
+<div class="row"><span>Sample person C<small>Morning group</small></span><mark class="good">Paid</mark></div>
+<p class="note">3 reminders are ready to copy.</p>
+<div class="actions"><button class="main">Record payment</button><button>Add person</button></div>
+</div>
+<footer><div class="dots"><i style="background:#D13415" title="primary #D13415"></i><i style="background:#FEEBE7" title="tint #FEEBE7"></i><i style="background:#FFFAB8" title="highlight #FFFAB8"></i><i style="background:#FAF9FB" title="background #FAF9FB"></i><i style="background:#211F26" title="on-surface #211F26"></i></div><button class="copy" data-yaml="colors:
+  primary: &quot;#D13415&quot;
+  on-primary: &quot;#FFFFFF&quot;
+  accent-text: &quot;#D13415&quot;
+  tint: &quot;#FEEBE7&quot;
+  on-tint: &quot;#5C271F&quot;
+  highlight: &quot;#FFFAB8&quot;
+  on-highlight: &quot;#473B1F&quot;
+  background: &quot;#FAF9FB&quot;
+  surface: &quot;#FFFFFF&quot;
+  on-surface: &quot;#211F26&quot;
+  on-surface-muted: &quot;#65636D&quot;
+  outline: &quot;#DBD8E0&quot;
+  outline-strong: &quot;#8E8C99&quot;
+  success: &quot;#2A7E3B&quot;
+  warning: &quot;#AB6400&quot;
+  error: &quot;#CE2C31&quot;">Copy colors</button></footer>
+</section>
+<section class="card" style="--primary:#7CE2FE;--on-primary:#1D3E56;--accent-text:#00749E;--tint:#E1F6FD;--on-tint:#1D3E56;--highlight:#FFFAB8;--on-highlight:#473B1F;--background:#F9F9FB;--surface:#FFFFFF;--on-surface:#1C2024;--on-surface-muted:#60646C;--outline:#D9D9E0;--outline-strong:#8B8D98;--success:#2A7E3B;--warning:#AB6400;--error:#CE2C31">
+<header><b>Clear sky</b><span>open, optimistic</span></header>
+<div class="screen">
+<nav><strong>My app</strong><em>Today</em></nav>
+<div class="hero"><small>Still to collect</small><b>12,400</b></div>
+<div class="row"><span>Sample person A<small>Morning group</small></span><mark class="bad">Due 800</mark></div>
+<div class="row"><span>Sample person B<small>Evening group</small></span><mark class="mid">Part paid</mark></div>
+<div class="row"><span>Sample person C<small>Morning group</small></span><mark class="good">Paid</mark></div>
+<p class="note">3 reminders are ready to copy.</p>
+<div class="actions"><button class="main">Record payment</button><button>Add person</button></div>
+</div>
+<footer><div class="dots"><i style="background:#7CE2FE" title="primary #7CE2FE"></i><i style="background:#E1F6FD" title="tint #E1F6FD"></i><i style="background:#FFFAB8" title="highlight #FFFAB8"></i><i style="background:#F9F9FB" title="background #F9F9FB"></i><i style="background:#1C2024" title="on-surface #1C2024"></i></div><button class="copy" data-yaml="colors:
+  primary: &quot;#7CE2FE&quot;
+  on-primary: &quot;#1D3E56&quot;
+  accent-text: &quot;#00749E&quot;
+  tint: &quot;#E1F6FD&quot;
+  on-tint: &quot;#1D3E56&quot;
+  highlight: &quot;#FFFAB8&quot;
+  on-highlight: &quot;#473B1F&quot;
+  background: &quot;#F9F9FB&quot;
+  surface: &quot;#FFFFFF&quot;
+  on-surface: &quot;#1C2024&quot;
+  on-surface-muted: &quot;#60646C&quot;
+  outline: &quot;#D9D9E0&quot;
+  outline-strong: &quot;#8B8D98&quot;
+  success: &quot;#2A7E3B&quot;
+  warning: &quot;#AB6400&quot;
+  error: &quot;#CE2C31&quot;">Copy colors</button></footer>
+</section>
+<section class="card" style="--primary:#FFC53D;--on-primary:#4F3422;--accent-text:#AB6400;--tint:#FFF7C2;--on-tint:#4F3422;--highlight:#FFEFD6;--on-highlight:#582D1D;--background:#F9F9F8;--surface:#FFFFFF;--on-surface:#21201C;--on-surface-muted:#63635E;--outline:#DAD9D6;--outline-strong:#8D8D86;--success:#2A7E3B;--warning:#AB6400;--error:#CE2C31">
+<header><b>Sunflower</b><span>sunny, warm</span></header>
+<div class="screen">
+<nav><strong>My app</strong><em>Today</em></nav>
+<div class="hero"><small>Still to collect</small><b>12,400</b></div>
+<div class="row"><span>Sample person A<small>Morning group</small></span><mark class="bad">Due 800</mark></div>
+<div class="row"><span>Sample person B<small>Evening group</small></span><mark class="mid">Part paid</mark></div>
+<div class="row"><span>Sample person C<small>Morning group</small></span><mark class="good">Paid</mark></div>
+<p class="note">3 reminders are ready to copy.</p>
+<div class="actions"><button class="main">Record payment</button><button>Add person</button></div>
+</div>
+<footer><div class="dots"><i style="background:#FFC53D" title="primary #FFC53D"></i><i style="background:#FFF7C2" title="tint #FFF7C2"></i><i style="background:#FFEFD6" title="highlight #FFEFD6"></i><i style="background:#F9F9F8" title="background #F9F9F8"></i><i style="background:#21201C" title="on-surface #21201C"></i></div><button class="copy" data-yaml="colors:
+  primary: &quot;#FFC53D&quot;
+  on-primary: &quot;#4F3422&quot;
+  accent-text: &quot;#AB6400&quot;
+  tint: &quot;#FFF7C2&quot;
+  on-tint: &quot;#4F3422&quot;
+  highlight: &quot;#FFEFD6&quot;
+  on-highlight: &quot;#582D1D&quot;
+  background: &quot;#F9F9F8&quot;
+  surface: &quot;#FFFFFF&quot;
+  on-surface: &quot;#21201C&quot;
+  on-surface-muted: &quot;#63635E&quot;
+  outline: &quot;#DAD9D6&quot;
+  outline-strong: &quot;#8D8D86&quot;
+  success: &quot;#2A7E3B&quot;
+  warning: &quot;#AB6400&quot;
+  error: &quot;#CE2C31&quot;">Copy colors</button></footer>
+</section>
+<section class="card" style="--primary:#2A7E3B;--on-primary:#FFFFFF;--accent-text:#2A7E3B;--tint:#E9F6E9;--on-tint:#203C25;--highlight:#FFFAB8;--on-highlight:#473B1F;--background:#F8FAF8;--surface:#FFFFFF;--on-surface:#1D211C;--on-surface-muted:#60655F;--outline:#D7DAD7;--outline-strong:#898E87;--success:#2A7E3B;--warning:#AB6400;--error:#CE2C31">
+<header><b>Meadow</b><span>natural, steady</span></header>
+<div class="screen">
+<nav><strong>My app</strong><em>Today</em></nav>
+<div class="hero"><small>Still to collect</small><b>12,400</b></div>
+<div class="row"><span>Sample person A<small>Morning group</small></span><mark class="bad">Due 800</mark></div>
+<div class="row"><span>Sample person B<small>Evening group</small></span><mark class="mid">Part paid</mark></div>
+<div class="row"><span>Sample person C<small>Morning group</small></span><mark class="good">Paid</mark></div>
+<p class="note">3 reminders are ready to copy.</p>
+<div class="actions"><button class="main">Record payment</button><button>Add person</button></div>
+</div>
+<footer><div class="dots"><i style="background:#2A7E3B" title="primary #2A7E3B"></i><i style="background:#E9F6E9" title="tint #E9F6E9"></i><i style="background:#FFFAB8" title="highlight #FFFAB8"></i><i style="background:#F8FAF8" title="background #F8FAF8"></i><i style="background:#1D211C" title="on-surface #1D211C"></i></div><button class="copy" data-yaml="colors:
+  primary: &quot;#2A7E3B&quot;
+  on-primary: &quot;#FFFFFF&quot;
+  accent-text: &quot;#2A7E3B&quot;
+  tint: &quot;#E9F6E9&quot;
+  on-tint: &quot;#203C25&quot;
+  highlight: &quot;#FFFAB8&quot;
+  on-highlight: &quot;#473B1F&quot;
+  background: &quot;#F8FAF8&quot;
+  surface: &quot;#FFFFFF&quot;
+  on-surface: &quot;#1D211C&quot;
+  on-surface-muted: &quot;#60655F&quot;
+  outline: &quot;#D7DAD7&quot;
+  outline-strong: &quot;#898E87&quot;
+  success: &quot;#2A7E3B&quot;
+  warning: &quot;#AB6400&quot;
+  error: &quot;#CE2C31&quot;">Copy colors</button></footer>
+</section>
+<section class="card" style="--primary:#815E46;--on-primary:#FFFFFF;--accent-text:#815E46;--tint:#F6EEE7;--on-tint:#3E332E;--highlight:#E0F8F3;--on-highlight:#0D3D38;--background:#F9F9F8;--surface:#FFFFFF;--on-surface:#21201C;--on-surface-muted:#63635E;--outline:#DAD9D6;--outline-strong:#8D8D86;--success:#2A7E3B;--warning:#AB6400;--error:#CE2C31">
+<header><b>Clay</b><span>earthy, crafted</span></header>
+<div class="screen">
+<nav><strong>My app</strong><em>Today</em></nav>
+<div class="hero"><small>Still to collect</small><b>12,400</b></div>
+<div class="row"><span>Sample person A<small>Morning group</small></span><mark class="bad">Due 800</mark></div>
+<div class="row"><span>Sample person B<small>Evening group</small></span><mark class="mid">Part paid</mark></div>
+<div class="row"><span>Sample person C<small>Morning group</small></span><mark class="good">Paid</mark></div>
+<p class="note">3 reminders are ready to copy.</p>
+<div class="actions"><button class="main">Record payment</button><button>Add person</button></div>
+</div>
+<footer><div class="dots"><i style="background:#815E46" title="primary #815E46"></i><i style="background:#F6EEE7" title="tint #F6EEE7"></i><i style="background:#E0F8F3" title="highlight #E0F8F3"></i><i style="background:#F9F9F8" title="background #F9F9F8"></i><i style="background:#21201C" title="on-surface #21201C"></i></div><button class="copy" data-yaml="colors:
+  primary: &quot;#815E46&quot;
+  on-primary: &quot;#FFFFFF&quot;
+  accent-text: &quot;#815E46&quot;
+  tint: &quot;#F6EEE7&quot;
+  on-tint: &quot;#3E332E&quot;
+  highlight: &quot;#E0F8F3&quot;
+  on-highlight: &quot;#0D3D38&quot;
+  background: &quot;#F9F9F8&quot;
+  surface: &quot;#FFFFFF&quot;
+  on-surface: &quot;#21201C&quot;
+  on-surface-muted: &quot;#63635E&quot;
+  outline: &quot;#DAD9D6&quot;
+  outline-strong: &quot;#8D8D86&quot;
+  success: &quot;#2A7E3B&quot;
+  warning: &quot;#AB6400&quot;
+  error: &quot;#CE2C31&quot;">Copy colors</button></footer>
+</section>
+<section class="card" style="--primary:#3E63DD;--on-primary:#FFFFFF;--accent-text:#9EB1FF;--tint:#182449;--on-tint:#D6E1FF;--highlight:#302008;--on-highlight:#FFE7B3;--background:#111113;--surface:#18191B;--on-surface:#EDEEF0;--on-surface-muted:#B0B4BA;--outline:#363A3F;--outline-strong:#696E77;--success:#71D083;--warning:#FFCA16;--error:#FF9592">
+<header><b>Night ink</b><span>dark, focused</span></header>
+<div class="screen">
+<nav><strong>My app</strong><em>Today</em></nav>
+<div class="hero"><small>Still to collect</small><b>12,400</b></div>
+<div class="row"><span>Sample person A<small>Morning group</small></span><mark class="bad">Due 800</mark></div>
+<div class="row"><span>Sample person B<small>Evening group</small></span><mark class="mid">Part paid</mark></div>
+<div class="row"><span>Sample person C<small>Morning group</small></span><mark class="good">Paid</mark></div>
+<p class="note">3 reminders are ready to copy.</p>
+<div class="actions"><button class="main">Record payment</button><button>Add person</button></div>
+</div>
+<footer><div class="dots"><i style="background:#3E63DD" title="primary #3E63DD"></i><i style="background:#182449" title="tint #182449"></i><i style="background:#302008" title="highlight #302008"></i><i style="background:#111113" title="background #111113"></i><i style="background:#EDEEF0" title="on-surface #EDEEF0"></i></div><button class="copy" data-yaml="colors:
+  primary: &quot;#3E63DD&quot;
+  on-primary: &quot;#FFFFFF&quot;
+  accent-text: &quot;#9EB1FF&quot;
+  tint: &quot;#182449&quot;
+  on-tint: &quot;#D6E1FF&quot;
+  highlight: &quot;#302008&quot;
+  on-highlight: &quot;#FFE7B3&quot;
+  background: &quot;#111113&quot;
+  surface: &quot;#18191B&quot;
+  on-surface: &quot;#EDEEF0&quot;
+  on-surface-muted: &quot;#B0B4BA&quot;
+  outline: &quot;#363A3F&quot;
+  outline-strong: &quot;#696E77&quot;
+  success: &quot;#71D083&quot;
+  warning: &quot;#FFCA16&quot;
+  error: &quot;#FF9592&quot;">Copy colors</button></footer>
+</section>
+<section class="card" style="--primary:#208368;--on-primary:#FFFFFF;--accent-text:#1FD8A4;--tint:#0F2E22;--on-tint:#ADF0D4;--highlight:#1F2917;--on-highlight:#E3F7BA;--background:#101211;--surface:#171918;--on-surface:#ECEEED;--on-surface-muted:#ADB5B2;--outline:#373B39;--outline-strong:#63706B;--success:#71D083;--warning:#FFCA16;--error:#FF9592">
+<header><b>Night jade</b><span>dark, calm</span></header>
+<div class="screen">
+<nav><strong>My app</strong><em>Today</em></nav>
+<div class="hero"><small>Still to collect</small><b>12,400</b></div>
+<div class="row"><span>Sample person A<small>Morning group</small></span><mark class="bad">Due 800</mark></div>
+<div class="row"><span>Sample person B<small>Evening group</small></span><mark class="mid">Part paid</mark></div>
+<div class="row"><span>Sample person C<small>Morning group</small></span><mark class="good">Paid</mark></div>
+<p class="note">3 reminders are ready to copy.</p>
+<div class="actions"><button class="main">Record payment</button><button>Add person</button></div>
+</div>
+<footer><div class="dots"><i style="background:#208368" title="primary #208368"></i><i style="background:#0F2E22" title="tint #0F2E22"></i><i style="background:#1F2917" title="highlight #1F2917"></i><i style="background:#101211" title="background #101211"></i><i style="background:#ECEEED" title="on-surface #ECEEED"></i></div><button class="copy" data-yaml="colors:
+  primary: &quot;#208368&quot;
+  on-primary: &quot;#FFFFFF&quot;
+  accent-text: &quot;#1FD8A4&quot;
+  tint: &quot;#0F2E22&quot;
+  on-tint: &quot;#ADF0D4&quot;
+  highlight: &quot;#1F2917&quot;
+  on-highlight: &quot;#E3F7BA&quot;
+  background: &quot;#101211&quot;
+  surface: &quot;#171918&quot;
+  on-surface: &quot;#ECEEED&quot;
+  on-surface-muted: &quot;#ADB5B2&quot;
+  outline: &quot;#373B39&quot;
+  outline-strong: &quot;#63706B&quot;
+  success: &quot;#71D083&quot;
+  warning: &quot;#FFCA16&quot;
+  error: &quot;#FF9592&quot;">Copy colors</button></footer>
+</section>
+<section class="card" style="--primary:#CC4E00;--on-primary:#FFFFFF;--accent-text:#FFA057;--tint:#331E0B;--on-tint:#FFE0C2;--highlight:#302008;--on-highlight:#FFE7B3;--background:#111110;--surface:#191918;--on-surface:#EEEEEC;--on-surface-muted:#B5B3AD;--outline:#3B3A37;--outline-strong:#6F6D66;--success:#71D083;--warning:#FFCA16;--error:#FF9592">
+<header><b>Night ember</b><span>dark, warm</span></header>
+<div class="screen">
+<nav><strong>My app</strong><em>Today</em></nav>
+<div class="hero"><small>Still to collect</small><b>12,400</b></div>
+<div class="row"><span>Sample person A<small>Morning group</small></span><mark class="bad">Due 800</mark></div>
+<div class="row"><span>Sample person B<small>Evening group</small></span><mark class="mid">Part paid</mark></div>
+<div class="row"><span>Sample person C<small>Morning group</small></span><mark class="good">Paid</mark></div>
+<p class="note">3 reminders are ready to copy.</p>
+<div class="actions"><button class="main">Record payment</button><button>Add person</button></div>
+</div>
+<footer><div class="dots"><i style="background:#CC4E00" title="primary #CC4E00"></i><i style="background:#331E0B" title="tint #331E0B"></i><i style="background:#302008" title="highlight #302008"></i><i style="background:#111110" title="background #111110"></i><i style="background:#EEEEEC" title="on-surface #EEEEEC"></i></div><button class="copy" data-yaml="colors:
+  primary: &quot;#CC4E00&quot;
+  on-primary: &quot;#FFFFFF&quot;
+  accent-text: &quot;#FFA057&quot;
+  tint: &quot;#331E0B&quot;
+  on-tint: &quot;#FFE0C2&quot;
+  highlight: &quot;#302008&quot;
+  on-highlight: &quot;#FFE7B3&quot;
+  background: &quot;#111110&quot;
+  surface: &quot;#191918&quot;
+  on-surface: &quot;#EEEEEC&quot;
+  on-surface-muted: &quot;#B5B3AD&quot;
+  outline: &quot;#3B3A37&quot;
+  outline-strong: &quot;#6F6D66&quot;
+  success: &quot;#71D083&quot;
+  warning: &quot;#FFCA16&quot;
+  error: &quot;#FF9592&quot;">Copy colors</button></footer>
+</section>
+</main>
+<script>
+for (const button of document.querySelectorAll(".copy")) button.addEventListener("click", async () => {
+  await navigator.clipboard.writeText(button.dataset.yaml);
+  button.textContent = "Copied";
+});
+</script>
+</body></html>
