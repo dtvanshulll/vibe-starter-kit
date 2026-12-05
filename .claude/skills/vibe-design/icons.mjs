@@ -18,9 +18,9 @@ const set = option("set", "lucide");
 const folder = resolve(root, option("out", "static/icons"));
 const [action, ...names] = words;
 
+// Thrown rather than exiting at once: Windows crashes if Node exits while a connection is closing
 function fail(message) {
-  console.error(message);
-  process.exit(1);
+  throw new Error(message);
 }
 
 async function ask(path) {
@@ -29,25 +29,30 @@ async function ask(path) {
   return response.text();
 }
 
-// Names go into file paths and web addresses, so only plain icon names are accepted
-const plain = name => /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(name);
-if (!plain(set) || relative(root, folder).startsWith("..")) fail("Use a plain set name and a folder inside this project.");
+try {
+  // Names go into file paths and web addresses, so only plain icon names are accepted
+  const plain = name => /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(name);
+  if (!plain(set) || relative(root, folder).startsWith("..")) fail("Use a plain set name and a folder inside this project.");
 
-if (action === "search" && names.length) {
-  const found = JSON.parse(await ask(`/search?prefix=${set}&limit=32&query=${encodeURIComponent(names.join(" "))}`));
-  console.log(found.icons.length ? found.icons.map(name => name.split(":")[1]).join("\n") : "Nothing found. Try another word.");
-} else if (action === "get" && names.length) {
-  mkdirSync(folder, { recursive: true });
-  for (const name of names) {
-    if (!plain(name)) fail(`Not an icon name: ${name}`);
-    const svg = await ask(`/${set}/${name}.svg`);
-    const safe = svg.startsWith("<svg") && !/<script|<foreignObject|\son\w+=|href\s*=\s*["'](?!#)/i.test(svg);
-    if (!safe) fail(`No safe icon called ${set}:${name}. Search first.`);
-    writeFileSync(join(folder, `${name}.svg`), svg + "\n");
-    console.log(`saved ${relative(root, join(folder, `${name}.svg`))}`);
+  if (action === "search" && names.length) {
+    const found = JSON.parse(await ask(`/search?prefix=${set}&limit=32&query=${encodeURIComponent(names.join(" "))}`));
+    console.log(found.icons.length ? found.icons.map(name => name.split(":")[1]).join("\n") : "Nothing found. Try another word.");
+  } else if (action === "get" && names.length) {
+    mkdirSync(folder, { recursive: true });
+    for (const name of names) {
+      if (!plain(name)) fail(`Not an icon name: ${name}`);
+      const svg = await ask(`/${set}/${name}.svg`);
+      const safe = svg.startsWith("<svg") && !/<script|<foreignObject|\son\w+=|href\s*=\s*["'](?!#)/i.test(svg);
+      if (!safe) fail(`No safe icon called ${set}:${name}. Search first.`);
+      writeFileSync(join(folder, `${name}.svg`), svg + "\n");
+      console.log(`saved ${relative(root, join(folder, `${name}.svg`))}`);
+    }
+    const info = JSON.parse(await ask(`/collection?prefix=${set}&info=true`)).info;
+    console.log(`License of ${set}: ${info?.license?.title ?? "unknown, check before use"}. Note it in docs/stack.md.`);
+  } else {
+    fail("Use: search <words>  or  get <name...>   options: --set lucide  --out static/icons");
   }
-  const info = JSON.parse(await ask(`/collection?prefix=${set}&info=true`)).info;
-  console.log(`License of ${set}: ${info?.license?.title ?? "unknown, check before use"}. Note it in docs/stack.md.`);
-} else {
-  fail("Use: search <words>  or  get <name...>   options: --set lucide  --out static/icons");
+} catch (exception) {
+  console.error(exception.message);
+  process.exitCode = 1;
 }
