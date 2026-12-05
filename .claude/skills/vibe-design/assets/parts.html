@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Text, buttons and movement</title>
+<style>
+:root{--primary:#1F5FBF;--primary-hover:#1A4F9F;--soft:#E6EEFA;--on-primary:#FFF;--bg:#F7F8F9;--surface:#FFF;--text:#16191D;--quiet:#4D5661;--line:#D9DDE2;--field:#6B7480;--danger:#B3261E;
+--body:16px;--title:28px;--height:44px;--corner:12px;--press:120ms;--enter:220ms;--ease:cubic-bezier(.2,0,0,1);--move:8px;--font:system-ui,sans-serif}
+body{margin:0;background:var(--bg);color:var(--text);font:var(--body)/1.5 var(--font)}
+main{max-width:760px;margin:auto;padding:20px;display:grid;gap:18px}
+section{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px}
+h1{font-size:var(--title);line-height:1.2;margin:0}h2{font-size:1.15em;margin:0 0 10px}
+.choices,.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.choices{margin-bottom:14px}.choices button{font:14px var(--font);padding:6px 12px;border:1px solid var(--field);background:var(--surface);border-radius:99px;cursor:pointer}
+.choices button[aria-pressed=true]{background:var(--text);color:var(--surface)}
+.b{font:600 .9em var(--font);height:var(--height);padding:0 16px;border-radius:var(--corner);border:1px solid var(--primary);background:var(--primary);color:var(--on-primary);cursor:pointer;transition:background-color var(--press) ease-out,transform var(--press) ease-out}
+.b:hover,.b.hover{background:var(--primary-hover)}.b:active,.b.pressed{transform:translateY(1px)}
+.b:focus-visible,.b.focus{outline:2px solid var(--primary);outline-offset:2px}
+.b:disabled{background:#E3E6EA;border-color:#E3E6EA;color:var(--quiet);cursor:not-allowed}
+.b.second{background:var(--surface);color:var(--primary)}.b.second:hover{background:var(--soft)}
+.b.danger{background:var(--danger);border-color:var(--danger)}
+figure{margin:0;text-align:center}figcaption{font-size:12px;color:var(--quiet)}
+.spin{display:inline-block;width:12px;height:12px;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;margin-right:8px;animation:spin 800ms linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+label{display:block;font-weight:600;font-size:.875em}
+input{font:inherit;height:var(--height);padding:0 12px;border:1px solid var(--field);border-radius:var(--corner);width:100%;max-width:280px;box-sizing:border-box}
+input.bad{border-color:var(--danger)}.error{color:var(--danger);font-size:.875em}
+.toast{position:fixed;right:18px;bottom:18px;background:var(--text);color:var(--surface);padding:12px 16px;border-radius:var(--corner);opacity:0;transform:translateY(var(--move));pointer-events:none;transition:opacity var(--enter) var(--ease),transform var(--enter) var(--ease)}
+.toast.show{opacity:1;transform:none}
+.skeleton{height:14px;border-radius:6px;background:var(--line);margin:8px 0;animation:pulse 1.2s ease-in-out infinite alternate}
+@keyframes pulse{to{opacity:.45}}
+.number{font-variant-numeric:tabular-nums;text-align:right}
+table{width:100%;border-collapse:collapse}td{border-bottom:1px solid var(--line);padding:6px 0}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style></head><body><main>
+<section><h2>1. Text</h2><div class="choices" data-group="text">
+<button data-set="--body:15px;--title:24px">Compact</button><button data-set="--body:16px;--title:28px" aria-pressed="true">Comfortable</button><button data-set="--body:18px;--title:32px">Large</button></div>
+<h1>Page title</h1><p>Normal reading text sits like this, with room between the lines so a long sentence stays easy to follow.</p>
+<table><tr><td>Sample person A</td><td class="number">1,500</td></tr><tr><td>Sample person B</td><td class="number">800</td></tr></table></section>
+<section><h2>2. Buttons and fields</h2><div class="choices" data-group="shape">
+<button data-set="--height:40px;--corner:6px">Crisp</button><button data-set="--height:44px;--corner:12px" aria-pressed="true">Soft</button><button data-set="--height:48px;--corner:99px">Round</button></div>
+<div class="row"><figure><button class="b">Save</button><figcaption>normal</figcaption></figure><figure><button class="b hover">Save</button><figcaption>hover</figcaption></figure><figure><button class="b pressed hover">Save</button><figcaption>pressed</figcaption></figure><figure><button class="b focus">Save</button><figcaption>focus</figcaption></figure><figure><button class="b" disabled>Save</button><figcaption>disabled</figcaption></figure><figure><button class="b"><span class="spin"></span>Saving</button><figcaption>loading</figcaption></figure></div>
+<div class="row" style="margin-top:12px"><button class="b second">Cancel</button><button class="b danger">Remove</button></div>
+<p><label for="a">Amount</label><input id="a" class="bad" value="abc"><br><span class="error">Enter a number, such as 1500.</span></p></section>
+<section><h2>3. Movement</h2><div class="choices" data-group="motion">
+<button data-set="--press:80ms;--enter:120ms;--move:0px;--ease:ease-out">Still</button><button data-set="--press:120ms;--enter:220ms;--move:8px;--ease:cubic-bezier(.2,0,0,1)" aria-pressed="true">Smooth</button><button data-set="--press:150ms;--enter:300ms;--move:16px;--ease:cubic-bezier(.3,1.5,.5,1)">Lively</button></div>
+<div class="row"><button class="b" id="show">Show a notice</button><span title="Extra detail goes in a tooltip">Hover me for a tooltip</span></div>
+<p>While loading:</p><div class="skeleton"></div><div class="skeleton" style="width:70%"></div></section>
+<section><h2>Your choice</h2><p id="summary"></p><button class="b second" id="copy">Copy my choice</button></section>
+</main><div class="toast" id="toast" role="status">Saved. This is how a notice arrives.</div>
+<script>
+const root = document.documentElement.style;
+const summary = () => [...document.querySelectorAll(".choices")].map(group => group.dataset.group + ": " + group.querySelector("[aria-pressed=true]").textContent).join(", ");
+for (const group of document.querySelectorAll(".choices")) group.addEventListener("click", event => {
+  const chosen = event.target.closest("button"); if (!chosen) return;
+  for (const other of group.children) other.setAttribute("aria-pressed", other === chosen);
+  for (const pair of chosen.dataset.set.split(";")) { const [name, value] = pair.split(":"); root.setProperty(name, value); }
+  document.getElementById("summary").textContent = summary();
+});
+document.getElementById("summary").textContent = summary();
+document.getElementById("show").addEventListener("click", () => { const toast = document.getElementById("toast"); toast.classList.add("show"); setTimeout(() => toast.classList.remove("show"), 2500); });
+document.getElementById("copy").addEventListener("click", async event => { await navigator.clipboard.writeText(summary()); event.target.textContent = "Copied"; });
+</script></body></html>

@@ -24,7 +24,7 @@ The format is still marked alpha, so check for changes. Blank file to copy: [DES
 | `spacing` | Space steps |
 | `components` | Which values each component uses, like `{colors.primary}` |
 
-The newest spec also describes a `motion` key. The checking tool below (0.4.0) ignores it, so this kit writes motion in the text.
+The spec also has a `motion` key. Google's checking tool (0.4.0) ignores it, so this kit also explains motion in the text and checks the key itself with `design-lock.mjs complete`.
 
 ## Sections, in this order
 

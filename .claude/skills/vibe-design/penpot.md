@@ -36,10 +36,11 @@ Other AI tools and self-hosted Penpot: see the help page.
 ## Draw the screens
 1. List the main screens from `docs/requirements.md` and agree which to draw. Start with **one**.
 2. Add the colors, fonts, sizes, spacing and corner shapes from `DESIGN.md` to the Penpot file as shared styles, then use only those.
-3. Draw the screen with realistic made-up content, at phone and desktop width. No real people's data.
-4. Export a picture, look at it yourself, fix what is wrong, then ask the person.
-5. After the first is approved, draw the rest.
-6. Record in `docs/design.md` which screens were approved, and add a `kit/log.md` entry for each screen drawn.
+3. First draw a **parts board**: every text role with its size, buttons in each state, a field with an error, status chips and a notice. Get it approved.
+4. Draw the screen with realistic made-up content, at phone and desktop width. No real people's data.
+5. Export a picture, look at it yourself, fix what is wrong, then ask the person.
+6. After the first is approved, draw the rest.
+7. Record in `docs/design.md` which screens were approved, and add a `kit/log.md` entry for each screen drawn.
 
 ## Colors stay locked
 If someone changes a color in Penpot, **do not copy it** into `DESIGN.md` or the code. Point out the difference and follow [color-lock.md](color-lock.md). The lock guards the project's files, not the Penpot file.

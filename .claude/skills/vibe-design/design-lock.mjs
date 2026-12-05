@@ -2,6 +2,7 @@
 // Keeps the agreed colors from changing once DESIGN.md is final.
 //   node design-lock.mjs lock    save the colors in DESIGN.md
 //   node design-lock.mjs check   report changed colors and colors written outside the palette
+//   node design-lock.mjs complete  list text roles, button states, movement and sections missing from DESIGN.md
 //   node design-lock.mjs hook    Claude Code PreToolUse hook: refuse edits that change a locked color
 import { existsSync, readFileSync, readdirSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname, extname, join, relative, resolve } from "node:path";
@@ -68,6 +69,34 @@ function* sourceFiles(folder) {
       if (!skippedFolders.has(entry.name)) yield* sourceFiles(path);
     } else if (styleTypes.has(extname(entry.name))) yield path;
   }
+}
+
+function complete() {
+  const markdown = readFileSync(designFile, "utf8").replace(/\r/g, "");
+  const front = markdown.match(/^---\n([\s\S]*?)\n---/)?.[1] ?? "";
+  const groups = {};
+  let group;
+  for (const line of front.split("\n")) {
+    const top = line.match(/^([\w-]+):/);
+    if (top) groups[(group = top[1])] = [];
+    else {
+      const child = line.match(/^  ([\w.-]+):/);
+      if (group && child) groups[group].push(child[1]);
+    }
+  }
+  const missing = [];
+  const need = (name, wanted) => wanted.filter(item => !groups[name]?.includes(item)).forEach(item => missing.push(`${name}: ${item}`));
+  const textRoles = groups.typography?.length ?? 0;
+  if (textRoles < 8) missing.push(`typography: ${textRoles} text roles, at least 8 expected`);
+  need("typography", ["body", "label", "caption"]);
+  need("motion", ["state-change", "surface-enter", "surface-exit"]);
+  need("components", ["button-primary", "button-primary-hover", "button-primary-pressed", "button-primary-focus", "button-primary-disabled", "button-secondary", "input", "input-focus", "input-error", "toast"]);
+  for (const name of ["rounded", "spacing"]) if (!groups[name]?.length) missing.push(`${name}: no values`);
+  for (const title of ["Overview", "Colors", "Typography", "Layout", "Elevation & Depth", "Shapes", "Motion & Micro-interaction", "Voice & Content Strategy", "Components", "Do's and Don'ts"]) {
+    if (!markdown.includes(`\n## ${title}`)) missing.push(`section: ${title}`);
+  }
+  console.log(`Missing from DESIGN.md: ${missing.length}${missing.map(item => "\n  " + item).join("")}`);
+  if (missing.length) process.exitCode = 1;
 }
 
 function lock() {
@@ -148,6 +177,6 @@ function fail(message) {
   process.exitCode = 1;
 }
 
-const action = { lock, check, hook }[process.argv[2]];
+const action = { lock, check, complete, hook }[process.argv[2]];
 if (action) action();
-else fail("Use: lock, check or hook");
+else fail("Use: lock, check, complete or hook");
