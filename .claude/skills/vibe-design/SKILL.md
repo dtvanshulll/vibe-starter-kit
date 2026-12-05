@@ -24,4 +24,4 @@ Icons: follow [icons.md](icons.md) and record the chosen set in `DESIGN.md`.
 - Use plain words.
 - Follow `rules/design.md` and `rules/animation.md` if the project has them.
 - Ask before installing anything.
-- When done, suggest `/vibe-plan` and wait.
+- When done, suggest `/vibe-pick` and wait.

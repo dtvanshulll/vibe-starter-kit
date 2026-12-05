@@ -8,6 +8,11 @@
 | Login | | | | |
 | Hosting | | | | |
 
+## Ready-made pieces
+| Requirement | Needs | Chosen repo | Skill |
+|---|---|---|---|
+| | | | |
+
 ## Commands
 | To... | Run |
 |---|---|

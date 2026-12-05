@@ -1,12 +1,14 @@
 ---
 name: vibe-start
-description: Walks through the whole workflow one step at a time (setup, prompt, idea, stack, documents, design, plan, build, polish, test, audit, ship), asking before each step.
+description: Walks through the whole workflow one step at a time (setup, prompt, idea, stack, documents, design, pick, plan, build, polish, test, audit, ship), asking before each step.
 disable-model-invocation: true
 ---
 
 # The whole chain
 
-Order: **setup → prompt → idea → stack → docs → design → plan → build → polish → test → audit → ship**
+Order: **setup → prompt → idea → stack → docs → design → pick → plan → build → polish → test → audit → ship**
+
+**pick** reads the requirements and suggests a repo, and a skill if useful, for each thing that needs one.
 
 `/vibe-preview` (see it on a phone) can happen any time the app runs.
 

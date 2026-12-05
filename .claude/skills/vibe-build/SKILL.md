@@ -22,7 +22,7 @@ disable-model-invocation: true
 - Before writing a web screen piece, offer to look up the current way with [modern-code.md](../vibe-test/modern-code.md).
 - Once the app runs, mention `/vibe-preview` to try it on a phone.
 
-When a task needs a ready-made piece (QR codes, PDF, charts and so on), suggest `/vibe-pick` or look in [the list](../vibe-pick/by-need.md).
+When a task needs a ready-made piece (QR codes, PDF, charts and so on), use the choice recorded in `docs/stack.md`. If there is none, or a new requirement appeared, suggest one from [the list](../vibe-pick/by-need.md) with an alternative and wait.
 
 ## Always
 - Use plain words and explain technical ones.

@@ -34,7 +34,7 @@ npx skills add dtvanshulll/vibe-starter-kit
 | `/vibe-test` | Proves it works |
 | `/vibe-audit` | Finds problems without changing code |
 | `/vibe-ship` | Puts it online |
-| `/vibe-pick` | Suggests repos and skills for what you need |
+| `/vibe-pick` | Reads your requirements and suggests repos and skills for each |
 | `/vibe-find-skill` | Finds or builds an extra skill |
 
 The `/` names work in Claude Code. Elsewhere, ask by name: "use the vibe-setup skill".

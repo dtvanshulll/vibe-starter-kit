@@ -7,6 +7,7 @@ disable-model-invocation: true
 # Stage 3: split the work
 
 1. Read `docs/requirements.md`, `docs/stack.md` and `docs/design.md`.
+   If requirements have no choice under "Ready-made pieces" in `docs/stack.md`, suggest `/vibe-pick` first.
 2. Write `docs/tasks.md` using `../vibe-docs/templates/tasks.md` for the shape.
 3. Order: an empty app that runs and has one test, then the main feature from screen to saved data, then everything around it.
 4. Each task states: what to do, done when, may change, must not change, and which requirement it serves.

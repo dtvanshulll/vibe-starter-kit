@@ -52,7 +52,9 @@ Do not start building and do not run any command or skill by yourself.
 
 ## Order of work
 
-Setup, prompt (if the request is vague), idea, stack, documents, design, plan, build one task, polish, test, audit, ship. No code before the goal and requirements are agreed. A tiny fix may go straight to build and test.
+Setup, prompt (if the request is vague), idea, stack, documents, design, pick ready-made pieces, plan, build one task, polish, test, audit, ship. No code before the goal and requirements are agreed. A tiny fix may go straight to build and test.
+
+Whenever the person states a new requirement that a well-known library covers, say which repo you'd suggest and why, and wait.
 
 ## Always follow
 

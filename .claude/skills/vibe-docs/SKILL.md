@@ -23,6 +23,8 @@ Templates are in `templates/` next to this file.
 
 If the project has screens, suggest `/vibe-design` next for `DESIGN.md`. If the tools aren't chosen yet, suggest `/vibe-stack` first.
 
+After requirements and stack are agreed, `/vibe-pick` suggests repos for them.
+
 `tasks.md` is written in the next stage.
 
 **Gate:** all the files above exist, have no empty sections, and the person agreed with requirements and stack.
