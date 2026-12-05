@@ -8,6 +8,7 @@ Before your first reply in a session, read these. Skip any your tool has already
 
 - [rules/docs.md](rules/docs.md): use the documents every time
 - [rules/run.md](rules/run.md): after one yes, run on
+- [rules/tokens.md](rules/tokens.md): read little, say little
 - [rules/do-and-dont.md](rules/do-and-dont.md)
 - [rules/thinking.md](rules/thinking.md)
 - [rules/agent.md](rules/agent.md)

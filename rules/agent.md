@@ -33,14 +33,7 @@ Use plain words. Log failures and refusals too. Never put passwords, keys or rea
 Before building anything (a component, effect, check, skill or tool), look for one that already exists: built in, in the project, then a maintained library or skill. Build only what is missing, and say what you looked at.
 
 ## Spend less
-- **Fetch ready parts instead of writing them:** components, icons, animations. See [libraries by part](../.claude/skills/vibe-pick/components.md). One yes covers the whole install list
-- Helper agents that build or review cost extra: start one only after a yes. Reading a web page through the tool's own page reader is fine
-- Read a file before writing it. Don't re-read one that hasn't changed
-- Search first; open only the files you need, and skip very large ones unless required
-- Don't guess APIs, versions, flags or package names. Check
-- No flattery at the start or filler at the end
-
-*Partly adapted from [claude-token-efficient](https://github.com/drona23/claude-token-efficient), MIT.*
+Follow [tokens.md](tokens.md).
 
 ## Read more
 

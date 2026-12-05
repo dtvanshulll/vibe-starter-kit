@@ -2,6 +2,7 @@
 
 @rules/docs.md
 @rules/run.md
+@rules/tokens.md
 @rules/do-and-dont.md
 @rules/thinking.md
 @rules/agent.md
