@@ -8,7 +8,7 @@
 - Do one small task at a time
 - Test it and show the real result
 - Save often with clear messages
-- Update `docs/progress.md`
+- Update `docs/progress.md`, and delete lines in it that are no longer true
 - Suggest a skill or tool, then wait for a yes
 
 ## Don't

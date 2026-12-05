@@ -1,0 +1,56 @@
+# All monospace fonts (52)
+
+Name · weights · license · other scripts. **Search this file; don't read all of it.** From the [Fontsource](https://fontsource.org/) list on 2026-12-05.
+
+- Anonymous Pro · 400-700 · OFL-1.1 · cyrillic, greek
+- Azeret Mono · 100-900 variable · OFL-1.1
+- B612 Mono · 400-700 · OFL-1.1
+- Chivo Mono · 100-900 variable · OFL-1.1 · vietnamese
+- Courier Prime · 400-700 · OFL-1.1
+- Cousine · 400-700 · OFL-1.1 · cyrillic, cyrillic-ext, greek, greek-ext, hebrew, vietnamese
+- Cutive Mono · 400 · OFL-1.1
+- Datatype · 100-900 variable · OFL-1.1
+- DM Mono · 300-500 · OFL-1.1
+- Fira Code · 300-700 variable · OFL-1.1 · cyrillic, cyrillic-ext, greek, greek-ext, symbols2
+- Fira Mono · 400-700 · OFL-1.1 · cyrillic, cyrillic-ext, greek, greek-ext, symbols2
+- Fragment Mono · 400 · OFL-1.1 · cyrillic-ext
+- Geist Mono · 100-900 variable · OFL-1.1 · cyrillic, cyrillic-ext, symbols2, vietnamese
+- Google Sans Code · 300-800 variable · OFL-1.1 · adlam, canadian-aboriginal, cherokee, old-permic, symbols2, syriac, vietnamese
+- Hibur Mono · 400 · OFL-1.1 · ethiopic
+- IBM Plex Mono · 100-700 · OFL-1.1 · cyrillic, cyrillic-ext, vietnamese
+- Inconsolata · 200-900 variable · OFL-1.1 · vietnamese
+- Intel One Mono · 300-700 variable · OFL-1.1 · symbols2, vietnamese
+- Iosevka Charon · 300-700 · OFL-1.1 · armenian, braille, cyrillic, cyrillic-ext, greek, greek-ext, symbols2, vietnamese
+- Iosevka Charon Mono · 300-700 · OFL-1.1 · armenian, braille, cyrillic, cyrillic-ext, greek, greek-ext, symbols2, vietnamese
+- JetBrains Mono · 100-800 variable · OFL-1.1 · cyrillic, cyrillic-ext, greek, vietnamese
+- Kode Mono · 400-700 variable · OFL-1.1
+- Lekton · 400-700 · OFL-1.1
+- Libertinus Mono · 400 · OFL-1.1
+- Lilex · 100-700 variable · OFL-1.1 · cyrillic, cyrillic-ext, greek, symbols2, vietnamese
+- LXGW WenKai Mono TC · 300-700 · OFL-1.1 · chinese-traditional, cyrillic, cyrillic-ext, greek, greek-ext, lisu, vietnamese
+- M PLUS 1 Code · 100-700 variable · OFL-1.1 · japanese, vietnamese
+- Major Mono Display · 400 · OFL-1.1 · vietnamese
+- Martian Mono · 100-800 variable · OFL-1.1 · cyrillic, cyrillic-ext
+- Material Symbols · 100-700 · OFL-1.1
+- Monofett · 400 · OFL-1.1
+- Nova Mono · 400 · OFL-1.1 · greek
+- Overpass Mono · 300-700 variable · OFL-1.1 · cyrillic, cyrillic-ext, vietnamese
+- Oxygen Mono · 400 · OFL-1.1
+- PT Mono · 400 · OFL-1.1 · cyrillic, cyrillic-ext
+- Red Hat Mono · 300-700 variable · OFL-1.1
+- Reddit Mono · 200-900 variable · OFL-1.1 · vietnamese
+- Roboto Mono · 100-700 variable · OFL-1.1 · cyrillic, cyrillic-ext, greek, vietnamese
+- Share Tech Mono · 400 · OFL-1.1
+- Sixtyfour · 400 variable · OFL-1.1
+- Sixtyfour Convergence · 400 variable · OFL-1.1
+- Sometype Mono · 400-700 variable · OFL-1.1
+- Source Code Pro · 200-900 variable · OFL-1.1 · cyrillic, cyrillic-ext, greek, greek-ext, vietnamese
+- Space Mono · 400-700 · OFL-1.1 · vietnamese
+- Spline Sans Mono · 300-700 variable · OFL-1.1
+- Syne Mono · 400 · OFL-1.1
+- Ubuntu Mono · 400-700 · UFL-1.0 · cyrillic, cyrillic-ext, greek, greek-ext
+- Ubuntu Sans Mono · 400-700 variable · UFL-1.0 · cyrillic, cyrillic-ext, greek, greek-ext
+- Victor Mono · 100-700 variable · OFL-1.1 · cyrillic, cyrillic-ext, greek, vietnamese
+- VT323 · 400 · OFL-1.1 · vietnamese
+- Workbench · 400 variable · OFL-1.1
+- Xanh Mono · 400 · OFL-1.1 · vietnamese

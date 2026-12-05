@@ -20,8 +20,15 @@ If there is already a brand or a `DESIGN.md`, keep it and only point out problem
 
 Icons: follow [icons.md](icons.md) and record the chosen set in `DESIGN.md`.
 
+## Rules to design by
+[Design rules](design-rules/README.md) (generic-design signs, strict checks, type rules). Read the one the job needs.
+
+## Lock the colors
+When the person approves `DESIGN.md`, follow [color-lock.md](color-lock.md) and lock them. After that, add freely but never change a color: say what you would change and why.
+
 ## Make the choices really different
-- The three looks must differ at a glance in layout, spacing, letter style and shape, not only in button color
+- Any two of the three must differ in **layout, heading font, corner shape, background and accent color**. Compare 1 with 2, 2 with 3 and 1 with 3
+- Vary spacing and density too: for example one dense, one roomy
 - When they name an app or site they like, look for it in [collections.md](collections.md) first. If it isn't there, say so
 - Start the preview from [font-picker.html](assets/font-picker.html), which switches font, color, shape and layout
 - Open or picture your preview and check it before asking them to choose, if you can

@@ -17,7 +17,7 @@ Templates are in `templates/` next to this file.
    - `structure.md`: the folder layout that suits **this** project, and what every file does. Start from the "Folders" part of the matching [stack page](../vibe-stack/stacks/README.md), keep only what this project needs, say why, name one alternative and get a yes. In a project that already has code, map what is there instead of rearranging it
    - `testing.md`: how we know it works
    - `progress.md`: done, doing, next, stuck
-3. Add the rules from `templates/rules.md` to the project's `CLAUDE.md` or `AGENTS.md`, keeping what is already there.
+3. Add the rules from `templates/rules.md` to the project's `CLAUDE.md` or `AGENTS.md`, keeping what is already there. Then suggest a few project lines (test and run commands, hard limits) using the [guide](claude-md-guide.md), and wait for a yes.
 4. Before choosing any tool or package, check it exists and is maintained. If you can't check, say so.
 5. Fill documents from what the person said. Mark guesses as guesses and ask about them.
 6. Make sure `.env` is listed in `.gitignore` before any secret file exists.

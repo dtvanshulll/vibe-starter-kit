@@ -15,6 +15,8 @@ disable-model-invocation: true
 
 **Gate:** the screens the person picked pass the list at the end of ui-rules.md.
 
+Locked colors stay as they are; see [color lock](../vibe-design/color-lock.md). Check screens against [signs of generic design](../vibe-design/design-rules/unslop/signs.md).
+
 ## Always
 - Use plain words and explain technical ones.
 - Follow the project's `rules/` folder if it has one.

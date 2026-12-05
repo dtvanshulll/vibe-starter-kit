@@ -1,0 +1,358 @@
+# All serif fonts (354)
+
+Name · weights · license · other scripts. **Search this file; don't read all of it.** From the [Fontsource](https://fontsource.org/) list on 2026-12-05.
+
+- Abhaya Libre · 400-800 · OFL-1.1 · sinhala
+- Abyssinica SIL · 400 · OFL-1.1 · ethiopic
+- Adamina · 400 · OFL-1.1
+- Alegreya · 400-900 variable · OFL-1.1 · cyrillic, cyrillic-ext, greek, greek-ext, vietnamese
+- Alegreya SC · 400-900 · OFL-1.1 · cyrillic, cyrillic-ext, greek, greek-ext, vietnamese
+- Aleo · 100-900 variable · OFL-1.1 · vietnamese
+- Alice · 400 · OFL-1.1 · cyrillic, cyrillic-ext
+- Alike · 400 · OFL-1.1
+- Alike Angular · 400 · OFL-1.1
+- Alkalami · 400 · OFL-1.1 · arabic
+- Almendra · 400-700 · OFL-1.1
+- Almendra SC · 400 · OFL-1.1
+- Alyamama · 300-900 variable · OFL-1.1 · arabic, greek
+- Amethysta · 400 · OFL-1.1
+- Amiri · 400-700 · OFL-1.1 · arabic
+- Amiri Quran · 400 · OFL-1.1 · arabic
+- Ancizar Serif · 300-900 variable · OFL-1.1 · greek
+- Andada Pro · 400-800 variable · OFL-1.1 · vietnamese
+- Annapurna SIL · 400-700 · OFL-1.1 · devanagari
+- Antic Didone · 400 · OFL-1.1
+- Antic Slab · 400 · OFL-1.1
+- Aoboshi One · 400 · OFL-1.1 · japanese
+- Arapey · 400 · OFL-1.1
+- Arbutus · 400 · OFL-1.1
+- Arbutus Slab · 400 · OFL-1.1
+- Aref Ruqaa · 400-700 · OFL-1.1 · arabic
+- Aref Ruqaa Ink · 400-700 · OFL-1.1 · arabic
+- Artifika · 400 · OFL-1.1
+- Arvo · 400-700 · OFL-1.1
+- Asar · 400 · OFL-1.1 · devanagari
+- Asul · 400-700 · OFL-1.1
+- Average · 400 · OFL-1.1
+- Bacasime Antique · 400 · OFL-1.1
+- Balthazar · 400 · OFL-1.1
+- Baskervville · 400-700 variable · OFL-1.1
+- Baskervville SC · 400-700 variable · OFL-1.1
+- Belgrano · 400 · OFL-1.1
+- Bellefair · 400 · OFL-1.1 · hebrew
+- Benne · 400 · OFL-1.1 · kannada
+- Bentham · 400 · OFL-1.1
+- Besley · 400-900 variable · OFL-1.1
+- Bevan · 400 · OFL-1.1 · vietnamese
+- BhuTuka Expanded One · 400 · OFL-1.1 · gurmukhi
+- BioRhyme · 200-800 variable · OFL-1.1
+- BioRhyme Expanded · 200-800 · OFL-1.1
+- Bitter · 100-900 variable · OFL-1.1 · cyrillic, cyrillic-ext, vietnamese
+- BIZ UDMincho · 400-700 · OFL-1.1 · cyrillic, greek-ext, japanese
+- BIZ UDPMincho · 400-700 · OFL-1.1 · cyrillic, greek-ext, japanese
+- BJ Cree · 400-700 · OFL-1.1 · canadian-aboriginal
+- BJCree · 400-700 · OFL-1.1 · canadian-aboriginal
+- Bodoni Moda · 400-900 variable · OFL-1.1
+- Bodoni Moda SC · 400-900 variable · OFL-1.1
+- Bona Nova · 400-700 · OFL-1.1 · cyrillic, cyrillic-ext, greek, hebrew, vietnamese
+- Bona Nova SC · 400-700 · OFL-1.1 · cyrillic, cyrillic-ext, greek, hebrew, vietnamese
+- Brawler · 400-700 · OFL-1.1
+- Bree Serif · 400 · OFL-1.1
+- Brygada 1918 · 400-700 variable · OFL-1.1 · cyrillic, cyrillic-ext, greek, vietnamese
+- Buenard · 400-700 variable · OFL-1.1
+- Cactus Classical Serif · 400 · OFL-1.1 · chinese-traditional, cyrillic, vietnamese
+- Caladea · 400-700 · OFL-1.1
+- Cambo · 400 · OFL-1.1
+- Cantata One · 400 · OFL-1.1
+- Cardo · 400-700 · OFL-1.1 · gothic, greek, greek-ext, hebrew, old-italic, runic
+- Castoro · 400 · OFL-1.1
+- Caudex · 400-700 · OFL-1.1 · greek, greek-ext, runic, vietnamese
+- Charis SIL · 400-700 · OFL-1.1 · cyrillic, cyrillic-ext, vietnamese
+- Chiron Sung HK · 200-900 variable · OFL-1.1 · chinese-hongkong, cyrillic, cyrillic-ext, greek, symbols2, vietnamese
+- Cinzel · 400-900 variable · OFL-1.1
+- Copse · 400 · OFL-1.1
+- Cormorant · 300-700 variable · OFL-1.1 · cyrillic, cyrillic-ext, vietnamese
+- Cormorant Garamond · 300-700 variable · OFL-1.1 · cyrillic, cyrillic-ext, vietnamese
+- Cormorant Infant · 300-700 variable · OFL-1.1 · cyrillic, cyrillic-ext, vietnamese
+- Cormorant SC · 300-700 · OFL-1.1 · cyrillic, cyrillic-ext, vietnamese
+- Cormorant Unicase · 300-700 · OFL-1.1 · cyrillic, cyrillic-ext, vietnamese
+- Cormorant Upright · 300-700 · OFL-1.1 · vietnamese
+- Coustard · 400-900 · OFL-1.1
+- Crete Round · 400 · OFL-1.1
+- Crimson Pro · 200-900 variable · OFL-1.1 · vietnamese
+- Crimson Text · 400-700 · OFL-1.1 · vietnamese
+- Cutive · 400 · OFL-1.1
+- Dai Banna SIL · 300-700 · OFL-1.1 · new-tai-lue
+- Danfo · 400 variable · OFL-1.1 · vietnamese
+- David Libre · 400-700 · OFL-1.1 · hebrew, vietnamese
+- Della Respira · 400 · OFL-1.1
+- Diphylleia · 400 · OFL-1.1 · korean
+- DM Serif Display · 400 · OFL-1.1
+- DM Serif Text · 400 · OFL-1.1
+- Domine · 400-700 variable · OFL-1.1
+- Donegal One · 400 · OFL-1.1
+- EB Garamond · 400-800 variable · OFL-1.1 · cyrillic, cyrillic-ext, greek, greek-ext, vietnamese
+- Eczar · 400-800 variable · OFL-1.1 · devanagari, greek, greek-ext
+- Enriqueta · 400-700 · OFL-1.1
+- Epunda Slab · 300-900 variable · OFL-1.1
+- Esteban · 400 · OFL-1.1
+- Fanwood Text · 400 · OFL-1.1
+- Fauna One · 400 · OFL-1.1
+- Faustina · 300-800 variable · OFL-1.1 · vietnamese
+- Fenix · 400 · OFL-1.1
+- Fjord One · 400 · OFL-1.1
+- Frank Ruhl Libre · 300-900 variable · OFL-1.1 · hebrew
+- Fraunces · 100-900 variable · OFL-1.1 · vietnamese
+- Gabriela · 400 · OFL-1.1 · cyrillic, cyrillic-ext
+- Gelasio · 400-700 variable · OFL-1.1 · vietnamese
+- Gentium Book Basic · 400-700 · OFL-1.1
+- Gentium Book Plus · 400-700 · OFL-1.1 · cyrillic, cyrillic-ext, greek, greek-ext, vietnamese
+- Gentium Plus · 400-700 · OFL-1.1 · cyrillic, cyrillic-ext, greek, greek-ext, vietnamese
+- GFS Didot · 400 · OFL-1.1 · greek, greek-ext, vietnamese
+- Gilda Display · 400 · OFL-1.1
+- Glegoo · 400-700 · OFL-1.1 · devanagari
+- Gloock · 400 · OFL-1.1 · cyrillic-ext
+- Goudy Bookletter 1911 · 400 · OFL-1.1
+- Gowun Batang · 400-700 · OFL-1.1 · korean, vietnamese
+- Graduate · 400 · OFL-1.1
+- Grandiflora One · 400 · OFL-1.1 · korean
+- Grenze · 100-900 variable · OFL-1.1 · vietnamese
+- Gulzar · 400 · OFL-1.1 · arabic
+- Gupter · 400-700 · OFL-1.1
+- Habibi · 400 · OFL-1.1
+- Hahmlet · 100-900 variable · OFL-1.1 · korean, vietnamese
+- Halant · 300-700 · OFL-1.1 · devanagari
+- Hanuman · 100-900 variable · OFL-1.1 · khmer
+- Headland One · 400 · OFL-1.1
+- Hedvig Letters Serif · 400 variable · OFL-1.1
+- Hepta Slab · 100-900 variable · OFL-1.1 · vietnamese
+- Hina Mincho · 400 · OFL-1.1 · cyrillic, japanese, vietnamese
+- Holtwood One SC · 400 · OFL-1.1
+- Ibarra Real Nova · 400-700 variable · OFL-1.1
+- IBM Plex Serif · 100-700 · OFL-1.1 · cyrillic, cyrillic-ext, vietnamese
+- Idiqlat · 200-400 · OFL-1.1 · syriac
+- IM Fell Double Pica · 400 · OFL-1.1
+- IM Fell Double Pica SC · 400 · OFL-1.1
+- IM Fell DW Pica · 400 · OFL-1.1
+- IM Fell DW Pica SC · 400 · OFL-1.1
+- IM Fell English · 400 · OFL-1.1
+- IM Fell English SC · 400 · OFL-1.1
+- IM Fell French Canon · 400 · OFL-1.1
+- IM Fell French Canon SC · 400 · OFL-1.1
+- IM Fell Great Primer · 400 · OFL-1.1
+- IM Fell Great Primer SC · 400 · OFL-1.1
+- Imbue · 100-900 variable · OFL-1.1 · vietnamese
+- Inika · 400-700 · OFL-1.1
+- Inknut Antiqua · 300-900 · OFL-1.1 · devanagari
+- Inria Serif · 300-700 · OFL-1.1
+- Instrument Serif · 400 · OFL-1.1
+- Isometra · 400 · OFL-1.1
+- Jacques Francois · 400 · OFL-1.1
+- Joan · 400 · OFL-1.1
+- Jomolhari · 400 · OFL-1.1 · tibetan
+- Josefin Slab · 100-700 variable · OFL-1.1
+- Judson · 400-700 · OFL-1.1 · vietnamese
+- Junge · 400 · OFL-1.1
+- Kadwa · 400-700 · OFL-1.1 · devanagari
+- Kaisei Decol · 400-700 · OFL-1.1 · cyrillic, japanese
+- Kaisei HarunoUmi · 400-700 · OFL-1.1 · cyrillic, japanese
+- Kaisei Opti · 400-700 · OFL-1.1 · cyrillic, japanese
+- Kaisei Tokumin · 400-800 · OFL-1.1 · cyrillic, japanese
+- Kalnia · 100-700 variable · OFL-1.1
+- Kameron · 400-700 variable · OFL-1.1
+- Karma · 300-700 · OFL-1.1 · devanagari
+- Kay Pho Du · 400-700 · OFL-1.1 · kayah-li
+- Kiwi Maru · 300-500 · OFL-1.1 · cyrillic, japanese
+- Koh Santepheap · 100-900 · OFL-1.1 · khmer
+- Kotta One · 400 · OFL-1.1
+- Kreon · 300-700 variable · OFL-1.1
+- Kurale · 400 · OFL-1.1 · cyrillic, cyrillic-ext, devanagari
+- Labrada · 100-900 variable · OFL-1.1 · vietnamese
+- Laila · 300-700 · OFL-1.1 · devanagari
+- Lateef · 200-800 · OFL-1.1 · arabic
+- Ledger · 400 · OFL-1.1 · cyrillic
+- Libertinus Serif · 400-700 · OFL-1.1 · cyrillic, cyrillic-ext, greek, greek-ext, hebrew, vietnamese
+- Libre Baskerville · 400-700 variable · OFL-1.1
+- Libre Bodoni · 400-700 variable · OFL-1.1 · vietnamese
+- Libre Caslon Condensed · 400-700 variable · OFL-1.1
+- Libre Caslon Display · 400 · OFL-1.1
+- Libre Caslon Text · 400-700 · OFL-1.1
+- Linden Hill · 400 · OFL-1.1
+- Lisu Bosa · 200-900 · OFL-1.1 · lisu
+- Literata · 200-900 variable · OFL-1.1 · cyrillic, cyrillic-ext, greek, greek-ext, vietnamese
+- Lora · 400-700 variable · OFL-1.1 · cyrillic, cyrillic-ext, vietnamese
+- Lusitana · 400-700 · OFL-1.1
+- Lustria · 400 · OFL-1.1
+- Maiden Orange · 400 · Apache-2.0
+- Maitree · 200-700 · OFL-1.1 · thai, vietnamese
+- Maname · 400 · OFL-1.1 · sinhala, vietnamese
+- Manuale · 300-800 variable · OFL-1.1 · vietnamese
+- Marcellus · 400 · OFL-1.1
+- Marcellus SC · 400 · OFL-1.1
+- Markazi Text · 400-700 variable · OFL-1.1 · arabic, vietnamese
+- Marko One · 400 · OFL-1.1
+- Martel · 200-900 · OFL-1.1 · devanagari
+- Mate · 400 · OFL-1.1
+- Mate SC · 400 · OFL-1.1
+- Merriweather · 300-900 variable · OFL-1.1 · cyrillic, cyrillic-ext, vietnamese
+- Mirza · 400-700 · OFL-1.1 · arabic
+- Montaga · 400 · OFL-1.1
+- Montagu Slab · 100-700 variable · OFL-1.1 · vietnamese
+- Montenegrin Gothic One · 400 · OFL-1.1
+- Namdhinggo · 400-800 · OFL-1.1 · limbu
+- Nanum Myeongjo · 400-800 · OFL-1.1 · korean
+- Neuton · 200-800 · OFL-1.1
+- New Tegomin · 400 · OFL-1.1 · japanese
+- Newsreader · 200-800 variable · OFL-1.1 · vietnamese
+- Noticia Text · 400-700 · OFL-1.1 · vietnamese
+- Noto Naskh Arabic · 400-700 variable · OFL-1.1 · arabic
+- Noto Nastaliq Urdu · 400-700 variable · OFL-1.1 · arabic
+- Noto Rashi Hebrew · 100-900 variable · OFL-1.1 · greek-ext, hebrew
+- Noto Serif · 100-900 variable · OFL-1.1 · cyrillic, cyrillic-ext, greek, greek-ext, vietnamese
+- Noto Serif Ahom · 400 · OFL-1.1 · ahom
+- Noto Serif Armenian · 100-900 variable · OFL-1.1 · armenian
+- Noto Serif Balinese · 400 · OFL-1.1 · balinese
+- Noto Serif Bengali · 100-900 variable · OFL-1.1 · bengali
+- Noto Serif Devanagari · 100-900 variable · OFL-1.1 · devanagari
+- Noto Serif Display · 100-900 variable · OFL-1.1 · cyrillic, cyrillic-ext, greek, greek-ext, vietnamese
+- Noto Serif Dives Akuru · 400 · OFL-1.1 · dives-akuru
+- Noto Serif Dogra · 400 · OFL-1.1 · dogra
+- Noto Serif Ethiopic · 100-900 variable · OFL-1.1 · ethiopic
+- Noto Serif Georgian · 100-900 variable · OFL-1.1 · georgian
+- Noto Serif Grantha · 400 · OFL-1.1 · grantha
+- Noto Serif Gujarati · 100-900 variable · OFL-1.1 · gujarati
+- Noto Serif Gurmukhi · 100-900 variable · OFL-1.1 · gurmukhi
+- Noto Serif Hebrew · 100-900 variable · OFL-1.1 · hebrew
+- Noto Serif Hentaigana · 200-900 variable · OFL-1.1 · kana-extended
+- Noto Serif HK · 200-900 variable · OFL-1.1 · chinese-hongkong, cyrillic, vietnamese
+- Noto Serif JP · 200-900 variable · OFL-1.1 · cyrillic, japanese, vietnamese
+- Noto Serif Kannada · 100-900 variable · OFL-1.1 · kannada
+- Noto Serif Khitan Small Script · 400 · OFL-1.1 · khitan-small-script
+- Noto Serif Khmer · 100-900 variable · OFL-1.1 · khmer
+- Noto Serif Khojki · 400-700 variable · OFL-1.1 · khojki
+- Noto Serif KR · 200-900 variable · OFL-1.1 · cyrillic, korean, vietnamese
+- Noto Serif Lao · 100-900 variable · OFL-1.1 · lao
+- Noto Serif Makasar · 400 · OFL-1.1 · makasar
+- Noto Serif Malayalam · 100-900 variable · OFL-1.1 · malayalam
+- Noto Serif Myanmar · 100-900 · OFL-1.1 · myanmar
+- Noto Serif NP Hmong · 400-700 variable · OFL-1.1 · nyiakeng-puachue-hmong
+- Noto Serif Old Uyghur · 400 · OFL-1.1 · old-uyghur
+- Noto Serif Oriya · 400-700 variable · OFL-1.1 · oriya
+- Noto Serif Ottoman Siyaq · 400 · OFL-1.1 · ottoman-siyaq-numbers
+- Noto Serif SC · 200-900 variable · OFL-1.1 · chinese-simplified, cyrillic, vietnamese
+- Noto Serif Sinhala · 100-900 variable · OFL-1.1 · sinhala
+- Noto Serif Tamil · 100-900 variable · OFL-1.1 · tamil
+- Noto Serif Tangut · 400 · OFL-1.1 · tangut
+- Noto Serif TC · 200-900 variable · OFL-1.1 · chinese-traditional, cyrillic, vietnamese
+- Noto Serif Telugu · 100-900 variable · OFL-1.1 · telugu
+- Noto Serif Thai · 100-900 variable · OFL-1.1 · thai
+- Noto Serif Tibetan · 100-900 variable · OFL-1.1 · tibetan
+- Noto Serif Todhri · 400 · OFL-1.1 · todhri
+- Noto Serif Toto · 400-700 variable · OFL-1.1 · toto
+- Noto Serif Vithkuqi · 400-700 variable · OFL-1.1 · vithkuqi
+- Noto Serif Yezidi · 400-700 variable · OFL-1.1 · yezidi
+- Odor Mean Chey · 400 · OFL-1.1 · khmer
+- Old Standard TT · 400-700 · OFL-1.1 · cyrillic, cyrillic-ext, vietnamese
+- Oranienbaum · 400 · OFL-1.1 · cyrillic, cyrillic-ext
+- Ovo · 400 · OFL-1.1
+- Padyakke Expanded One · 400 · OFL-1.1 · kannada
+- Parastoo · 400-700 variable · OFL-1.1 · arabic, vietnamese
+- Peddana · 400 · OFL-1.1 · telugu
+- Peralta · 400 · OFL-1.1
+- Petrona · 100-900 variable · OFL-1.1 · vietnamese
+- Piazzolla · 100-900 variable · OFL-1.1 · cyrillic, cyrillic-ext, greek, greek-ext, vietnamese
+- Platypi · 300-800 variable · OFL-1.1 · vietnamese
+- Playfair · 300-900 variable · OFL-1.1 · cyrillic, cyrillic-ext, vietnamese
+- Playfair Display · 400-900 variable · OFL-1.1 · cyrillic, vietnamese
+- Playfair Display SC · 400-900 · OFL-1.1 · cyrillic, vietnamese
+- Podkova · 400-800 variable · OFL-1.1 · cyrillic, cyrillic-ext, vietnamese
+- Poltawski Nowy · 400-700 variable · OFL-1.1 · vietnamese
+- Poly · 400 · OFL-1.1
+- Port Lligat Slab · 400 · OFL-1.1
+- Prata · 400 · OFL-1.1 · cyrillic, cyrillic-ext, vietnamese
+- Pridi · 200-700 · OFL-1.1 · thai, vietnamese
+- Prociono · 400 · OFL-1.1
+- PT Serif · 400-700 · OFL-1.1 · cyrillic, cyrillic-ext
+- PT Serif Caption · 400 · OFL-1.1 · cyrillic, cyrillic-ext
+- Quando · 400 · OFL-1.1
+- Quattrocento · 400-700 · OFL-1.1
+- Radley · 400 · OFL-1.1
+- Ramaraja · 400 · OFL-1.1 · telugu
+- Ramsina · 400 · OFL-1.1 · syriac
+- Rasa · 300-700 variable · OFL-1.1 · gujarati, vietnamese
+- Rhodium Libre · 400 · OFL-1.1 · devanagari
+- Roboto Serif · 100-900 variable · OFL-1.1 · cyrillic, cyrillic-ext, vietnamese
+- Roboto Slab · 100-900 variable · Apache-2.0 · cyrillic, cyrillic-ext, greek, greek-ext, vietnamese
+- Rokkitt · 100-900 variable · OFL-1.1 · vietnamese
+- Rosarivo · 400 · OFL-1.1
+- Rozha One · 400 · OFL-1.1 · devanagari
+- Rufina · 400-700 · OFL-1.1
+- Ruwudu · 400-700 · OFL-1.1 · arabic
+- Sahitya · 400-700 · OFL-1.1 · devanagari
+- Sanchez · 400 · OFL-1.1
+- Sawarabi Mincho · 400 · OFL-1.1 · braille, japanese
+- Scheherazade New · 400-700 · OFL-1.1 · arabic
+- Scope One · 400 · OFL-1.1
+- Sedan · 400 · OFL-1.1
+- Sedan SC · 400 · OFL-1.1
+- Shippori Mincho · 400-800 · OFL-1.1 · japanese
+- Shippori Mincho B1 · 400-800 · OFL-1.1 · japanese
+- Slabo 13px · 400 · OFL-1.1
+- Slabo 27px · 400 · OFL-1.1
+- Solway · 300-800 · OFL-1.1
+- Song Myung · 400 · OFL-1.1 · korean
+- Sorts Mill Goudy · 400 · OFL-1.1
+- Source Serif 4 · 200-900 variable · OFL-1.1 · cyrillic, cyrillic-ext, greek, vietnamese
+- Source Serif Pro · 200-900 · OFL-1.1 · cyrillic, cyrillic-ext, greek, vietnamese
+- Spectral · 200-800 · OFL-1.1 · cyrillic, cyrillic-ext, vietnamese
+- Spectral SC · 200-800 · OFL-1.1 · cyrillic, cyrillic-ext, vietnamese
+- Sree Krushnadevaraya · 400 · OFL-1.1 · telugu
+- Stint Ultra Condensed · 400 · OFL-1.1
+- Stint Ultra Expanded · 400 · OFL-1.1
+- STIX Two Math · 400 · OFL-1.1
+- STIX Two Text · 400-700 variable · OFL-1.1 · cyrillic, cyrillic-ext, greek, vietnamese
+- Stoke · 300-400 · OFL-1.1
+- Suez One · 400 · OFL-1.1 · hebrew
+- Sumana · 400-700 · OFL-1.1 · devanagari
+- Sura · 400-700 · OFL-1.1 · devanagari
+- Suranna · 400 · OFL-1.1 · telugu
+- Suravaram · 400 · OFL-1.1 · telugu
+- Suwannaphum · 100-900 · OFL-1.1 · khmer
+- Tai Heritage Pro · 400-700 · OFL-1.1 · tai-viet, vietnamese
+- Taviraj · 100-900 · OFL-1.1 · thai, vietnamese
+- Texturina · 100-900 variable · OFL-1.1 · vietnamese
+- Tienne · 400-900 · OFL-1.1
+- Tinos · 400-700 · OFL-1.1 · cyrillic, cyrillic-ext, greek, greek-ext, hebrew, vietnamese
+- Tiro Bangla · 400 · OFL-1.1 · bengali
+- Tiro Devanagari Hindi · 400 · OFL-1.1 · devanagari
+- Tiro Devanagari Marathi · 400 · OFL-1.1 · devanagari
+- Tiro Devanagari Sanskrit · 400 · OFL-1.1 · devanagari
+- Tiro Gurmukhi · 400 · OFL-1.1 · gurmukhi
+- Tiro Kannada · 400 · OFL-1.1 · kannada
+- Tiro Tamil · 400 · OFL-1.1 · tamil
+- Tiro Telugu · 400 · OFL-1.1 · telugu
+- Trirong · 100-900 · OFL-1.1 · thai, vietnamese
+- Trocchi · 400 · OFL-1.1
+- Trykker · 400 · OFL-1.1
+- Uchen · 400 · OFL-1.1 · tibetan
+- Ultra · 400 · Apache-2.0
+- Unna · 400-700 · OFL-1.1
+- UoqMunThenKhung · 400 · OFL-1.1 · chinese-traditional, cyrillic, symbols2
+- Vast Shadow · 400 · OFL-1.1
+- Vesper Libre · 400-900 · OFL-1.1 · devanagari
+- Vidaloka · 400 · OFL-1.1
+- Volkhov · 400-700 · OFL-1.1
+- Vollkorn · 400-900 variable · OFL-1.1 · cyrillic, cyrillic-ext, greek, vietnamese
+- Vollkorn SC · 400-900 · OFL-1.1 · cyrillic, cyrillic-ext, vietnamese
+- Wellfleet · 400 · OFL-1.1
+- Wittgenstein · 400-900 variable · OFL-1.1
+- Young Serif · 400 · OFL-1.1
+- Yrsa · 300-700 variable · OFL-1.1 · vietnamese
+- Yuji Boku · 400 · OFL-1.1 · cyrillic, japanese
+- Yuji Mai · 400 · OFL-1.1 · cyrillic, japanese
+- Yuji Syuku · 400 · OFL-1.1 · cyrillic, japanese
+- Zen Antique · 400 · OFL-1.1 · cyrillic, greek, japanese
+- Zen Antique Soft · 400 · OFL-1.1 · cyrillic, greek, japanese
+- Zen Old Mincho · 400-900 · OFL-1.1 · cyrillic, greek, japanese
+- Zilla Slab · 300-700 · OFL-1.1
+- Zilla Slab Highlight · 400-700 · OFL-1.1

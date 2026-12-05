@@ -2,7 +2,7 @@
 
 ## Read these every time
 
-Before your first reply in a session, read:
+Before your first reply in a session, read these. Skip any your tool has already loaded:
 
 - [rules/do-and-dont.md](rules/do-and-dont.md)
 - [rules/agent.md](rules/agent.md)
@@ -13,7 +13,7 @@ Before your first reply in a session, read:
 - [rules/web.md](rules/web.md)
 - [rules/design.md](rules/design.md)
 - [rules/animation.md](rules/animation.md)
-- [Interface rules](.claude/skills/vibe-polish/ui-rules.md): which toast, loader, hint and words to use
+- Before screen work only: [interface rules](.claude/skills/vibe-polish/ui-rules.md), for which toast, loader, hint and words to use
 - `docs/goal.md`, `docs/stack.md`, `docs/structure.md` and `docs/progress.md`, if they exist
 - `DESIGN.md`, if it exists, before any screen work
 - The file in [stacks](.claude/skills/vibe-stack/stacks/README.md) that matches `docs/stack.md`

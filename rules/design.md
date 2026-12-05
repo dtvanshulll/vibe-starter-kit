@@ -14,3 +14,9 @@
 - [Material Design](https://m3.material.io)
 - [GOV.UK Design System](https://design-system.service.gov.uk)
 - [DESIGN.md format](https://github.com/google-labs-code/design.md)
+
+## One place for shared values
+- Colors, text sizes, spacing, corner shapes and shadows are named variables in **one** theme file. Screens use the names, never raw values
+- Buttons and inputs come in a few named sizes, defined once. No one-off heights
+- A piece used twice (button, card, status label, empty state) becomes one shared component
+- Once `docs/design-lock.json` exists, colors don't change. Say what you would change and why

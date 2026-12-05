@@ -7,6 +7,14 @@
 - Search for existing code before writing new code.
 - After two failed fixes, stop guessing: reproduce, read the error, find the cause.
 
+## Spend less
+- Read a file before writing it. Don't re-read one that hasn't changed
+- Search first; open only the files you need, and skip very large ones unless required
+- Don't guess APIs, versions, flags or package names. Check
+- No flattery at the start or filler at the end
+
+*Partly adapted from [claude-token-efficient](https://github.com/drona23/claude-token-efficient), MIT.*
+
 ## Read more
 
 - [Claude Code best practices](https://code.claude.com/docs/en/best-practices)

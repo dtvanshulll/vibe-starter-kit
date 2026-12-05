@@ -1,0 +1,364 @@
+# All handwriting fonts (360)
+
+Name · weights · license · other scripts. **Search this file; don't read all of it.** From the [Fontsource](https://fontsource.org/) list on 2026-12-05.
+
+- Aguafina Script · 400 · OFL-1.1
+- Alex Brush · 400 · OFL-1.1 · vietnamese
+- Allison · 400 · OFL-1.1 · vietnamese
+- Allura · 400 · OFL-1.1 · vietnamese
+- Amatic SC · 400-700 · OFL-1.1 · cyrillic, hebrew, vietnamese
+- Amita · 400-700 · OFL-1.1 · devanagari
+- Annie Use Your Telescope · 400 · OFL-1.1
+- Architects Daughter · 400 · OFL-1.1
+- Are You Serious · 400 · OFL-1.1 · vietnamese
+- Arizonia · 400 · OFL-1.1 · vietnamese
+- Babylonica · 400 · OFL-1.1 · vietnamese
+- Bad Script · 400 · OFL-1.1 · cyrillic, cyrillic-ext, vietnamese
+- Ballet · 400 variable · OFL-1.1 · vietnamese
+- Beau Rivage · 400 · OFL-1.1 · vietnamese
+- Berkshire Swash · 400 · OFL-1.1
+- Betania Patmos · 400 · OFL-1.1
+- Betania Patmos GDL · 400 · OFL-1.1
+- Betania Patmos In · 400 · OFL-1.1
+- Betania Patmos In GDL · 400 · OFL-1.1
+- Beth Ellen · 400 · OFL-1.1
+- Bilbo · 400 · OFL-1.1 · vietnamese
+- Bilbo Swash Caps · 400 · OFL-1.1
+- Birthstone · 400 · OFL-1.1 · vietnamese
+- Birthstone Bounce · 400-500 · OFL-1.1 · vietnamese
+- Bonbon · 400 · OFL-1.1
+- Bonheur Royale · 400 · OFL-1.1 · vietnamese
+- Borel · 400 · OFL-1.1 · vietnamese
+- Bpmf Iansui · 400 · OFL-1.1 · chinese-traditional
+- Briem Hand · 100-900 variable · OFL-1.1 · cyrillic-ext, greek-ext, vietnamese
+- Butterfly Kids · 400 · OFL-1.1
+- Calligraffitti · 400 · Apache-2.0
+- Caramel · 400 · OFL-1.1 · vietnamese
+- Carattere · 400 · OFL-1.1 · vietnamese
+- Cause · 100-900 variable · OFL-1.1
+- Caveat · 400-700 variable · OFL-1.1 · cyrillic, cyrillic-ext
+- Caveat Brush · 400 · OFL-1.1
+- Cedarville Cursive · 400 · OFL-1.1
+- Charm · 400-700 · OFL-1.1 · thai, vietnamese
+- Charmonman · 400-700 · OFL-1.1 · thai, vietnamese
+- Cherish · 400 · OFL-1.1 · vietnamese
+- Chilanka · 400 · OFL-1.1 · malayalam
+- Clicker Script · 400 · OFL-1.1
+- Comforter · 400 · OFL-1.1 · cyrillic, vietnamese
+- Comforter Brush · 400 · OFL-1.1 · cyrillic, vietnamese
+- Comic Neue · 300-700 · OFL-1.1
+- Coming Soon · 400 · Apache-2.0
+- Condiment · 400 · OFL-1.1
+- Cookie · 400 · OFL-1.1
+- Corinthia · 400-700 · OFL-1.1 · vietnamese
+- Courgette · 400 · OFL-1.1
+- Covered By Your Grace · 400 · OFL-1.1
+- Crafty Girls · 400 · Apache-2.0
+- Damion · 400 · OFL-1.1
+- Dancing Script · 400-700 variable · OFL-1.1 · vietnamese
+- Dawning of a New Day · 400 · OFL-1.1
+- Dekko · 400 · OFL-1.1 · devanagari
+- Delicious Handrawn · 400 · OFL-1.1
+- Delius · 400 · OFL-1.1
+- Delius Swash Caps · 400 · OFL-1.1
+- Delius Unicase · 400-700 · OFL-1.1
+- Devonshire · 400 · OFL-1.1
+- Dr Sugiyama · 400 · OFL-1.1
+- Eagle Lake · 400 · OFL-1.1
+- East Sea Dokdo · 400 · OFL-1.1 · korean
+- Edu AU VIC WA NT Arrows · 400-700 variable · OFL-1.1
+- Edu AU VIC WA NT Dots · 400-700 variable · OFL-1.1
+- Edu AU VIC WA NT Guides · 400-700 variable · OFL-1.1
+- Edu AU VIC WA NT Hand · 400-700 variable · OFL-1.1
+- Edu AU VIC WA NT Pre · 400-700 variable · OFL-1.1
+- Edu NSW ACT Cursive · 400-700 variable · OFL-1.1
+- Edu NSW ACT Foundation · 400-700 variable · OFL-1.1
+- Edu NSW ACT Hand Pre · 400-700 variable · OFL-1.1
+- Edu QLD Beginner · 400-700 variable · OFL-1.1
+- Edu QLD Hand · 400-700 variable · OFL-1.1 · vietnamese
+- Edu SA Beginner · 400-700 variable · OFL-1.1
+- Edu SA Hand · 400-700 variable · OFL-1.1
+- Edu TAS Beginner · 400-700 variable · OFL-1.1
+- Edu VIC WA NT Beginner · 400-700 variable · OFL-1.1
+- Edu VIC WA NT Hand · 400-700 variable · OFL-1.1
+- Edu VIC WA NT Hand Pre · 400-700 variable · OFL-1.1
+- Engagement · 400 · OFL-1.1
+- Ephesis · 400 · OFL-1.1 · vietnamese
+- Estonia · 400 · OFL-1.1 · vietnamese
+- Euphoria Script · 400 · OFL-1.1
+- Explora · 400 · OFL-1.1 · cherokee, vietnamese
+- Felipa · 400 · OFL-1.1
+- Festive · 400 · OFL-1.1 · vietnamese
+- Fleur De Leah · 400 · OFL-1.1 · vietnamese
+- Fondamento · 400 · OFL-1.1
+- Fuggles · 400 · OFL-1.1 · vietnamese
+- Fuzzy Bubbles · 400-700 · OFL-1.1 · vietnamese
+- Gaegu · 300-700 · OFL-1.1 · korean
+- Gamja Flower · 400 · OFL-1.1 · korean
+- Give You Glory · 400 · OFL-1.1
+- Gloria Hallelujah · 400 · OFL-1.1
+- Gochi Hand · 400 · OFL-1.1
+- Grand Hotel · 400 · OFL-1.1
+- Grape Nuts · 400 · OFL-1.1 · vietnamese
+- Great Vibes · 400 · OFL-1.1 · cyrillic, cyrillic-ext, greek-ext, vietnamese
+- Grechen Fuemen · 400 · OFL-1.1 · vietnamese
+- Grey Qo · 400 · OFL-1.1 · vietnamese
+- Gveret Levin · 400 · OFL-1.1 · hebrew
+- Gwendolyn · 400-700 · OFL-1.1 · vietnamese
+- Hachi Maru Pop · 400 · OFL-1.1 · cyrillic, japanese
+- Handlee · 400 · OFL-1.1
+- Herr Von Muellerhoff · 400 · OFL-1.1
+- Hi Melody · 400 · OFL-1.1 · korean
+- Homemade Apple · 400 · Apache-2.0
+- Hurricane · 400 · OFL-1.1 · vietnamese
+- Iansui · 400 · OFL-1.1 · chinese-traditional, symbols2
+- Imperial Script · 400 · OFL-1.1 · vietnamese
+- Indie Flower · 400 · OFL-1.1
+- Ingrid Darling · 400 · OFL-1.1 · vietnamese
+- Inspiration · 400 · OFL-1.1 · vietnamese
+- Island Moments · 400 · OFL-1.1 · vietnamese
+- Italianno · 400 · OFL-1.1 · vietnamese
+- Itim · 400 · OFL-1.1 · thai, vietnamese
+- Jim Nightshade · 400 · OFL-1.1
+- Julee · 400 · OFL-1.1
+- Just Another Hand · 400 · Apache-2.0
+- Just Me Again Down Here · 400 · OFL-1.1
+- Kalam · 300-700 · OFL-1.1 · devanagari
+- Kapakana · 300-400 variable · OFL-1.1 · japanese
+- Kaushan Script · 400 · OFL-1.1
+- Kavivanar · 400 · OFL-1.1 · tamil
+- Kings · 400 · OFL-1.1 · vietnamese
+- Klee One · 400-600 · OFL-1.1 · cyrillic, greek-ext, japanese
+- Kolker Brush · 400 · OFL-1.1 · vietnamese
+- Kristi · 400 · OFL-1.1
+- La Belle Aurore · 400 · OFL-1.1
+- Lakki Reddy · 400 · OFL-1.1 · telugu
+- Lavishly Yours · 400 · OFL-1.1 · vietnamese
+- League Script · 400 · OFL-1.1
+- Leckerli One · 400 · OFL-1.1
+- Licorice · 400 · OFL-1.1 · vietnamese
+- Liu Jian Mao Cao · 400 · OFL-1.1 · chinese-simplified
+- Long Cang · 400 · OFL-1.1 · chinese-simplified
+- Love Light · 400 · OFL-1.1 · vietnamese
+- Loved by the King · 400 · OFL-1.1
+- Lovers Quarrel · 400 · OFL-1.1 · vietnamese
+- Lugrasimo · 400 · OFL-1.1
+- Lumanosimo · 400 · OFL-1.1
+- Luxurious Script · 400 · OFL-1.1 · vietnamese
+- LXGW WenKai TC · 300-700 · OFL-1.1 · chinese-traditional, cyrillic, cyrillic-ext, greek, greek-ext, lisu, vietnamese
+- Ma Shan Zheng · 400 · OFL-1.1 · chinese-simplified
+- Mali · 200-700 · OFL-1.1 · thai, vietnamese
+- Mansalva · 400 · OFL-1.1 · greek, vietnamese
+- Marck Script · 400 · OFL-1.1 · cyrillic
+- Mea Culpa · 400 · OFL-1.1 · vietnamese
+- Meddon · 400 · OFL-1.1
+- Meie Script · 400 · OFL-1.1
+- Meow Script · 400 · OFL-1.1 · vietnamese
+- Merienda · 300-900 variable · OFL-1.1 · vietnamese
+- Merienda One · 400 · OFL-1.1
+- Miss Fajardose · 400 · OFL-1.1
+- Molle · 400 · OFL-1.1
+- Monsieur La Doulaise · 400 · OFL-1.1
+- MonteCarlo · 400 · OFL-1.1 · vietnamese
+- Montez · 400 · Apache-2.0
+- Moon Dance · 400 · OFL-1.1 · vietnamese
+- Mr Bedfort · 400 · OFL-1.1
+- Mr Dafoe · 400 · OFL-1.1
+- Mr De Haviland · 400 · OFL-1.1
+- Mrs Saint Delafield · 400 · OFL-1.1
+- Mrs Sheppards · 400 · OFL-1.1
+- Ms Madi · 400 · OFL-1.1 · vietnamese
+- My Soul · 400 · OFL-1.1 · vietnamese
+- Mynerve · 400 · OFL-1.1 · greek, vietnamese
+- Nanum Brush Script · 400 · OFL-1.1 · korean
+- Nanum Gothic Coding · 400-700 · OFL-1.1 · korean
+- Nanum Pen Script · 400 · OFL-1.1 · korean
+- Neonderthaw · 400 · OFL-1.1 · vietnamese
+- Nerko One · 400 · OFL-1.1
+- Neucha · 400 · OFL-1.1 · cyrillic
+- Niconne · 400 · OFL-1.1
+- Norican · 400 · OFL-1.1
+- Nothing You Could Do · 400 · OFL-1.1
+- Ole · 400 · OFL-1.1 · vietnamese
+- Oooh Baby · 400 · OFL-1.1 · vietnamese
+- Over the Rainbow · 400 · OFL-1.1
+- Pacifico · 400 · OFL-1.1 · cyrillic, cyrillic-ext, vietnamese
+- Pangolin · 400 · OFL-1.1 · cyrillic, cyrillic-ext, vietnamese
+- Parisienne · 400 · OFL-1.1
+- Passions Conflict · 400 · OFL-1.1 · vietnamese
+- Patrick Hand · 400 · OFL-1.1 · vietnamese
+- Patrick Hand SC · 400 · OFL-1.1 · vietnamese
+- Permanent Marker · 400 · Apache-2.0
+- Petemoss · 400 · OFL-1.1 · vietnamese
+- Petit Formal Script · 400 · OFL-1.1
+- Pinyon Script · 400 · OFL-1.1 · vietnamese
+- Playpen Sans · 100-800 variable · OFL-1.1 · cyrillic, cyrillic-ext, emoji, greek, vietnamese
+- Playpen Sans Arabic · 100-800 variable · OFL-1.1 · arabic, emoji
+- Playpen Sans Deva · 100-800 variable · OFL-1.1 · devanagari, emoji
+- Playpen Sans Hebrew · 100-800 variable · OFL-1.1 · emoji, hebrew
+- Playpen Sans Thai · 100-800 variable · OFL-1.1 · emoji, thai
+- Playwrite AR · 100-400 variable · OFL-1.1
+- Playwrite AR Guides · 400 · OFL-1.1
+- Playwrite AT · 100-400 variable · OFL-1.1
+- Playwrite AT Guides · 400 · OFL-1.1
+- Playwrite AU NSW · 100-400 variable · OFL-1.1
+- Playwrite AU NSW Guides · 400 · OFL-1.1
+- Playwrite AU QLD · 100-400 variable · OFL-1.1
+- Playwrite AU QLD Guides · 400 · OFL-1.1
+- Playwrite AU SA · 100-400 variable · OFL-1.1
+- Playwrite AU SA Guides · 400 · OFL-1.1
+- Playwrite AU TAS · 100-400 variable · OFL-1.1
+- Playwrite AU TAS Guides · 400 · OFL-1.1
+- Playwrite AU VIC · 100-400 variable · OFL-1.1
+- Playwrite AU VIC Guides · 400 · OFL-1.1
+- Playwrite BE VLG · 100-400 variable · OFL-1.1
+- Playwrite BE VLG Guides · 400 · OFL-1.1
+- Playwrite BE WAL · 100-400 variable · OFL-1.1
+- Playwrite BE WAL Guides · 400 · OFL-1.1
+- Playwrite BR · 100-400 variable · OFL-1.1
+- Playwrite BR Guides · 400 · OFL-1.1
+- Playwrite CA · 100-400 variable · OFL-1.1
+- Playwrite CA Guides · 400 · OFL-1.1
+- Playwrite CL · 100-400 variable · OFL-1.1
+- Playwrite CL Guides · 400 · OFL-1.1
+- Playwrite CO · 100-400 variable · OFL-1.1
+- Playwrite CO Guides · 400 · OFL-1.1
+- Playwrite CU · 100-400 variable · OFL-1.1
+- Playwrite CU Guides · 400 · OFL-1.1
+- Playwrite CZ · 100-400 variable · OFL-1.1
+- Playwrite CZ Guides · 400 · OFL-1.1
+- Playwrite DE Grund · 100-400 variable · OFL-1.1
+- Playwrite DE Grund Guides · 400 · OFL-1.1
+- Playwrite DE LA · 100-400 variable · OFL-1.1
+- Playwrite DE LA Guides · 400 · OFL-1.1
+- Playwrite DE SAS · 100-400 variable · OFL-1.1
+- Playwrite DE SAS Guides · 400 · OFL-1.1
+- Playwrite DE VA · 100-400 variable · OFL-1.1
+- Playwrite DE VA Guides · 400 · OFL-1.1
+- Playwrite DK Loopet · 100-400 variable · OFL-1.1
+- Playwrite DK Loopet Guides · 400 · OFL-1.1
+- Playwrite DK Uloopet · 100-400 variable · OFL-1.1
+- Playwrite DK Uloopet Guides · 400 · OFL-1.1
+- Playwrite ES · 100-400 variable · OFL-1.1
+- Playwrite ES Deco · 100-400 variable · OFL-1.1
+- Playwrite ES Deco Guides · 400 · OFL-1.1
+- Playwrite ES Guides · 400 · OFL-1.1
+- Playwrite FR Moderne · 100-400 variable · OFL-1.1
+- Playwrite FR Moderne Guides · 400 · OFL-1.1
+- Playwrite FR Trad · 100-400 variable · OFL-1.1
+- Playwrite FR Trad Guides · 400 · OFL-1.1
+- Playwrite GB J · 100-400 variable · OFL-1.1
+- Playwrite GB J Guides · 400 · OFL-1.1
+- Playwrite GB S · 100-400 variable · OFL-1.1
+- Playwrite GB S Guides · 400 · OFL-1.1
+- Playwrite HR · 100-400 variable · OFL-1.1
+- Playwrite HR Guides · 400 · OFL-1.1
+- Playwrite HR Lijeva · 100-400 variable · OFL-1.1
+- Playwrite HR Lijeva Guides · 400 · OFL-1.1
+- Playwrite HU · 100-400 variable · OFL-1.1
+- Playwrite HU Guides · 400 · OFL-1.1
+- Playwrite ID · 100-400 variable · OFL-1.1
+- Playwrite ID Guides · 400 · OFL-1.1
+- Playwrite IE · 100-400 variable · OFL-1.1
+- Playwrite IE Guides · 400 · OFL-1.1
+- Playwrite IN · 100-400 variable · OFL-1.1
+- Playwrite IN Guides · 400 · OFL-1.1
+- Playwrite IS · 100-400 variable · OFL-1.1
+- Playwrite IS Guides · 400 · OFL-1.1
+- Playwrite IT Moderna · 100-400 variable · OFL-1.1
+- Playwrite IT Moderna Guides · 400 · OFL-1.1
+- Playwrite IT Trad · 100-400 variable · OFL-1.1
+- Playwrite IT Trad Guides · 400 · OFL-1.1
+- Playwrite MX · 100-400 variable · OFL-1.1
+- Playwrite MX Guides · 400 · OFL-1.1
+- Playwrite NG Modern · 100-400 variable · OFL-1.1
+- Playwrite NG Modern Guides · 400 · OFL-1.1
+- Playwrite NL · 100-400 variable · OFL-1.1
+- Playwrite NL Guides · 400 · OFL-1.1
+- Playwrite NO · 100-400 variable · OFL-1.1
+- Playwrite NO Guides · 400 · OFL-1.1
+- Playwrite NZ · 100-400 variable · OFL-1.1
+- Playwrite NZ Basic · 100-400 variable · OFL-1.1
+- Playwrite NZ Basic Guides · 400 · OFL-1.1
+- Playwrite NZ Guides · 400 · OFL-1.1
+- Playwrite PE · 100-400 variable · OFL-1.1
+- Playwrite PE Guides · 400 · OFL-1.1
+- Playwrite PL · 100-400 variable · OFL-1.1
+- Playwrite PL Guides · 400 · OFL-1.1
+- Playwrite PT · 100-400 variable · OFL-1.1
+- Playwrite PT Guides · 400 · OFL-1.1
+- Playwrite RO · 100-400 variable · OFL-1.1
+- Playwrite RO Guides · 400 · OFL-1.1
+- Playwrite SK · 100-400 variable · OFL-1.1
+- Playwrite SK Guides · 400 · OFL-1.1
+- Playwrite TZ · 100-400 variable · OFL-1.1
+- Playwrite TZ Guides · 400 · OFL-1.1
+- Playwrite US Modern · 100-400 variable · OFL-1.1
+- Playwrite US Modern Guides · 400 · OFL-1.1
+- Playwrite US Trad · 100-400 variable · OFL-1.1
+- Playwrite US Trad Guides · 400 · OFL-1.1
+- Playwrite VN · 100-400 variable · OFL-1.1
+- Playwrite VN Guides · 400 · OFL-1.1
+- Playwrite ZA · 100-400 variable · OFL-1.1
+- Playwrite ZA Guides · 400 · OFL-1.1
+- Praise · 400 · OFL-1.1 · vietnamese
+- Princess Sofia · 400 · OFL-1.1
+- Puppies Play · 400 · OFL-1.1 · vietnamese
+- Quintessential · 400 · OFL-1.1
+- Qwigley · 400 · OFL-1.1 · vietnamese
+- Qwitcher Grypen · 400-700 · OFL-1.1 · vietnamese
+- Rancho · 400 · Apache-2.0
+- Redressed · 400 · Apache-2.0
+- Reenie Beanie · 400 · OFL-1.1
+- Rochester · 400 · Apache-2.0
+- Rock Salt · 400 · Apache-2.0
+- Romanesco · 400 · OFL-1.1
+- Rouge Script · 400 · OFL-1.1
+- Ruge Boogie · 400 · OFL-1.1 · vietnamese
+- Ruthie · 400 · OFL-1.1 · vietnamese
+- Sacramento · 400 · OFL-1.1
+- Sassy Frass · 400 · OFL-1.1 · vietnamese
+- Satisfy · 400 · Apache-2.0
+- Schoolbell · 400 · Apache-2.0
+- Sedgwick Ave · 400 · OFL-1.1 · vietnamese
+- Sedgwick Ave Display · 400 · OFL-1.1 · vietnamese
+- Send Flowers · 400 · OFL-1.1 · vietnamese
+- Shadows Into Light · 400 · OFL-1.1
+- Shadows Into Light Two · 400 · OFL-1.1
+- Shalimar · 400 · OFL-1.1 · vietnamese
+- Short Stack · 400 · OFL-1.1
+- Slackside One · 400 · OFL-1.1 · japanese
+- Smooch · 400 · OFL-1.1 · vietnamese
+- Sofia · 400 · OFL-1.1
+- Solitreo · 400 · OFL-1.1 · hebrew
+- Splash · 400 · OFL-1.1 · vietnamese
+- Square Peg · 400 · OFL-1.1 · vietnamese
+- Sriracha · 400 · OFL-1.1 · thai, vietnamese
+- Stalemate · 400 · OFL-1.1
+- Style Script · 400 · OFL-1.1 · vietnamese
+- Sue Ellen Francisco · 400 · OFL-1.1
+- Sunshiney · 400 · Apache-2.0
+- Swanky and Moo Moo · 400 · OFL-1.1
+- Tangerine · 400-700 · OFL-1.1
+- Tapestry · 400 · OFL-1.1 · vietnamese
+- The Girl Next Door · 400 · OFL-1.1
+- The Nautigal · 400-700 · OFL-1.1 · vietnamese
+- Twinkle Star · 400 · OFL-1.1 · vietnamese
+- Updock · 400 · OFL-1.1 · vietnamese
+- Vibur · 400 · OFL-1.1
+- Vujahday Script · 400 · OFL-1.1 · vietnamese
+- Waiting for the Sunrise · 400 · OFL-1.1
+- Walter Turncoat · 400 · Apache-2.0
+- Water Brush · 400 · OFL-1.1 · vietnamese
+- Waterfall · 400 · OFL-1.1 · vietnamese
+- Whisper · 400 · OFL-1.1 · vietnamese
+- WindSong · 400-500 · OFL-1.1 · vietnamese
+- Yellowtail · 400 · Apache-2.0
+- Yesteryear · 400 · OFL-1.1
+- Yomogi · 400 · OFL-1.1 · cyrillic, japanese, vietnamese
+- Yuji Hentaigana Akari · 400 · OFL-1.1 · japanese
+- Yuji Hentaigana Akebono · 400 · OFL-1.1 · japanese
+- Yuyu · 400 · OFL-1.1
+- Yuyu Short · 400 · OFL-1.1
+- Zeyada · 400 · OFL-1.1
+- Zhi Mang Xing · 400 · OFL-1.1 · chinese-simplified

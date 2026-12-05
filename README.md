@@ -54,7 +54,10 @@ The `/` names work in Claude Code. Elsewhere, ask by name: "use the vibe-setup s
 | [Testing and safety](.claude/skills/vibe-pick/quality.md) | Test tools, scanners and review skills |
 | [Framework skills](.claude/skills/vibe-pick/frameworks.md) | React, FastAPI, Expo, Python, plus big lists |
 | [Project map](.claude/skills/vibe-docs/templates/structure.md) | A layout chosen for your project, with what every file does, kept current |
-| [Font choosing](.claude/skills/vibe-design/font-choosing.md) | Different font styles for different needs, with a page to compare them |
+| [Font choosing](.claude/skills/vibe-design/font-choosing.md) | 74 pairings and 1,976 families, text sizes, and a page to compare looks |
+| [Color lock](.claude/skills/vibe-design/color-lock.md) | Once agreed, colors can't be changed by accident |
+| [Design rules](.claude/skills/vibe-design/design-rules/README.md) | Checks borrowed from Unslop, Hallmark and Meng To |
+| [Good CLAUDE.md](.claude/skills/vibe-docs/claude-md-guide.md) | What to put in your AI's instruction file, and what it costs |
 | [Search](.claude/skills/vibe-pick/search.md) | How the AI finds and checks things the kit doesn't list |
 | [Interface rules](.claude/skills/vibe-polish/ui-rules.md) | Which toast, loader, tooltip and words to use |
 | [Pieces and repos](.claude/skills/vibe-polish/patterns.md) | Libraries for each, plus a [preview page](.claude/skills/vibe-polish/assets/preview.html) to download and open |

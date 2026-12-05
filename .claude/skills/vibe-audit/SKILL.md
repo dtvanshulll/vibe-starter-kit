@@ -30,6 +30,17 @@ This is a first look, not a professional security test. Say that in the report.
 
 Scanners and safety skills: [quality.md](../vibe-pick/quality.md).
 
+## Does the project follow its own rules?
+Go through each of these and give a table: rule, followed or not, proof (file and line).
+
+1. Every rule in `CLAUDE.md`, `AGENTS.md` and `rules/`
+2. `DESIGN.md`: colors, fonts, text sizes, spacing, shapes, components, words. Run the [color check](../vibe-design/color-lock.md)
+3. **One place for shared values:** colors, text sizes, spacing, corner shapes, button and input sizes. List every raw value or one-off size, and every piece copied instead of shared
+4. Documents match the code: `docs/structure.md` against real files, and no outdated or contradicting lines in `docs/progress.md`
+5. Screens against [signs of generic design](../vibe-design/design-rules/unslop/signs.md)
+
+Suggest fixes in order of how much they will hurt later. Report color problems; never recolor. If the same mistake keeps showing up, suggest one line for `CLAUDE.md` using the [guide](../vibe-docs/claude-md-guide.md).
+
 ## Always
 - Use plain words and explain technical ones.
 - Follow the project's `rules/` folder if it has one.

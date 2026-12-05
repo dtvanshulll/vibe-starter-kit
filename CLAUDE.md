@@ -9,8 +9,11 @@
 @rules/web.md
 @rules/design.md
 @rules/animation.md
-@.claude/skills/vibe-polish/ui-rules.md
 
 ## Claude Code
+
+The files above are already loaded: don't open them again.
+
+Before any screen work, read `DESIGN.md` and [the interface rules](.claude/skills/vibe-polish/ui-rules.md).
 
 The commands in `.claude/skills/` are started only by the person typing them. If the person says yes to a step you suggested, read that skill's `SKILL.md` and follow it.

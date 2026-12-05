@@ -28,6 +28,7 @@
 <body>
 <h1>Pick a look</h1>
 <p>Each look changes the letters, colors, shape and layout. Fonts load from Google Fonts, so this page needs internet.</p>
+<p id="warning" role="alert" style="color:#a40000;font-weight:700"></p>
 <div class="bar" id="bar"></div>
 <div class="looks" id="looks"></div>
 
@@ -117,6 +118,18 @@ function show(chosen) {
   for (const button of document.querySelectorAll(".bar button")) button.setAttribute("aria-pressed", String(button.dataset.look === chosen));
 }
 
+// Looks that differ only in color are not a real choice
+function alikeWarnings() {
+  const mustDiffer = { layout: "layout", heading: "heading font", radius: "corner shape", page: "background color", accent: "accent color" };
+  const warnings = [];
+  LOOKS.forEach((first, index) => LOOKS.slice(index + 1).forEach(second => {
+    const same = Object.keys(mustDiffer).filter(key => first[key].toLowerCase() === second[key].toLowerCase());
+    if (same.length) warnings.push(`${first.name} and ${second.name} share the same ${same.map(key => mustDiffer[key]).join(", ")}.`);
+  }));
+  return warnings;
+}
+
+document.getElementById("warning").textContent = alikeWarnings().join(" ");
 loadFonts();
 for (const name of ["all", ...LOOKS.map(look => look.name)]) {
   const button = element("button", "", name === "all" ? "Compare all" : name);

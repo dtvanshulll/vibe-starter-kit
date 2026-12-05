@@ -14,7 +14,7 @@ disable-model-invocation: true
 6. Run it. Show the real output.
 7. Save with one commit and a clear message, if the person uses Git and allows it.
 8. Update `docs/structure.md` for every file or folder added, renamed, moved or deleted, and for changed main functions, in the same commit ([rules](../../../rules/structure.md)).
-9. Tick the task and update `docs/progress.md`.
+9. Tick the task and update `docs/progress.md`: rewrite what changed and delete lines that are no longer true.
 
 ## Test first, and debugging
 
