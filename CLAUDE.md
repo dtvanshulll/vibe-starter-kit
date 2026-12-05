@@ -2,6 +2,7 @@
 
 @rules/do-and-dont.md
 @rules/agent.md
+@rules/structure.md
 @rules/code.md
 @rules/testing.md
 @rules/security.md

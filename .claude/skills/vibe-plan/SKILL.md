@@ -26,6 +26,8 @@ Use [superpowers-writing-plans.md](superpowers-writing-plans.md) for how to cut 
 - The plan is `docs/tasks.md`
 - Skip its choice of execution method; the next step is `/vibe-build`, one task at a time
 
+Every task names the files it creates or changes, placed as `docs/structure.md` says. If that file is missing, write it first (see `/vibe-docs`) and get a yes.
+
 **Gate:** every first-version requirement has at least one task, and the person agreed with the order.
 
 ## Always

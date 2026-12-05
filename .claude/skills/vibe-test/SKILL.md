@@ -24,6 +24,10 @@ Check screens against [the interface rules](../vibe-polish/ui-rules.md). If piec
 
 Testing tools and skills: [quality.md](../vibe-pick/quality.md).
 
+## Is the project map right?
+
+List the project's real files and compare them with `docs/structure.md` both ways: a file missing from the map, and a map row with no file. Fix the map and say what was wrong.
+
 ## Before saying it works
 
 Follow [superpowers-verification.md](superpowers-verification.md): run the proof, read the output, then claim it. It is from [Superpowers](https://github.com/obra/superpowers) by Jesse Vincent, version 7.0.2, copied unchanged under the [MIT license](superpowers-LICENSE.txt).

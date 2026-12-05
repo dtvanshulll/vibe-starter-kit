@@ -13,7 +13,8 @@ disable-model-invocation: true
 5. Change nothing unrelated. Put new ideas under "Later" in `docs/tasks.md`.
 6. Run it. Show the real output.
 7. Save with one commit and a clear message, if the person uses Git and allows it.
-8. Tick the task and update `docs/progress.md`.
+8. Update `docs/structure.md` for every file or folder added, renamed, moved or deleted, and for changed main functions, in the same commit ([rules](../../../rules/structure.md)).
+9. Tick the task and update `docs/progress.md`.
 
 ## Test first, and debugging
 

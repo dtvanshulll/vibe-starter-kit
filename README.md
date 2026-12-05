@@ -48,6 +48,7 @@ The `/` names work in Claude Code. Elsewhere, ask by name: "use the vibe-setup s
 | [Desktop](.claude/skills/vibe-pick/desktop.md) | Repos and skills for desktop apps |
 | [Testing and safety](.claude/skills/vibe-pick/quality.md) | Test tools, scanners and review skills |
 | [Framework skills](.claude/skills/vibe-pick/frameworks.md) | React, FastAPI, Expo, Python, plus big lists |
+| [Project map](.claude/skills/vibe-docs/templates/structure.md) | A layout chosen for your project, with what every file does, kept current |
 | [Interface rules](.claude/skills/vibe-polish/ui-rules.md) | Which toast, loader, tooltip and words to use |
 | [Pieces and repos](.claude/skills/vibe-polish/patterns.md) | Libraries for each, plus a [preview page](.claude/skills/vibe-polish/assets/preview.html) to download and open |
 | [Icons](.claude/skills/vibe-design/icons.md) | Where to fetch real icons |

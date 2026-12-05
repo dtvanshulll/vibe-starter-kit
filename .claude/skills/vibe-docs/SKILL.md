@@ -14,6 +14,7 @@ Templates are in `templates/` next to this file.
    - `requirements.md`: what the first version must do, each item testable
    - `stack.md`: tools chosen, why, cost, and an alternative
    - `design.md`: folders, saved information, who may see it
+   - `structure.md`: the folder layout that suits **this** project, and what every file does. Start from the "Folders" part of the matching [stack page](../vibe-stack/stacks/README.md), keep only what this project needs, say why, name one alternative and get a yes. In a project that already has code, map what is there instead of rearranging it
    - `testing.md`: how we know it works
    - `progress.md`: done, doing, next, stuck
 3. Add the rules from `templates/rules.md` to the project's `CLAUDE.md` or `AGENTS.md`, keeping what is already there.

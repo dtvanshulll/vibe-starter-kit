@@ -6,6 +6,7 @@ Before your first reply in a session, read:
 
 - [rules/do-and-dont.md](rules/do-and-dont.md)
 - [rules/agent.md](rules/agent.md)
+- [rules/structure.md](rules/structure.md)
 - [rules/code.md](rules/code.md)
 - [rules/testing.md](rules/testing.md)
 - [rules/security.md](rules/security.md)
@@ -13,7 +14,7 @@ Before your first reply in a session, read:
 - [rules/design.md](rules/design.md)
 - [rules/animation.md](rules/animation.md)
 - [Interface rules](.claude/skills/vibe-polish/ui-rules.md): which toast, loader, hint and words to use
-- `docs/goal.md`, `docs/stack.md` and `docs/progress.md`, if they exist
+- `docs/goal.md`, `docs/stack.md`, `docs/structure.md` and `docs/progress.md`, if they exist
 - `DESIGN.md`, if it exists, before any screen work
 - The file in [stacks](.claude/skills/vibe-stack/stacks/README.md) that matches `docs/stack.md`
 
