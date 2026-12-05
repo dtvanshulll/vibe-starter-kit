@@ -7,7 +7,7 @@ A whole set keeps parts looking alike. Pick one, then add single libraries only 
 
 | For | Families |
 |---|---|
-| React | [ui](https://github.com/shadcn-ui/ui) (copies code into your project) · [mantine](https://github.com/mantinedev/mantine) · [material-ui](https://github.com/mui/material-ui) (Material look) · [ant-design](https://github.com/ant-design/ant-design) (dense business screens) |
+| React | [shadcn/ui](https://github.com/shadcn-ui/ui) (copies code into your project) · [Mantine](https://github.com/mantinedev/mantine) · [Material UI](https://github.com/mui/material-ui) (Material look) · [Ant Design](https://github.com/ant-design/ant-design) (dense business screens) |
 | Any web page, including Python or PHP apps | [bootstrap](https://github.com/twbs/bootstrap) · [daisyui](https://github.com/saadeghi/daisyui) (needs Tailwind) · [webawesome](https://github.com/shoelace-style/webawesome) with [htmx](https://github.com/bigskysoftware/htmx) (updates parts of a page) · [alpine](https://github.com/alpinejs/alpine) (small behaviors) |
 | Phone | [react-native-paper](https://github.com/callstack/react-native-paper) (React Native) · Flutter's built-in widgets |
 
@@ -15,7 +15,7 @@ A whole set keeps parts looking alike. Pick one, then add single libraries only 
 
 | Part | React | Any web page |
 |---|---|---|
-| Dropdown, search-as-you-type | [react-select](https://github.com/JedWatson/react-select) · [downshift](https://github.com/downshift-js/downshift) (bring your own look) · [primitives](https://github.com/radix-ui/primitives) | Built into the browser: `<select>` · [tom-select](https://github.com/orchidjs/tom-select) · [Choices](https://github.com/Choices-js/Choices) |
+| Dropdown, search-as-you-type | [react-select](https://github.com/JedWatson/react-select) · [downshift](https://github.com/downshift-js/downshift) (bring your own look) · [Radix](https://github.com/radix-ui/primitives) | Built into the browser: `<select>` · [tom-select](https://github.com/orchidjs/tom-select) · [Choices](https://github.com/Choices-js/Choices) |
 | Date picker | [react-day-picker](https://github.com/gpbl/react-day-picker) · [react-datepicker](https://github.com/Hacker0x01/react-datepicker) | Built into the browser: `<input type=date>` · [flatpickr](https://github.com/flatpickr/flatpickr) (quiet since 2024) |
 | Date formatting | [date-fns](https://github.com/date-fns/date-fns) | Built into the browser: `Intl.DateTimeFormat` |
 | Forms and checking input | [react-hook-form](https://github.com/react-hook-form/react-hook-form) · [zod](https://github.com/colinhacks/zod) | Built into the browser: form rules, checked again on the server |
@@ -27,18 +27,18 @@ A whole set keeps parts looking alike. Pick one, then add single libraries only 
 
 | Part | React | Any web page |
 |---|---|---|
-| Three-dot menu, popover | [primitives](https://github.com/radix-ui/primitives) · [base-ui](https://github.com/mui/base-ui) · [headlessui](https://github.com/tailwindlabs/headlessui) | Built into the browser: `popover` attribute · [webawesome](https://github.com/shoelace-style/webawesome) |
-| Tooltip | [primitives](https://github.com/radix-ui/primitives) · [floating-ui](https://github.com/floating-ui/floating-ui) | [floating-ui](https://github.com/floating-ui/floating-ui) |
-| Dialog and confirm | [primitives](https://github.com/radix-ui/primitives) · [react-spectrum](https://github.com/adobe/react-spectrum) (React Aria) | Built into the browser: `<dialog>` · [sweetalert2](https://github.com/sweetalert2/sweetalert2) |
-| Bottom sheet, side panel | [vaul](https://github.com/emilkowalski/vaul) (quiet since 2025) · [primitives](https://github.com/radix-ui/primitives) | Built into the browser: `<dialog>` placed at the side |
+| Three-dot menu, popover | [Radix](https://github.com/radix-ui/primitives) · [base-ui](https://github.com/mui/base-ui) · [headlessui](https://github.com/tailwindlabs/headlessui) | Built into the browser: `popover` attribute · [webawesome](https://github.com/shoelace-style/webawesome) |
+| Tooltip | [Radix](https://github.com/radix-ui/primitives) · [floating-ui](https://github.com/floating-ui/floating-ui) | [floating-ui](https://github.com/floating-ui/floating-ui) |
+| Dialog and confirm | [Radix](https://github.com/radix-ui/primitives) · [React Aria](https://github.com/adobe/react-spectrum) | Built into the browser: `<dialog>` · [sweetalert2](https://github.com/sweetalert2/sweetalert2) |
+| Bottom sheet, side panel | [vaul](https://github.com/emilkowalski/vaul) (quiet since 2025) · [Radix](https://github.com/radix-ui/primitives) | Built into the browser: `<dialog>` placed at the side |
 | Command search (Ctrl+K) | [cmdk](https://github.com/dip/cmdk) (quiet since 2025) | - |
 
 ## Showing data
 
 | Part | React | Any web page |
 |---|---|---|
-| Table with sort and filter | [table](https://github.com/TanStack/table) (bring your own look) · [ag-grid](https://github.com/ag-grid/ag-grid) (heavy; spreadsheet-like) | [tabulator](https://github.com/tabulator-tables/tabulator) · [gridjs](https://github.com/grid-js/gridjs) |
-| Very long lists | [virtual](https://github.com/TanStack/virtual) | Built into the browser: pages |
+| Table with sort and filter | [TanStack Table](https://github.com/TanStack/table) (bring your own look) · [ag-grid](https://github.com/ag-grid/ag-grid) (heavy; spreadsheet-like) | [tabulator](https://github.com/tabulator-tables/tabulator) · [gridjs](https://github.com/grid-js/gridjs) |
+| Very long lists | [TanStack Virtual](https://github.com/TanStack/virtual) | Built into the browser: pages |
 | Charts | [recharts](https://github.com/recharts/recharts) | [Chart.js](https://github.com/chartjs/Chart.js) · [echarts](https://github.com/apache/echarts) |
 | Calendar and schedule | [fullcalendar](https://github.com/fullcalendar/fullcalendar) (some views are paid) | [fullcalendar](https://github.com/fullcalendar/fullcalendar) (some views are paid) |
 | Image slider | [embla-carousel](https://github.com/davidjerleke/embla-carousel) · [swiper](https://github.com/nolimits4web/swiper) | [embla-carousel](https://github.com/davidjerleke/embla-carousel) · [swiper](https://github.com/nolimits4web/swiper) |
