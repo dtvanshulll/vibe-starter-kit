@@ -15,7 +15,7 @@ disable-model-invocation: true
 
 **Gate:** the screens the person picked pass the list at the end of ui-rules.md.
 
-Locked colors stay as they are; see [color lock](../vibe-design/color-lock.md). Run the two passes in [slop-checks.md](slop-checks.md). Check screens against [signs of generic design](../vibe-design/design-rules/unslop/signs.md).
+Locked colors stay as they are; see [color lock](../vibe-design/color-lock.md). Check [micro-interactions](micro-interactions.md) on copy, save, delete and switches. Run the two passes in [slop-checks.md](slop-checks.md). Check screens against [signs of generic design](../vibe-design/design-rules/unslop/signs.md).
 
 ## Always
 - Use plain words and explain technical ones.

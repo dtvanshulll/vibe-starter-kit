@@ -22,6 +22,7 @@ A general guide, no need to ask. Add each **where the screen has that situation*
 | Message under the field | Every field that can be wrong |
 | Confirm dialog naming the thing | Anything that can't be undone |
 | Hover, pressed, focus and disabled looks | Every button, link, row and field |
+| A small answer to the action, such as Copy turning into a tick and "Copied" ([micro-interactions](../.claude/skills/vibe-polish/micro-interactions.md)) | Where someone might wonder whether it worked |
 | No movement when the device asks for reduced motion | Always |
 
 Looks and timings come from `docs/design/DESIGN.md`; which one to use is in [interface rules](../.claude/skills/vibe-polish/ui-rules.md).

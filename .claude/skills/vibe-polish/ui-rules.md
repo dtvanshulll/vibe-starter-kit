@@ -2,6 +2,9 @@
 
 Use these for every screen. If the project's `docs/design/DESIGN.md` says otherwise, it wins. Codes like `T2` match the preview page.
 
+## Micro-interactions
+Copy to tick, save to done, press and hover: [micro-interactions.md](micro-interactions.md), with a page to try them.
+
 ## Layout and controls
 Before drawing or building a screen, follow [screen-patterns.md](screen-patterns.md): merge related details into one column, put extra row actions in a three-dot menu, use the right control (dropdown, tabs, chips, switch), add icons where they help, and run its six questions on a picture before showing it. Use each where needed, not everywhere.
 
