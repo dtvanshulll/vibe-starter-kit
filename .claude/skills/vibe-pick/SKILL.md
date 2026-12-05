@@ -31,6 +31,9 @@ Don't add a library for something a few lines of code or the platform already do
 
 **Gate:** every first-version requirement has an agreed choice or "nothing extra" in `docs/stack.md`. Then suggest `/vibe-plan`.
 
+## Free APIs and hosting
+For outside data, a service or somewhere to run the app, use [free-resources.md](free-resources.md).
+
 ## Screen parts
 For every part the screens need (dropdown, menu, date, table, dialog, toast, chart and so on), use [components.md](components.md). List them in one table with your pick and an alternative.
 

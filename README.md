@@ -66,6 +66,7 @@ The `/` names work in Claude Code. Elsewhere, ask by name: "use the vibe-setup s
 | [Font choosing](.claude/skills/vibe-design/font-choosing.md) | 74 pairings and 1,976 families, text sizes, and a page to compare looks |
 | [Penpot screens](.claude/skills/vibe-design/penpot.md) | After the design is agreed, the AI can draw your screens for you to approve |
 | [Your documents](docs/README.md) | Everything about your project, in `docs/`: design, audits, tests, progress and the AI's log |
+| [Free APIs and hosting](.claude/skills/vibe-pick/free-resources.md) | Where to find free APIs and free tiers, and what to check first |
 | [Run on](rules/run.md) | One yes runs the steps; it stops for screen review, installs and risky actions |
 | [Documents rule](rules/docs.md) | Every AI tool reads them before a task and updates them after |
 | [Color lock](.claude/skills/vibe-design/color-lock.md) | Once agreed, colors can't be changed by accident |

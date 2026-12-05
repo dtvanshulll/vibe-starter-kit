@@ -15,6 +15,9 @@ disable-model-invocation: true
 
 **Gate:** the live app was tried and the way back is written down.
 
+## Where to host
+Compare two options from [free APIs and hosting](../vibe-pick/free-resources.md) and check their current limits.
+
 ## Always
 - Use plain words and explain technical ones.
 - Follow the project's `rules/` folder if it has one.
