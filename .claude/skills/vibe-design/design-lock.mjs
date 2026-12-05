@@ -108,9 +108,13 @@ function hook() {
   const input = request.tool_input ?? {};
   const { colors } = readLock();
   if (typeof input.command === "string") {
-    const touches = /design-lock\.json|(?<!docs[\\/])\bDESIGN\.md\b/.test(input.command);
-    const writes = />|\b(rm|mv|cp|del|sed\s+-i|tee|Set-Content|Out-File|Remove-Item|Move-Item)\b/.test(input.command);
-    if (touches && writes) refuse(["a command would write to or remove DESIGN.md or the color lock"]);
+    const guarded = String.raw`["']?[^\s"';|&]*(?:design-lock\.json|(?<!docs[\/])DESIGN\.md)`;
+    const redirected = new RegExp(">\s*" + guarded);
+    const writer = /^(?:rm|mv|cp|del|tee|truncate|sed\s+(?:\S+\s+)*-i\S*|Set-Content|Add-Content|Out-File|Remove-Item|Move-Item|Copy-Item|Clear-Content)/;
+    const named = new RegExp(guarded);
+    const writes = input.command.split(/&&|\|\||;|
+|\|/).map(part => part.trim()).some(part => redirected.test(part) || (writer.test(part) && named.test(part)));
+    if (writes) refuse(["a command would write to or remove DESIGN.md or the color lock"]);
     return;
   }
   if (!input.file_path) return;

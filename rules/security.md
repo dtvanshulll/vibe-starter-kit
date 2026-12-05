@@ -16,3 +16,10 @@
 - [OWASP Cheat Sheets](https://cheatsheetseries.owasp.org)
 - [OWASP ASVS](https://github.com/OWASP/ASVS)
 - [MDN web security](https://developer.mozilla.org/en-US/docs/Web/Security)
+
+## Installing
+- Install only inside this project. Before `npm install`, check `package.json` is in this folder; without it npm changes a **parent** folder
+- Python: use the project's `.venv`, never plain `pip`
+- Never install for the whole computer. Ask the person to do that themselves
+- To fetch files such as fonts or icons, use the project's own package list, then copy what the app needs
+- A hook (`.claude/settings.json`) refuses installs that would land outside; it needs Node.js
