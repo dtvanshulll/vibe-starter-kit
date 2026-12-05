@@ -12,6 +12,10 @@
         "-y",
         "@upstash/context7-mcp@4.9.4"
       ]
+    },
+    "penpot": {
+      "type": "http",
+      "url": "https://design.penpot.app/mcp/stream"
     }
   }
 }

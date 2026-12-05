@@ -8,6 +8,8 @@ disable-model-invocation: true
 
 Order: **setup → prompt → idea → stack → docs → design → pick → plan → build → polish → test → audit → ship**
 
+**design** ends by offering to draw the screens in Penpot.
+
 **pick** reads the requirements and suggests a repo, and a skill if useful, for each thing that needs one.
 
 `/vibe-preview` (see it on a phone) can happen any time the app runs.

@@ -55,6 +55,7 @@ The `/` names work in Claude Code. Elsewhere, ask by name: "use the vibe-setup s
 | [Framework skills](.claude/skills/vibe-pick/frameworks.md) | React, FastAPI, Expo, Python, plus big lists |
 | [Project map](.claude/skills/vibe-docs/templates/structure.md) | A layout chosen for your project, with what every file does, kept current |
 | [Font choosing](.claude/skills/vibe-design/font-choosing.md) | 74 pairings and 1,976 families, text sizes, and a page to compare looks |
+| [Penpot screens](.claude/skills/vibe-design/penpot.md) | After the design is agreed, the AI can draw your screens for you to approve |
 | [Color lock](.claude/skills/vibe-design/color-lock.md) | Once agreed, colors can't be changed by accident |
 | [Design rules](.claude/skills/vibe-design/design-rules/README.md) | Checks borrowed from Unslop, Hallmark and Meng To |
 | [Good CLAUDE.md](.claude/skills/vibe-docs/claude-md-guide.md) | What to put in your AI's instruction file, and what it costs |

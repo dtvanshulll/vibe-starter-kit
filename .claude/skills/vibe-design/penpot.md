@@ -1,0 +1,47 @@
+# See your screens in Penpot
+
+[Penpot](https://penpot.app) is an open-source design tool that runs in the browser. Connected through its **MCP server** (a plug that lets your AI use another tool), the AI can draw your screens there, so you can look and ask for changes *before* any code exists.
+
+It's optional. Skip it for projects with no screens.
+
+## When to suggest it
+Right after `DESIGN.md` is agreed and the colors are locked. Say: "Want to see your screens in Penpot before we build? I can help you connect it." Then wait.
+
+## Tell the person first
+- They need a Penpot account. The hosted site listed a free plan when checked on 2026-12-05; current limits are on [the pricing page](https://penpot.app/pricing)
+- A connected AI can create, change, move and delete things in the open file. **Use a new, empty file**
+- Drawing screens uses more of their AI allowance
+
+## Connect
+These steps follow [Penpot's MCP help page](https://help.penpot.app/mcp/). If a screen looks different, trust that page.
+
+1. In the project folder, after a yes:
+   ```bash
+   claude mcp add --transport http penpot https://design.penpot.app/mcp/stream
+   ```
+2. In Claude Code type `/mcp`, choose `penpot`, then **Authenticate**. The browser opens: sign in and choose **Allow access**. You may need to restart Claude Code before the server shows up.
+3. In Penpot, open a new design file and choose **MCP → Connect** in the toolbar. Keep that tab open.
+4. Test with a reading request first: "What is in the open Penpot file?"
+
+Other AI tools and self-hosted Penpot: see the help page.
+
+**Keys:** signing in this way needs no key. Penpot also offers an address with a key in it (`?userToken=...`). Treat that like a password: never paste it in the chat or save it in a file that goes to Git.
+
+## Draw the screens
+1. List the main screens from `docs/requirements.md` and agree which to draw. Start with **one**.
+2. Add the colors, fonts, sizes, spacing and corner shapes from `DESIGN.md` to the Penpot file as shared styles, then use only those.
+3. Draw the screen with realistic made-up content, at phone and desktop width. No real people's data.
+4. Export a picture, look at it yourself, fix what is wrong, then ask the person.
+5. After the first is approved, draw the rest.
+6. Record in `docs/design.md` which screens were approved.
+
+## Colors stay locked
+If someone changes a color in Penpot, **do not copy it** into `DESIGN.md` or the code. Point out the difference and follow [color-lock.md](color-lock.md). The lock guards the project's files, not the Penpot file.
+
+## When building
+Read the approved screen from Penpot for layout and spacing. `DESIGN.md` wins where they disagree.
+
+## If it won't connect
+- The Penpot file must be open with MCP connected, and the tab awake
+- Run `/mcp` again and check that `penpot` says connected
+- Still stuck? Carry on without it; the font page and demo page show the look too

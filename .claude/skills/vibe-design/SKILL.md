@@ -1,6 +1,6 @@
 ---
 name: vibe-design
-description: Suggests colors, fonts, components and motion for the project, offers a demo page and writes DESIGN.md after the person picks.
+description: Suggests colors, fonts, components and motion for the project, offers a demo page, writes DESIGN.md after the person picks, then offers to draw the screens in Penpot.
 disable-model-invocation: true
 ---
 
@@ -19,6 +19,9 @@ If there is already a brand or a `DESIGN.md`, keep it and only point out problem
 **Gate:** `DESIGN.md` exists and the person agreed with it.
 
 Icons: follow [icons.md](icons.md) and record the chosen set in `DESIGN.md`.
+
+## See the screens first
+For a project with screens, once the colors are locked, suggest connecting **Penpot** and follow [penpot.md](penpot.md): the AI draws the screens there for approval before building. A no is fine.
 
 ## Rules to design by
 [Design rules](design-rules/README.md) (generic-design signs, strict checks, type rules). Read the one the job needs.
