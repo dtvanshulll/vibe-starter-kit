@@ -20,6 +20,11 @@ If there is already a brand or a `DESIGN.md`, keep it and only point out problem
 
 Icons: follow [icons.md](icons.md) and record the chosen set in `DESIGN.md`.
 
+## Make the choices really different
+- The three looks must differ at a glance in layout, spacing, letter style and shape, not only in button color
+- When they name an app or site they like, look for it in [collections.md](collections.md) first. If it isn't there, say so
+- Open or picture your preview and check it before asking them to choose, if you can
+
 ## Always
 - Use plain words.
 - Follow `rules/design.md` and `rules/animation.md` if the project has them.

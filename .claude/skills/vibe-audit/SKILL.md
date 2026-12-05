@@ -33,6 +33,8 @@ Scanners and safety skills: [quality.md](../vibe-pick/quality.md).
 ## Always
 - Use plain words and explain technical ones.
 - Follow the project's `rules/` folder if it has one.
+- Don't start helper agents unless the person asks. They cost extra.
+- Don't offer a choice that the project's rules forbid, such as no login where the rules require one.
 - Never claim something works or was tested unless you ran it and saw the result.
 - Ask before installing, deleting, publishing or spending money.
 - Never ask for passwords or secret keys in the chat.
