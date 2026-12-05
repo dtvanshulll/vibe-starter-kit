@@ -15,6 +15,8 @@ colors:
   line: "#D9DDE2"
   field-line: "#6B7480"
   danger: "#B3261E"
+  success: "#1B6B3A"
+  warning: "#7A5200"
   disabled: "#E3E6EA"
   on-disabled: "#4D5661"
 typography:
@@ -154,6 +156,66 @@ components:
     textColor: "{colors.surface}"
     rounded: "{rounded.card}"
     padding: 16px
+  button-ghost:
+    backgroundColor: "{colors.surface}"
+    textColor: "{colors.primary}"
+    height: 44px
+  button-ghost-hover:
+    backgroundColor: "{colors.primary-soft}"
+    textColor: "{colors.text}"
+  list-item:
+    backgroundColor: "{colors.surface}"
+    textColor: "{colors.text}"
+    typography: "{typography.body}"
+    padding: 12px
+  list-item-hover:
+    backgroundColor: "{colors.primary-soft}"
+    textColor: "{colors.text}"
+  chip-success:
+    backgroundColor: "{colors.surface}"
+    textColor: "{colors.success}"
+    typography: "{typography.label}"
+    rounded: "{rounded.full}"
+    padding: 8px
+  chip-warning:
+    backgroundColor: "{colors.surface}"
+    textColor: "{colors.warning}"
+    rounded: "{rounded.full}"
+  chip-danger:
+    backgroundColor: "{colors.surface}"
+    textColor: "{colors.danger}"
+    rounded: "{rounded.full}"
+  checkbox-checked:
+    backgroundColor: "{colors.primary}"
+    textColor: "{colors.on-primary}"
+    size: 20px
+  checkbox:
+    backgroundColor: "{colors.surface}"
+    size: 20px
+  field-edge:
+    backgroundColor: "{colors.field-line}"
+    height: 1px
+  divider:
+    backgroundColor: "{colors.line}"
+    height: 1px
+  tooltip:
+    backgroundColor: "{colors.text}"
+    textColor: "{colors.surface}"
+    typography: "{typography.caption}"
+    rounded: "{rounded.control}"
+    padding: 8px
+  skeleton:
+    backgroundColor: "{colors.line}"
+    rounded: "{rounded.control}"
+  dialog:
+    backgroundColor: "{colors.surface}"
+    textColor: "{colors.text}"
+    rounded: "{rounded.card}"
+    padding: 24px
+  banner:
+    backgroundColor: "{colors.primary-soft}"
+    textColor: "{colors.text}"
+    padding: 12px
 ---
 
 ## Overview
@@ -206,7 +268,11 @@ Rows and tables don't animate. Nothing loops except a loading indicator. With re
 ## Components
 - **Buttons:** primary (one per screen), secondary, danger. One height. Focus is a 2px `primary` outline, 2px away. Disabled and loading keep their width; loading shows a spinner beside the words
 - **Inputs:** label above, hint below, error below in `danger` with words. Focus changes the edge to `primary`
-- **Status:** a word plus an icon, never color alone
+- **Status chips:** a word plus an icon, never color alone
+- **Lists and tables:** rows highlight on hover and focus
+- **Checkboxes and radios:** at least 20px, the whole label clickable
+- **Dialog:** only for things that can't be undone; names the thing; Escape closes
+- **Banner:** a problem affecting the whole page, such as being offline
 - **Toast:** bottom corner, 4 seconds, with Undo when something can be undone. Errors stay until closed
 - **Loading:** a skeleton for content that takes more than half a second
 - **Tooltip:** only for extra detail, never for needed information

@@ -27,7 +27,7 @@ Show normal, hover, pressed, focus, disabled and loading, plus a field with an e
 | Smooth | 120ms | 220ms, fade and 8px | Most apps |
 | Lively | 150ms | 300ms, slight overshoot | Playful apps, used rarely |
 
-Also show the toast, loading skeleton and tooltip: [which one to use](../vibe-polish/ui-rules.md).
+Skeletons, tooltips, toasts, empty screens and button states are **not choices**: every app gets them ([the list](../../../rules/web.md)). Only how they look and move is chosen. Show them: [which one to use](../vibe-polish/ui-rules.md).
 
 ## Then write it all down
 Use every part of [DESIGN.template.md](DESIGN.template.md), which follows [Google's format](https://github.com/google-labs-code/design.md/blob/main/docs/spec.md), and run both checks:

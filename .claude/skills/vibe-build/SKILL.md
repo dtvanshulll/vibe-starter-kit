@@ -42,6 +42,9 @@ After a task that touches money, logins or personal details, suggest `/vibe-revi
 
 When a task needs a ready-made piece (QR codes, PDF, charts and so on), use the choice recorded in `docs/stack.md`. If there is none, or a new requirement appeared, suggest one from [the list](../vibe-pick/by-need.md) with an alternative and wait.
 
+## Default parts
+For screens, check the list "Every app gets these without asking" in `rules/web.md`. A missing one means the task isn't done.
+
 ## Always
 - Use plain words and explain technical ones.
 - Follow the project's `rules/` folder if it has one.

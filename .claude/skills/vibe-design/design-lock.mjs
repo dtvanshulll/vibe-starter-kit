@@ -85,12 +85,14 @@ function complete() {
     }
   }
   const missing = [];
-  const need = (name, wanted) => wanted.filter(item => !groups[name]?.includes(item)).forEach(item => missing.push(`${name}: ${item}`));
+  // A part the app truly lacks can be listed under `omitted:` with a reason
+  const omitted = front.match(/^omitted:\n((?:[ \t]+.*\n?)*)/m)?.[1] ?? "";
+  const need = (name, wanted) => wanted.filter(item => !groups[name]?.includes(item) && !new RegExp(`(?<![\\w-])${item}(?![\\w-])`).test(omitted)).forEach(item => missing.push(`${name}: ${item}`));
   const textRoles = groups.typography?.length ?? 0;
   if (textRoles < 8) missing.push(`typography: ${textRoles} text roles, at least 8 expected`);
   need("typography", ["body", "label", "caption"]);
   need("motion", ["state-change", "surface-enter", "surface-exit"]);
-  need("components", ["button-primary", "button-primary-hover", "button-primary-pressed", "button-primary-focus", "button-primary-disabled", "button-secondary", "input", "input-focus", "input-error", "toast"]);
+  need("components", ["button-primary", "button-primary-hover", "button-primary-pressed", "button-primary-focus", "button-primary-disabled", "button-secondary", "button-ghost", "input", "input-focus", "input-error", "list-item", "list-item-hover", "chip-success", "chip-warning", "chip-danger", "checkbox", "checkbox-checked", "tooltip", "toast", "skeleton", "dialog", "banner"]);
   for (const name of ["rounded", "spacing"]) if (!groups[name]?.length) missing.push(`${name}: no values`);
   for (const title of ["Overview", "Colors", "Typography", "Layout", "Elevation & Depth", "Shapes", "Motion & Micro-interaction", "Voice & Content Strategy", "Components", "Do's and Don'ts"]) {
     if (!markdown.includes(`\n## ${title}`)) missing.push(`section: ${title}`);

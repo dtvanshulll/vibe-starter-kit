@@ -1,6 +1,7 @@
 @AGENTS.md
 
 @rules/do-and-dont.md
+@rules/thinking.md
 @rules/agent.md
 @rules/structure.md
 @rules/code.md

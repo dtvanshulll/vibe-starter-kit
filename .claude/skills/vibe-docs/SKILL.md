@@ -30,6 +30,8 @@ After requirements and stack are agreed, `/vibe-pick` suggests repos for them.
 
 **Gate:** all the files above exist, have no empty sections, and the person agreed with requirements and stack.
 
+**Before finishing:** show the person the exact lines you propose adding to `CLAUDE.md` for this project, as in [claude-md-guide.md](claude-md-guide.md), and wait.
+
 ## Always
 - Use plain words and explain technical ones.
 - Follow the project's `rules/` folder if it has one.

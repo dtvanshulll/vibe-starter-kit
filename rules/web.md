@@ -9,6 +9,23 @@
 - Images have a size set and a text description when they matter.
 - Each page has its own title and description.
 
+## Every app gets these without asking
+Build them in from the first screen. Leave one out only if the person says so.
+
+| Part | When |
+|---|---|
+| Loading skeleton shaped like the content | A page or list takes more than half a second |
+| Button that shows it is working and keeps its width | Anything that saves or sends |
+| Tooltip on hover **and** keyboard focus | Every button that is only an icon |
+| Toast, with Undo where possible | Something happened that the screen doesn't show |
+| Empty, no-results and failed screens, each with a next step | Every list |
+| Message under the field | Every field that can be wrong |
+| Confirm dialog naming the thing | Anything that can't be undone |
+| Hover, pressed, focus and disabled looks | Every button, link, row and field |
+| No movement when the device asks for reduced motion | Always |
+
+Looks and timings come from `DESIGN.md`; which one to use is in [interface rules](../.claude/skills/vibe-polish/ui-rules.md).
+
 ## Read more
 
 - [Vercel Web Interface Guidelines](https://vercel.com/design/guidelines)

@@ -1,5 +1,7 @@
 # A good CLAUDE.md or AGENTS.md
 
+This kit already loads the thinking, safety, design and interface rules in `rules/`. **After the documents and design are agreed, propose adding the project's own lines** (commands, choices, limits) and wait for a yes.
+
 These files are read with **every message**. Each line costs tokens (the units you pay for) all session long, so a line must earn its place.
 
 ## Worth adding
@@ -31,6 +33,6 @@ Look at what went wrong or was repeated, propose the exact lines, say why, and w
 
 ## Well-known files to read
 - [claude-token-efficient](https://github.com/drona23/claude-token-efficient) (MIT): a very short file about reading and reply habits. Its own notes say it can cost more than it saves in light use
-- [Karpathy-inspired rules](https://github.com/multica-ai/andrej-karpathy-skills): the most famous one. Think first, keep it simple, change only what's needed, check against a goal. It had no license file when checked, so it is linked, not copied
+- [Karpathy-inspired rules](https://github.com/multica-ai/andrej-karpathy-skills): the most famous one. Think first, keep it simple, change only what's needed, check against a goal. Its README states MIT, and this kit includes it as `rules/thinking.md`
 - [Claude Code best practices](https://code.claude.com/docs/en/best-practices)
 - [Writing a good CLAUDE.md](https://www.humanlayer.dev/blog/writing-a-good-claude-md)

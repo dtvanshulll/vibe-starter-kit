@@ -5,6 +5,7 @@
 Before your first reply in a session, read these. Skip any your tool has already loaded:
 
 - [rules/do-and-dont.md](rules/do-and-dont.md)
+- [rules/thinking.md](rules/thinking.md)
 - [rules/agent.md](rules/agent.md)
 - [rules/structure.md](rules/structure.md)
 - [rules/code.md](rules/code.md)
