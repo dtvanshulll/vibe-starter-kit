@@ -20,7 +20,7 @@ Order: **setup → prompt → idea → stack → docs → design → pick → pl
 4. On a yes, follow each step's `../vibe-<step>/SKILL.md` and keep going.
 5. When a gate passes, update `docs/progress.md`, report briefly and start the next step. If they prefer step by step, wait after each one.
 
-Build and test repeat for each task. Skip design for projects with no screens. `/vibe-ship` always needs its own yes. If the person skips a gate, write that and the risk in `docs/progress.md`.
+Build and test repeat for each task. Skip design for projects with no screens. Never skip the plan. `/vibe-ship` always needs its own yes. If the person skips a gate, write that and the risk in `docs/progress.md`.
 
 ## Always
 - Follow the shared rules in `rules/` (plain words, ask before installing, deleting, publishing, sharing or spending, no secrets in chat, never claim untested things work). When finished, continue if a chain is running ([run rules](../../../rules/run.md)); otherwise suggest the next step and wait.

@@ -11,7 +11,7 @@ After each step: three to five lines on what you did and decided, update `docs/p
 |---|---|
 | The stack: one recommendation and one alternative, or "keep or change?" if `docs/stack.md` exists | Once |
 | The look and screens, for review | Once, before building. Again only if they change |
-| The install list (libraries, skills, MCP servers), with versions and licenses, **and how to build: here or with helpers** ([choice](../.claude/skills/vibe-plan/SKILL.md)) | Once, with the plan |
+| **The plan, always, even for a small app:** task names in one line each, the install list if any (with versions and licenses), and how to build: here or with helpers ([choice](../.claude/skills/vibe-plan/SKILL.md)) | Once. Only a tiny fix to existing code skips it |
 | Questions only the person can answer (what the app does, money or work rules) | Together, each with your recommendation |
 | Deleting, publishing, deploying, pushing, merging, spending, secrets | Every time |
 | A check still failing after two fixes, or a request that contradicts the documents | When it happens |
@@ -21,6 +21,7 @@ Small animations are never a reason to stop: apply them.
 Everything else: take your recommendation and list it. Don't ask what the documents already answer.
 
 - A task is done only when `docs/progress.md`, `docs/log.md` and, if files changed, `docs/structure.md` are updated **in the same commit**
+- Never skip documents or the plan because the app is small: small apps get a short `docs/tasks.md` with a few tasks. Never build before the plan is agreed
 - A step is passed only with proof. Running on never means skipping tests or reviews
 - Never ship without a separate yes
 - "Stop" stops at once. "Step by step" means wait after every step from then on
