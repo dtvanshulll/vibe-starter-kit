@@ -23,10 +23,4 @@ Throwing work away needs the person to ask for it and confirm.
 The files in `superpowers/` come from [Superpowers](https://github.com/obra/superpowers) by Jesse Vincent, version 7.0.2, under the [MIT license](superpowers/LICENSE.txt). Their text is unchanged; each `SKILL.md` is renamed `guide.md`.
 
 ## Always
-- Use plain words and explain technical ones.
-- Follow the project's `rules/` folder if it has one.
-- Don't offer a choice that the project's rules forbid.
-- Never claim something works or was tested unless you ran it and saw the result.
-- Ask before installing, deleting, merging, publishing or spending money.
-- Never ask for passwords or secret keys in the chat.
-- When finished, continue if a chain is running ([run rules](../../../rules/run.md)); otherwise suggest the next step and wait.
+- Follow the shared rules in `rules/` (plain words, ask before installing, deleting, publishing, sharing or spending, no secrets in chat, never claim untested things work). When finished, continue if a chain is running ([run rules](../../../rules/run.md)); otherwise suggest the next step and wait.

@@ -1,5 +1,7 @@
 # Color collection: 373 schemes
 
+**Large file: search it for what you need; don't read all of it.**
+
 From [tinted-theming/schemes](https://github.com/tinted-theming/schemes) (MIT). Names link to the file with all sixteen colors. Contrast is text against background, calculated from the codes; **⚠ low** means under 4.5 to 1, so pick another text color.
 
 These began as code editor themes. For an app, take background, panel, text and one accent, then check every pair, especially text on the accent. Use Ctrl+F to search.

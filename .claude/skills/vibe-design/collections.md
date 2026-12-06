@@ -1,5 +1,7 @@
 # DESIGN.md collections
 
+**Large file: search it for what you need; don't read all of it.**
+
 Hundreds of ready design files. Pick one close to what you want, then make it yours.
 
 **Start here:** [Google's format](structure.md) and its [three examples](google-examples/README.md) show what a good file looks like.

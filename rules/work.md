@@ -32,6 +32,7 @@ Take the first that works: not needed at all; already in the project; built into
 - Never say it works without running it. Say plainly what was not tested
 - Commit small changes with clear messages
 - Helper agents that build or review cost extra: only after a yes
+- Never ask for passwords or secret keys in the chat. Don't offer a choice the project's rules forbid
 
 ## Keep a log
 Add a short entry **at the top** of `docs/log.md` after each step or task:

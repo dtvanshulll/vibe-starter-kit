@@ -37,11 +37,4 @@ Recommend one in a sentence, based on the number of tasks, how they depend on ea
 List every screen part and animation, and which will be fetched, using [libraries by part](../vibe-pick/components.md). Get one yes for the list.
 
 ## Always
-- Use plain words and explain technical ones.
-- Follow the project's `rules/` folder if it has one.
-- Don't start helper agents unless the person asks. They cost extra.
-- Don't offer a choice that the project's rules forbid, such as no login where the rules require one.
-- Never claim something works or was tested unless you ran it and saw the result.
-- Ask before installing, deleting, publishing or spending money.
-- Never ask for passwords or secret keys in the chat.
-- When finished, continue if a chain is running ([run rules](../../../rules/run.md)); otherwise suggest the next step and wait.
+- Follow the shared rules in `rules/` (plain words, ask before installing, deleting, publishing, sharing or spending, no secrets in chat, never claim untested things work). When finished, continue if a chain is running ([run rules](../../../rules/run.md)); otherwise suggest the next step and wait.

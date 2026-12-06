@@ -1,5 +1,7 @@
 # Gates
 
+**Large file: read only the section for the current step; don't read all of it.**
+
 The one list of what Hallmark refuses. § 1 to § 4 load at Step 4 (§ 1 to § 3 drive the pre-emit pass, § 4 the build); § 5, the Finish checks and the judged clauses, waits for the Step 7 walk, § 6 for the two reviews. `scripts/sloplint.mjs` implements every gate tagged M and derives its tier map from this file, which wins on any disagreement.
 
 ## 1. How a gate binds

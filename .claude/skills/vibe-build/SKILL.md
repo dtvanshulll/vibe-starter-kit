@@ -53,11 +53,4 @@ For screens, go through "Parts most apps need" in `rules/web.md`. One that appli
 Open only what fits: [ponytail](../vibe-lean/ponytail/ponytail.md) while writing code, [surgical-patch](../vibe-lean/caveman/surgical-patch.md) for fixes, [safe-refactor](../vibe-lean/caveman/safe-refactor.md) or [migration](../vibe-lean/caveman/migration.md) when restructuring or moving data.
 
 ## Always
-- Use plain words and explain technical ones.
-- Follow the project's `rules/` folder if it has one.
-- Don't start helper agents unless the person asks. They cost extra.
-- Don't offer a choice that the project's rules forbid, such as no login where the rules require one.
-- Never claim something works or was tested unless you ran it and saw the result.
-- Ask before installing, deleting, publishing or spending money.
-- Never ask for passwords or secret keys in the chat.
-- When finished, continue if a chain is running ([run rules](../../../rules/run.md)); otherwise suggest the next step and wait.
+- Follow the shared rules in `rules/` (plain words, ask before installing, deleting, publishing, sharing or spending, no secrets in chat, never claim untested things work). When finished, continue if a chain is running ([run rules](../../../rules/run.md)); otherwise suggest the next step and wait.

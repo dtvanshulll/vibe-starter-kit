@@ -43,8 +43,6 @@ When the person approves `docs/design/DESIGN.md`, follow [color-lock.md](color-l
 - Nothing fits what they want? Search as in [search.md](../vibe-pick/search.md)
 
 ## Always
-- Use plain words.
+- Follow the shared rules in `rules/` (plain words, ask before installing, deleting, publishing, sharing or spending, no secrets in chat, never claim untested things work). When finished, continue if a chain is running ([run rules](../../../rules/run.md)); otherwise suggest the next step and wait.
 - Follow `rules/design.md` and `rules/animation.md` if the project has them.
-- Ask before installing anything.
-- Don't start helper agents unless the person asks. They cost extra.
 - When done, suggest `/vibe-pick` and wait.
