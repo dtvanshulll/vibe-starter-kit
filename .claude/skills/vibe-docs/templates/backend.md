@@ -2,6 +2,8 @@
 
 Written by the AI from the idea, **not asked**. The person reads it in plain words and changes whatever feels off. If the project has no server, write "No server: nothing to plan" and delete the rest.
 
+Tools and versions are **not** written here. Say "the database", "the email service" and link to the row in `docs/stack.md`.
+
 ## What the server does
 Plain sentences, one per job (saves a lead, sends an email, books a seat, takes a payment).
 

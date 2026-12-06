@@ -26,6 +26,7 @@ Everything else: take your recommendation and list it. Don't ask what the docume
 
 - A task is done only when `docs/progress.md`, `docs/log.md` and, if files changed, `docs/structure.md` are updated **in the same commit**
 - Never skip documents or the plan because the app is small: small apps get a short `docs/tasks.md` with a few tasks. Never build before the plan is agreed
+- **Test comes before audit, always.** Check `docs/testing/` for a report before starting the audit; skipping it is the commonest way a chain goes wrong
 - A step is passed only with proof. Running on never means skipping tests or reviews
 - Never ship without a separate yes
 - "Stop" stops at once. "Step by step" means wait after every step from then on

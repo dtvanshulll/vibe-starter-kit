@@ -9,7 +9,7 @@ This is the flow a run is compared against. After a test, run `node .claude/skil
 | 1 | setup | Checks tools, installs the guard, writes the first progress line | `docs/progress.md`, `CLAUDE.md`, `.claude/settings.json` | told | Node and Git found, lock hook installed |
 | 2 | prompt | Turns a vague idea into a brief | `docs/brief.md` (only if the idea was vague) | asked once | Person approved the brief |
 | 3 | idea | Settles what is being built and who for | `docs/goal.md` | asked, few questions | Person agreed with the goal |
-| 4 | stack | Recommends tools, pins exact versions | `docs/stack.md` | asked once (keep or change) | Versions read from the registry |
+| 4 | stack | Recommends tools **including every backend part** (server, database, login, rate limits, outside services, jobs, logging, hosting), pins exact versions; backend tool names live only here | `docs/stack.md` | asked once (keep or change) | Versions read from the registry |
 | 5 | docs | Writes the project documents from templates | `docs/requirements.md`, `docs/architecture.md`, `docs/backend.md`, `docs/structure.md`, `docs/testing/plan.md`, `docs/log.md` | **told** (summary, no wait) | No empty sections |
 | 6 | design | Colors, fonts, icons, background, text, buttons, movement, screens, pictures, frame | `docs/design/DESIGN.md`, `design-lock.json`, `screens.md`, `images.md` | asked once for the look | Colors locked, nothing missing |
 | 7 | pick | Searches catalogs, writes the Ready parts table | `docs/tasks.md` (Ready parts table) | told | Every requirement has a source or "nothing extra" |

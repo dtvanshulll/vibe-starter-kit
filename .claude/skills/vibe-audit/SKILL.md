@@ -8,6 +8,8 @@ disable-model-invocation: true
 
 Look, don't touch. Change no code during the audit.
 
+**No test report, no audit.** If `docs/testing/` has no `*-report.md`, stop and run [/vibe-test](../vibe-test/SKILL.md) first (a chain does this itself); an audit on an untested build only repeats what a test would have found.
+
 **Start from what is already proven:** read the newest `docs/testing/*-report.md`. Don't repeat those checks; cite them, and spend the audit on what they did not cover.
 
 If a deeper check is wanted, suggest one skill from [audits](https://github.com/dtvanshulll/vibe-coding-handbook/blob/main/resources/guides/audits.md). Don't install it without a yes.
