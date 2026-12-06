@@ -22,7 +22,9 @@ Answer in this order:
 7. **Strict checklist:** open [Hallmark's gates](../vibe-design/design-rules/hallmark/gates.md), read only the headings for colour, type, layout and motion, and check the ones that apply
 8. **Matches the design file:** colors, fonts, shapes from `docs/design/DESIGN.md`. For `docs/design/screens.md`, make a table with **one row per line of the plan** (first-screen idea, laptop layout, rhythm, pictures, movement, the words) and mark each *met* or *not met* against the picture. Every *not met* is a defect to fix, not a note
 9. **Web guidelines:** go through [Vercel's web interface guidelines](web-interface-guidelines.md) (keyboard, forms, focus, animation, layout, content, performance) and list every rule broken. Then measure with [web-vitals.md](web-vitals.md)
-10. **Details:** cut-off tags, overlapping text, tiny tap targets (under 44 px on a phone), unreadable contrast, placeholder pictures that look broken instead of intended
+10. **Frame and pictures:** the header, the call-to-action band and the footer exist as planned and are complete (links, contact, hours, repeat button). Every picture is real (own photo or licensed stock from [images.md](../vibe-design/images.md)), sharp, not stretched, and no grey placeholder is left
+11. **Type for impact:** big and small sizes clearly apart, an accent word styled the same way each time, no timid headline
+12. **Details:** cut-off tags, overlapping text, tiny tap targets (under 44 px on a phone), unreadable contrast, placeholder pictures that look broken instead of intended
 
 ## 2b. Parts, states and errors (required)
 Follow [component-states.md](component-states.md): open every kind of part in every state, run [component-check.js](component-check.js) in each, send every form empty and with wrong values, and read the screen. Then read the **dev server output and the browser console** for each page and fix every warning and error. Add a row for each to the review.

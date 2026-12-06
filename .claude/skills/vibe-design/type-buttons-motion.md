@@ -13,6 +13,15 @@ Show the result on [parts.html](assets/parts.html) (text, buttons in every state
 ## 4. Fonts (always shown, never skipped)
 Run [font-choosing.md](font-choosing.md): **three pairings that are far apart in character** (for example a serif display, a rounded grotesk, a sharp condensed face), each with a display font, a body font and, where numbers or times matter, a mono. Show them with this project's real words. Inter, Roboto, Arial or the system font as the **only** font is not a choice; use one only as a body font next to a display font with character, and only if the person picks it. Do not offer a pairing that appears twice in your three. Say the **text hierarchy** in `DESIGN.md`: display, headline, title, label, body, caption, each with size, weight and where it is used.
 
+### Type for impact
+Size and style do the work, not only color. In `DESIGN.md` and the screens, use:
+- **Big against small:** the main headline several times larger than the body, and small quiet labels beside it. Two sizes close together look like a mistake
+- **One accent word per headline** in italic or the accent color, or with an underline or a drawn line under it, chosen once and reused the same way everywhere
+- **Weight contrast:** heavy display next to light body; load the italic and the weights the design uses
+- Numbers large (prices, counts, times), their units small
+- Line length 45 to 75 characters; headlines tight, body relaxed
+Use the one chosen display font, with its italic, before adding another font.
+
 ## 5. Icons (always chosen, then used)
 Follow "Choose for each project" in [icons.md](icons.md): one set, fetched not drawn. A site with a feature list, contact details, prices or steps uses icons there, **and every main call-to-action button has an icon beside its words** ([icons.md](icons.md)); text-only lists are a failure of the review. Record the set in a "Background and icons" section of the text part of `DESIGN.md`.
 

@@ -23,6 +23,7 @@ Check, citing file and line for every finding:
 - **Access for everyone:** keyboard, text contrast, image descriptions, reduced motion.
 - **Speed:** measured, not guessed.
 - **Documents:** anything in `docs/` that no longer matches the code.
+- **Structure:** run `node .claude/skills/vibe-audit/structure-check.mjs` from the project root. It lists files missing from `docs/structure.md`, map entries that point nowhere, very long files, same-named files, crowded folders, loose pictures and leftovers. Fix the map or the layout; report what is left.
 
 **Backend and data (required if there is a server, form or database):** run the probes in [backend-probes.md](backend-probes.md) against the running app and report each reply. Reading the route code is not enough.
 

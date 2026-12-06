@@ -12,6 +12,8 @@ For **each screen** (one short block each):
 | **Laptop layout** | How the width is used: columns, side-by-side prices or steps, a split first screen, a top bar with the key action. Not the phone layout stretched |
 | **Rhythm** | How sections differ from each other: background, width, density, alignment. At least three kinds down the page |
 | **Pictures** | Where real pictures go, size and shape of each placeholder, how a missing one looks intended, not broken |
+| **Frame** | The **header** (logo, links, one call-to-action button, how it behaves on scroll and on a phone), the **call-to-action band** before the footer (a bold line and one button, with the page's main picture or shape), and the **footer** (name, contact, hours, links, social, small print, a repeat of the main action). Each is named here with what it holds |
+| **Pictures source** | Where each picture comes from: the person's photos or a stock photo with its link ([images.md](images.md)) |
 | **Background** | The surfaces down the page and the ambient effect behind the first screen, from the "Background and icons" section of `DESIGN.md` |
 | **Movement** | At least **five named effects** (see "A page that responds to the person" in [movement rules](../../../rules/animation.md)), each with the element, the trigger and the timing: on load, on scroll, hover and press of buttons, cards and rows, open and close, form sent. Not "subtle animations" |
 
