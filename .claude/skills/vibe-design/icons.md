@@ -24,9 +24,9 @@ Well-known small actions don't need words: **copy**, search, close, edit, more (
 Tooltips and small feedback come from the catalogs ([search first](../vibe-pick/components.md), [transitions.dev](../vibe-polish/micro-interactions.md)); do not hand-write them.
 
 ## Icons on buttons, without asking
-General guidance: it helps most in apps and tools. Marketing and reading pages often do better with words.
+A button whose meaning has a familiar picture gets that icon **beside its words**. Same meaning, same icon, everywhere. Skip it only where no icon fits.
 
-A button whose meaning has a familiar picture gets that icon **beside its words**. Same meaning, same icon, everywhere. Skip it where no icon fits better than the word.
+**Marketing and showcase sites too:** every main and secondary call-to-action button (join, book, call, see prices, send) has an icon beside its words: a forward arrow for "go on", calendar for booking, phone for calling, send for a form. Buttons that are text only on a page where icons were chosen are a failure of the review. Give the icon a small movement on hover (the arrow slides a few pixels), from the plan's effect catalogs. A page with icons in its feature list but none on its buttons looks half done.
 
 Find the icon by its meaning in the chosen set (Kit tool below, or `better-icons search <word>`) and use the set's own name. Write the meaning-to-icon choices you make in `docs/design/DESIGN.md` so the same meaning gets the same icon everywhere.
 

@@ -78,6 +78,8 @@
     if (/input|select|textarea/i.test(control.tagName) && !control.labels?.length && !control.getAttribute("aria-label") && !control.getAttribute("aria-labelledby")) add("field-without-label", control, "no label tied to it");
     if (control.tagName === "BUTTON" && !control.textContent.trim() && !control.getAttribute("aria-label") && !control.getAttribute("aria-labelledby") && !control.title) add("icon-button-without-name", control, "no text and no aria-label");
   }
+  const wordOnly = [...document.querySelectorAll("a[href], button")].filter((control) => visible(control) && control.textContent.trim() && !control.querySelector("svg, img") && (control.className + "").match(/btn|button|cta|rounded-full|bg-/i));
+  if (wordOnly.length) problems.push({ kind: "buttons-without-icon", where: "page", detail: `${wordOnly.length} styled buttons have words only: ${wordOnly.slice(0, 6).map((control) => '"' + control.textContent.trim().slice(0, 20) + '"').join(", ")}. If the design has icons, main buttons get one beside the words.` });
   for (const picture of document.querySelectorAll("img")) {
     if (visible(picture) && picture.complete && picture.naturalWidth === 0) add("broken-image", picture, picture.currentSrc);
   }

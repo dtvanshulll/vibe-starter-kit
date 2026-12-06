@@ -14,7 +14,7 @@ Show the result on [parts.html](assets/parts.html) (text, buttons in every state
 Run [font-choosing.md](font-choosing.md): **three pairings that are far apart in character** (for example a serif display, a rounded grotesk, a sharp condensed face), each with a display font, a body font and, where numbers or times matter, a mono. Show them with this project's real words. Inter, Roboto, Arial or the system font as the **only** font is not a choice; use one only as a body font next to a display font with character, and only if the person picks it. Do not offer a pairing that appears twice in your three. Say the **text hierarchy** in `DESIGN.md`: display, headline, title, label, body, caption, each with size, weight and where it is used.
 
 ## 5. Icons (always chosen, then used)
-Follow "Choose for each project" in [icons.md](icons.md): one set, fetched not drawn. A site with a feature list, contact details, prices or steps uses icons there; text-only lists are a failure of the review. Record the set in a "Background and icons" section of the text part of `DESIGN.md`.
+Follow "Choose for each project" in [icons.md](icons.md): one set, fetched not drawn. A site with a feature list, contact details, prices or steps uses icons there, **and every main call-to-action button has an icon beside its words** ([icons.md](icons.md)); text-only lists are a failure of the review. Record the set in a "Background and icons" section of the text part of `DESIGN.md`.
 
 ## 6. Background and atmosphere (always chosen)
 A flat single colour page reads as dead. Pick one and write it in the same "Background and icons" section of `DESIGN.md` with exact values (gradient stops, pattern size, timing):
