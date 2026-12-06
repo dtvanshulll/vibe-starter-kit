@@ -19,11 +19,7 @@ Follow "Choose for each project" in [icons.md](icons.md): one set, fetched not d
 ## 6. Background and atmosphere (always chosen)
 A flat single colour page reads as dead. Pick one and write it in the same "Background and icons" section of `DESIGN.md` with exact values (gradient stops, pattern size, timing):
 
-| Choice | What it is |
-|---|---|
-| **Layered** | Two or three surfaces that alternate down the page (tint, white, dark band), a soft gradient in the first screen, a faint grain or dot pattern |
-| **Shapes** | Large soft blobs, rings or diagonal cuts behind the first screen and between sections, partly off the edge |
-| **Dark and lit** | Dark base with one or two glows or lines of the accent colour, light cards on top |
+Choose the direction by looking at what the catalogs offer for this mood (layered surfaces, shapes, dark with glow, patterns): run the searches in [backgrounds.md](backgrounds.md) and show two or three real candidates, not descriptions.
 
 Build it with [backgrounds.md](backgrounds.md) (catalog search first, plain CSS only if nothing fits). Whatever is picked, the background has a slow ambient movement (drift, shimmer, or a glow that follows the pointer) that stops under reduced motion. Locked colors stay; tints and gradients are made from them.
 

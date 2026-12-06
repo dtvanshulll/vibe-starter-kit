@@ -27,9 +27,9 @@ Grain: an inline SVG `feTurbulence` as a data-URL background at 4 to 6% opacity.
 ## 2. Ready animated backgrounds (copied into the project, after a yes)
 | Source | What it has | Cost and license (checked 2026-12-06) |
 |---|---|---|
-| [React Bits](https://github.com/DavidHDev/react-bits) (53k stars on GitHub, active) | Aurora, particles, grid, waves, beams and many more; Tailwind versions; installs with the shadcn CLI or jsrepo | Free. License is MIT with Commons Clause: fine inside a website or product, not for reselling the components |
+| [React Bits](https://github.com/DavidHDev/react-bits) | Aurora, particles, grid, waves, beams and many more; Tailwind versions; installs with the shadcn CLI or jsrepo | Free. License is MIT with Commons Clause: fine inside a website or product, not for reselling the components |
 | [Aceternity UI](https://ui.aceternity.com/categories/background) | Aurora background, ripple grid and others | Free plan has 100+ components; paid plan for the rest. Check each is on the free list |
-| [Animate UI](https://github.com/imskyleen/animate-ui) (about 5k stars) | Animated components for React, Tailwind and Motion, copied in like shadcn/ui | Repo reports no license in GitHub's data: read it before use |
+| [Animate UI](https://github.com/imskyleen/animate-ui) | Animated components for React, Tailwind and Motion, copied in like shadcn/ui | Repo reports no license in GitHub's data: read it before use |
 | [21st.dev](https://21st.dev/community/components/s/background.md) | Community backgrounds | Each author sets their own license: read each |
 
 Rules for any of them:

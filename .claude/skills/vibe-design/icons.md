@@ -21,39 +21,14 @@ Record both answers in `docs/stack.md`, and the set in `docs/design/DESIGN.md`.
 ## Icon only, with a tooltip
 Well-known small actions don't need words: **copy**, search, close, edit, more (⋮), download. Show the icon, with a tooltip on hover **and** keyboard focus, and a name for screen readers. Copy: tooltip "Copy"; on success the icon becomes a **tick** and the tooltip says "Copied". Phones have no tooltips, so the icon and the tick must make sense alone. Main actions and unfamiliar ones keep their words. Decide this yourself.
 
-| Need | Ready source |
-|---|---|
-| Copying | Built into the browser: `navigator.clipboard.writeText`. Older browsers: [clipboard.js](https://github.com/zenorocha/clipboard.js) (MIT) |
-| Icon to tick | [transitions.dev](../vibe-polish/micro-interactions.md) `icon-swap` |
-| Tooltip | [libraries by part](../vibe-pick/components.md) |
-| React copy button | [animate-ui](https://github.com/imskyleen/animate-ui) (MIT with Commons Clause: use in your app, don't resell the parts) |
+Tooltips and small feedback come from the catalogs ([search first](../vibe-pick/components.md), [transitions.dev](../vibe-polish/micro-interactions.md)); do not hand-write them.
 
 ## Icons on buttons, without asking
 General guidance: it helps most in apps and tools. Marketing and reading pages often do better with words.
 
 A button whose meaning has a familiar picture gets that icon **beside its words**. Same meaning, same icon, everywhere. Skip it where no icon fits better than the word.
 
-| Meaning | Lucide name | Meaning | Lucide name |
-|---|---|---|---|
-| Add, create | `plus` | History | `history` |
-| Add a person | `user-plus` | Date | `calendar` |
-| Search | `search` | Phone | `phone` |
-| Filter | `list-filter` | People | `users` |
-| Edit | `pencil` | Groups | `layers` |
-| Remove | `trash-2` | Home | `house` |
-| Save | `save` | Settings | `settings` |
-| Done, confirm | `check` | Back | `arrow-left` |
-| Close, cancel | `x` | Undo | `undo-2` |
-| More actions | `ellipsis-vertical` | Refresh | `refresh-cw` |
-| Send | `send` | Open elsewhere | `external-link` |
-| Message, reminder | `message-circle` | Share | `share-2` |
-| Copy | `copy` | Show | `eye` |
-| Download | `download` | Hide | `eye-off` |
-| Upload | `upload` | Sign in | `log-in` |
-| Backup | `hard-drive-download` | Sign out | `log-out` |
-| Print | `printer` | Information | `info` |
-| Receipt | `receipt` | Warning | `triangle-alert` |
-| Money in rupees | `indian-rupee` | Success | `circle-check` |
+Find the icon by its meaning in the chosen set (Kit tool below, or `better-icons search <word>`) and use the set's own name. Write the meaning-to-icon choices you make in `docs/design/DESIGN.md` so the same meaning gets the same icon everywhere.
 
 ## Kit tool
 Free [Iconify](https://iconify.design) service, no key, 200+ sets. Needs internet and Node.js once; the saved files then work offline.
