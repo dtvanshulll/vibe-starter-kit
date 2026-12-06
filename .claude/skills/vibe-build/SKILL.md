@@ -36,7 +36,7 @@ After a task that touches money, logins or personal details, suggest `/vibe-revi
 **Gate:** the task's "done when" is shown to be true. Then suggest `/vibe-test`.
 
 ## While building screens
-- Build every movement effect that `docs/design/screens.md` names for the screen, then run [motion-check.js](../vibe-polish/motion-check.js) and fix until it says OK. A screen task is done only after the [screenshot review](../vibe-polish/screenshot-review.md) at phone and laptop width, and the movement minimum in [movement rules](../../../rules/animation.md)
+- For a task with a route, table, login, saving form, payment, email or background job, read [backend-checklist.md](backend-checklist.md) first and write the answers into `docs/architecture.md`; the task is done only when its tests cover success, bad input, no login, someone else's item and repeats. Build every movement effect that `docs/design/screens.md` names for the screen, then run [motion-check.js](../vibe-polish/motion-check.js) and fix until it says OK. A screen task is done only after the [screenshot review](../vibe-polish/screenshot-review.md) at phone and laptop width, and the movement minimum in [movement rules](../../../rules/animation.md)
 - Follow [the interface rules](../vibe-polish/ui-rules.md). When a screen needs a piece, say which one and why, with its preview code and repo link from [patterns](../vibe-polish/patterns.md), for example: "Use T3 (undo toast) here". Wait for the choice if it isn't settled yet.
 - Before writing a web screen piece, offer to look up the current way with [modern-code.md](../vibe-test/modern-code.md).
 - Once the app runs, mention `/vibe-preview` to try it on a phone.

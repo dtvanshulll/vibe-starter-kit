@@ -20,6 +20,8 @@ Replace `URL` with the running app and `/api/x` with each route in `docs/structu
 | 12 | Duplicates | send the same lead or event twice | One row, or a clear second reply, not two silent copies |
 | 13 | Side effects | send mail or a webhook with the service down | The request does not hang; the person is told what happens next; the failure is logged |
 
+The design questions these probes check are in [backend-checklist.md](../vibe-build/backend-checklist.md), with its sources.
+
 ## Data
 - Every table has Row Level Security on and a policy that is not `USING (true)`; read `docs/supabase.sql` or the real schema, and try a read with the public key
 - Public keys only in browser code; the service key only on the server; `.env` ignored; `.env.example` has placeholders
