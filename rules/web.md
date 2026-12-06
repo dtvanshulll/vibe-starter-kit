@@ -29,6 +29,9 @@ A general guide, no need to ask. Add each **where the screen has that situation*
 
 Looks and timings come from `docs/design/DESIGN.md`; which one to use is in [interface rules](../.claude/skills/vibe-polish/ui-rules.md).
 
+## Follow the published guidelines
+Every web screen is checked against [Vercel's web interface guidelines](../.claude/skills/vibe-polish/web-interface-guidelines.md) and Google's [speed targets](../.claude/skills/vibe-polish/web-vitals.md) before it counts as done.
+
 ## Read more
 
 - [Vercel Web Interface Guidelines](https://vercel.com/design/guidelines)

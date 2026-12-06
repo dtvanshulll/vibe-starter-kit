@@ -19,7 +19,8 @@ Answer in this order:
 6. **Generic signs:** go through [the signs of generic design](../vibe-design/design-rules/unslop/signs.md). Open it; list every sign that appears
 7. **Strict checklist:** open [Hallmark's gates](../vibe-design/design-rules/hallmark/gates.md), read only the headings for colour, type, layout and motion, and check the ones that apply
 8. **Matches the design file:** colors, fonts, shapes from `docs/design/DESIGN.md`. For `docs/design/screens.md`, make a table with **one row per line of the plan** (first-screen idea, laptop layout, rhythm, pictures, movement, the words) and mark each *met* or *not met* against the picture. Every *not met* is a defect to fix, not a note
-9. **Details:** cut-off tags, overlapping text, tiny tap targets (under 44 px on a phone), unreadable contrast, placeholder pictures that look broken instead of intended
+9. **Web guidelines:** go through [Vercel's web interface guidelines](web-interface-guidelines.md) (keyboard, forms, focus, animation, layout, content, performance) and list every rule broken. Then measure with [web-vitals.md](web-vitals.md)
+10. **Details:** cut-off tags, overlapping text, tiny tap targets (under 44 px on a phone), unreadable contrast, placeholder pictures that look broken instead of intended
 
 ## 3. Write the review
 Save `docs/design/review-YYYY-MM-DD.md`: a table of screen, width, defect and fix. Say "none" only after you looked at each picture. Include the result of [motion-check.js](motion-check.js) (see [movement rules](../../../rules/animation.md)).

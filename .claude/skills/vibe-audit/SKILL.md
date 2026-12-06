@@ -39,7 +39,7 @@ Go through each of these and give a table: rule, followed or not, proof (file an
 2. `docs/design/DESIGN.md`: colors, fonts, text sizes, spacing, shapes, components, words. Run the [color check](../vibe-design/color-lock.md)
 3. **One place for shared values:** colors, text sizes, spacing, corner shapes, button and input sizes. List every raw value or one-off size, and every piece copied instead of shared
 4. Documents match the code: `docs/structure.md` against real files, and no outdated or contradicting lines in `docs/progress.md`
-5. **Design:** open the newest `docs/design/review-*.md`. None, or older than the last screen change: do the [screenshot review](../vibe-polish/screenshot-review.md) now and report what it finds (reading code is not a review). Also run [motion-check.js](../vibe-polish/motion-check.js) in the open page and report its result. A missing review file is a failed design item
+5. **Design:** open the newest `docs/design/review-*.md`. None, or older than the last screen change: do the [screenshot review](../vibe-polish/screenshot-review.md) now and report what it finds (reading code is not a review). Check the screens against [the web guidelines](../vibe-polish/web-interface-guidelines.md) and report Lighthouse scores ([web-vitals.md](../vibe-polish/web-vitals.md)). Also run [motion-check.js](../vibe-polish/motion-check.js) in the open page and report its result. A missing review file is a failed design item
 
 Suggest fixes in order of how much they will hurt later. Report color problems; never recolor. If the same mistake keeps showing up, suggest one line for `CLAUDE.md` using the [guide](../vibe-docs/claude-md-guide.md).
 
