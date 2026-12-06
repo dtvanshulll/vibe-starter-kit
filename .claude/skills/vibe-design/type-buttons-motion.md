@@ -44,7 +44,7 @@ A flat single colour page reads as dead. Pick one and write it in the same "Back
 | **Shapes** | Large soft blobs, rings or diagonal cuts behind the first screen and between sections, partly off the edge |
 | **Dark and lit** | Dark base with one or two glows or lines of the accent colour, light cards on top |
 
-Whatever is picked, the background has a slow ambient movement (drift, shimmer, or a glow that follows the pointer) that stops under reduced motion. Locked colors stay; tints and gradients are made from them.
+Build it with [backgrounds.md](backgrounds.md) (plain CSS first, then ready animated ones). Whatever is picked, the background has a slow ambient movement (drift, shimmer, or a glow that follows the pointer) that stops under reduced motion. Locked colors stay; tints and gradients are made from them.
 
 ## 7. Color roles
 Write which color does which job: primary action, secondary action, text, quiet text, surfaces, lines, success, warning, danger, each button state (hover, pressed, focus, disabled). One accent does the action jobs only.
