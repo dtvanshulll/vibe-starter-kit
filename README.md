@@ -98,7 +98,6 @@ The `/` names work in Claude Code. Elsewhere, ask by name: "use the vibe-setup s
 | [Fonts](.claude/skills/vibe-design/typography.md) | Google's type references, [font collection](.claude/skills/vibe-design/font-collection.md), repos, skills, do and don't |
 | [Design skills](.claude/skills/vibe-design/design-skills.md) | Skills to install, with warnings |
 | [Checklist repos](.claude/skills/vibe-design/checklists.md) | Do and don't lists for design, code and safety |
-| [Starters](.claude/skills/vibe-design/designs/) | A few offline design files |
 | [Demo](.claude/skills/vibe-design/assets/demo.html) | Download and open in a browser to compare looks |
 | [How to work](rules/work.md) | When to ask, building the smallest thing, testing |
 | [Rules](rules/) | Work, short talk, documents, safety, web, design, animation |

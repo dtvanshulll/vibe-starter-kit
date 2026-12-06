@@ -1,6 +1,6 @@
 # Backgrounds that are not flat
 
-Pick from `background:` choices in [type-buttons-motion.md](type-buttons-motion.md), then build it from one of these. Start with the lightest.
+Pick from the background choices in [type-buttons-motion.md](type-buttons-motion.md), then **search the catalogs first** (`npx shadcn@4.24.1 search @react-bits -q aurora`, also `@magicui`; see [search first](../vibe-pick/components.md)). Use the plain CSS below only when nothing found fits or the page must stay tiny.
 
 ## 1. Plain CSS (no install, best for most pages)
 Made from the locked colors, so nothing new to approve.

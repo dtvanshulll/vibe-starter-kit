@@ -2,6 +2,19 @@
 
 Offer **two or three** for the part that is needed, say which fits and why, and wait for a yes. Check the built-in choice first: it costs nothing.
 
+## Search first, with one command
+The shadcn command line searches several catalogs at once, with no MCP needed (checked 2026-12-06 with `shadcn@4.24.1`):
+
+```bash
+npx shadcn@4.24.1 search @react-bits -q aurora      # 454 matches; animated backgrounds, text, pointer effects
+npx shadcn@4.24.1 search @magicui -q grid           # 82 matches
+npx shadcn@4.24.1 search @shadcn -q accordion       # the base components
+npx shadcn@4.24.1 view @react-bits/Aurora-TS-TW     # read the code before adding it
+npx shadcn@4.24.1 add @react-bits/Aurora-TS-TW      # copy it into the project
+```
+
+The ending of a React Bits name picks the language and styling (`TS-TW` = TypeScript and Tailwind). It needs the one-time `npx shadcn@4.24.1 init` and a `components.json` first. With the `shadcn` MCP server on ([.mcp.json.example](../../../.mcp.json.example)) the same search happens inside the AI; without it, run the commands. **Either way, search before writing any visible part.**
+
 ## Fetch before you write
 A ready part costs a few words to fetch. Writing the same date picker by hand costs thousands of tokens, then more to fix it.
 

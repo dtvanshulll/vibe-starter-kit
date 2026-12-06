@@ -36,7 +36,7 @@ Recommend one in a sentence, based on the number of tasks, how they depend on ea
 **Gate:** the self-check passes, and the person agreed to the plan and chose how to build.
 
 ## Ready parts
-List every screen part and animation, and which will be fetched, using [libraries by part](../vibe-pick/components.md). Get one yes for the list.
+Search the catalogs ([search first](../vibe-pick/components.md)) for every screen part, icon set, background and animation effect. Write a table in `docs/tasks.md`: part, source, exact `add` command, license. A part with no row is hand-written, and needs a reason. Include the `shadcn init`. Get one yes for the whole list; after it, fetch without asking again.
 
 ## Always
 - Follow the shared rules in `rules/` (plain words, ask before installing, deleting, publishing, sharing or spending, no secrets in chat, never claim untested things work). When finished, continue if a chain is running ([run rules](../../../rules/run.md)); otherwise suggest the next step and wait.

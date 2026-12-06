@@ -2,32 +2,13 @@
 
 Colors are only part of a look. After colors are picked, **choose all three yourself** to suit the people and the app, show text and buttons together on [parts.html](assets/parts.html) or one Penpot board, say why in a line each, and ask once: "Keep these, or change any?" Movement and micro-interactions you decide and apply ([animation rules](../../../rules/animation.md)); just say what you chose.
 
-## 1. Text
-| Choice | Body | Page title | Fits |
-|---|---|---|---|
-| Compact | 15px | 24px | Lists and tables used all day |
-| Comfortable | 16px | 28px | Most apps |
-| Large | 18px | 32px | Older eyes, phones in sunlight, few things per screen |
+## 1 to 3. Text sizes, buttons and movement: take them from a source
+Do not invent option rows. Take the values from, in this order:
+1. The design file the person picked from [collections.md](collections.md): its type scale, button shapes and states, and motion
+2. The component library's own defaults when the stack uses one (shadcn and its registries ship sized, stated buttons and fields)
+3. [type-sizes.md](type-sizes.md) for sizes and line heights, and the effect catalogs in [movement rules](../../../rules/animation.md) for motion
 
-Then fonts, as in [font-choosing.md](font-choosing.md). Sizes and line heights: [type-sizes.md](type-sizes.md).
-
-## 2. Buttons and fields
-| Choice | Height | Corners | Main button |
-|---|---|---|---|
-| Crisp | 40px | 6px | Filled |
-| Soft | 44px | 12px | Filled |
-| Round | 48px | fully rounded | Filled, with a tinted second button |
-
-Show normal, hover, pressed, focus, disabled and loading, plus a field with an error. On touch screens use at least 44px.
-
-## 3. Movement
-| Choice | Press | Appear | Feel |
-|---|---|---|---|
-| Still | 80ms | 120ms, fade only | Work tools |
-| Smooth | 120ms | 220ms, fade and 8px | Most apps |
-| Lively | 150ms | 300ms, slight overshoot | Playful apps, used rarely |
-
-Skeletons, tooltips, toasts, empty screens and button states need **no question**: add them where the screen calls for them ([the list](../../../rules/web.md)). Only how they look and move is chosen. Show them: [which one to use](../vibe-polish/ui-rules.md).
+Show the result on [parts.html](assets/parts.html) (text, buttons in every state, a field with an error), say why in a line each, and ask once: "Keep these, or change any?" Touch screens: buttons at least 44px. Skeletons, tooltips, toasts and empty screens need no question ([the list](../../../rules/web.md)).
 
 ## 4. Fonts (always shown, never skipped)
 Run [font-choosing.md](font-choosing.md): **three pairings that are far apart in character** (for example a serif display, a rounded grotesk, a sharp condensed face), each with a display font, a body font and, where numbers or times matter, a mono. Show them with this project's real words. Inter, Roboto, Arial or the system font as the **only** font is not a choice; use one only as a body font next to a display font with character, and only if the person picks it. A pairing taken from a previous project is not allowed. Say the **text hierarchy** in `DESIGN.md`: display, headline, title, label, body, caption, each with size, weight and where it is used.

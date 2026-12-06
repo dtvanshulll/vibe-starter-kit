@@ -34,14 +34,14 @@ A screen with none of these is not finished. Keep each small.
 Never `transition: all`; name the properties, and give every clickable thing a duration above 0 (hover that jumps is not movement). Measure the running page with [motion-check.js](../.claude/skills/vibe-polish/motion-check.js), then by hand: hover, press, scroll, open, send. Reading the source proves nothing. Fetch ready effects from [ready sources](../.claude/skills/vibe-polish/micro-interactions.md) first.
 
 ## A page that responds to the person
-A site that only sits there is not finished. Besides the minimum above, each page has:
-- **Living background:** not one flat colour. Sections alternate surfaces; the first screen has a gradient, shapes or pattern with slow ambient movement
-- **Cards and rows lift or tint on hover** with a shadow or a small rise, not only a colour jump
-- **The header reacts to scrolling** (shrinks, gains a shadow or a background) and the current section is marked
-- **Numbers count up** or bars fill when they come into view, where a page has figures
-- **The main visual answers the pointer** on a laptop (slight tilt, glow or shift), and does nothing on touch or under reduced motion
-- **Icons** that do something small on hover or press where they sit on buttons
-List the ones used in `docs/design/screens.md` under movement. At least five, none of them only a colour change.
+A site that only sits there is not finished, and the effects are **fetched, not hand-written**. Search the catalogs first ([how](../.claude/skills/vibe-pick/components.md)): React Bits (backgrounds, text, cursor and pointer effects), Magic UI (cards, counters, grids), the shadcn registry (open and close), transitions.dev (small feedback). Use at least five, none of them only a colour change, covering these needs:
+- a living background with slow ambient movement ([backgrounds](../.claude/skills/vibe-design/backgrounds.md))
+- cards and rows that answer the pointer
+- a header that reacts to scrolling
+- figures that count or fill when they appear
+- a main visual that answers the pointer on a laptop (off for touch and reduced motion)
+
+Name each chosen effect, its source and where it goes in `docs/design/screens.md`.
 
 ## Read more
 
