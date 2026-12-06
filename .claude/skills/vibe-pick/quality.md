@@ -84,3 +84,14 @@
 Only scan or attack apps you own or have permission to test.
 
 *Repos checked on GitHub on 2026-12-05. Install counts are what `npx skills find` showed that day. Skill files were scanned by a script for bundled scripts, downloads and keys, not reviewed or installed. A dash means the scan saw none, which is not a safety guarantee.*
+
+## How much can it handle, and how will people react?
+Only for apps with a server or many users. A browser-only app on one person's device has nothing to load test.
+
+| Need | Tool | License | Watch out |
+|---|---|---|---|
+| Send many pretend visitors at your server and see where it slows or breaks | [Locust](https://github.com/locustio/locust): tests written in plain Python, has a web page with live charts | MIT | Test your own server only, never someone else's |
+| The same, with tests written in JavaScript | [k6](https://github.com/grafana/k6) | AGPL-3.0 | Fine for testing your own app; read the license before bundling it into a product |
+| Practice how a crowd might react (opinions, rumors, sentiment) with many AI characters, all on your own computer | [MiroFish Offline](https://github.com/nikmcfly/MiroFish-Offline) | AGPL-3.0 | **Not a load tester.** It simulates social opinion, not traffic. Heavy: Docker, Neo4j and a local AI model (its default is a 32-billion-parameter one), so it needs a strong computer. Verified through its README, not run by this kit |
+
+Pick one only when the requirements ask for it ("must handle 500 people at once", "launch to a big group"). Say the number you test against and what you saw.
