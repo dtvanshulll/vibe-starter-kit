@@ -7,7 +7,9 @@
 - Forms keep what was typed when something goes wrong.
 - The back button does what people expect.
 - Images have a size set and a text description when they matter.
-- Each page has its own title and description.
+- Each page has its own title and description, link-preview tags (Open Graph) and a favicon.
+- A page has a header, a main area and a footer; a business page has its name, address and hours as structured data (`LocalBusiness`) and a skip-to-content link.
+- A field that fails is marked `aria-invalid` and tied to its message.
 
 ## Parts most apps need
 A general guide, no need to ask. Add each **where the screen has that situation**; a simple landing page needs few. Say in a line what you left out. Keyboard focus and reduced motion always apply.

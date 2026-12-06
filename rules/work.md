@@ -35,6 +35,8 @@ Take the first that works: not needed at all; already in the project; built into
 - Names say what things are. Comments explain why
 - Don't guess APIs, versions or package names. Check current docs ([how](../.claude/skills/vibe-test/modern-code.md))
 - Scaffold commands (`create-next-app`, `npm create`, `cargo new`) refuse a folder that already has files. Run them in `.scaffold-tmp/` inside the project, move the files up, delete the folder. Never create folders outside the project
+- Stop only a process you started, by its port or process id. Never kill by program name (`taskkill /IM node.exe`, `pkill node`): that ends the person's other work
+- After a scaffold, delete the sample files it leaves (default images, starter text) and keep pictures, test folders and `.shots/` out of Git
 - Install tools, servers and skills **for this project only**, in the project's own config. Never change global settings. Say where each went
 - Changing a rule of the plan while building (a limit, a name, a behaviour) is a decision for the person: say it before you do it, and update the plan in the same commit
 

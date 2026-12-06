@@ -31,7 +31,7 @@ A screen with none of these is not finished. Keep each small.
 - **Open and close:** menus, accordions, dialogs, drawers and sticky bars fade or slide, not jump
 - **After an action:** sending shows a working state, then a clear success or error; copy, save and delete confirm in place
 - **Reduced motion:** all of the above stop when the person asks for less movement
-Check with `node .claude/skills/vibe-polish/motion-scan.mjs src` and then by hand: hover, press, scroll, open, send. Fetch ready effects from [ready sources](../.claude/skills/vibe-polish/micro-interactions.md) first.
+Never `transition: all`; name the properties, and give every clickable thing a duration above 0 (hover that jumps is not movement). Measure the running page with [motion-check.js](../.claude/skills/vibe-polish/motion-check.js), then by hand: hover, press, scroll, open, send. Reading the source proves nothing. Fetch ready effects from [ready sources](../.claude/skills/vibe-polish/micro-interactions.md) first.
 
 ## Read more
 

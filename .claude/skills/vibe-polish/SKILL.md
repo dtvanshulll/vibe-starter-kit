@@ -8,13 +8,13 @@ disable-model-invocation: true
 
 1. Read [ui-rules.md](ui-rules.md), `docs/design/DESIGN.md`, `docs/design/screens.md` and `docs/words.md` if present.
 2. **Screenshot review (required):** follow [screenshot-review.md](screenshot-review.md). It takes pictures at 390 and 1366 wide, checks them against the generic-design signs and Hallmark's checklist, and writes `docs/design/review-YYYY-MM-DD.md`. Fix, shoot again, up to three rounds.
-3. **Movement (required):** run `node .claude/skills/vibe-polish/motion-scan.mjs src` and meet the minimum in [movement rules](../../../rules/animation.md). Add micro-interactions yourself ([micro-interactions](micro-interactions.md)); ask only about paid items or new installs. One shared version of each, reused everywhere. Never two toast systems.
+3. **Movement (required):** run [motion-check.js](motion-check.js) in the open page (laptop width) and fix every line under `problems` until it says `OK`; meet the minimum in [movement rules](../../../rules/animation.md). Add micro-interactions yourself ([micro-interactions](micro-interactions.md)); ask only about paid items or new installs. One shared version of each, reused everywhere. Never two toast systems.
 4. Picture each screen and run the six questions in [screen-patterns.md](screen-patterns.md) and the two passes in [slop-checks.md](slop-checks.md). Note what is missing: loading, empty, error, success, hints, confirmations, wording. Suggest pieces with code from [patterns.md](patterns.md) and [assets/preview.html](assets/preview.html).
 5. Check each in the running app: slow network, empty data, a forced failure, keyboard only, phone width.
 
 Locked colors stay as they are; see [color lock](../vibe-design/color-lock.md).
 
-**Gate:** `docs/design/review-*.md` exists with every defect fixed, the movement scan has nothing left to fix, and the screens pass the list at the end of ui-rules.md.
+**Gate:** `docs/design/review-*.md` exists with every defect fixed, motion-check says `OK`, and the screens pass the list at the end of ui-rules.md.
 
 ## Always
 - Follow the shared rules in `rules/` (plain words, ask before installing, deleting, publishing, sharing or spending, no secrets in chat, never claim untested things work). When finished, continue if a chain is running ([run rules](../../../rules/run.md)); otherwise suggest the next step and wait.
