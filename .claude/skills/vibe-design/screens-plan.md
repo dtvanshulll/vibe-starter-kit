@@ -12,7 +12,10 @@ For **each screen** (one short block each):
 | **Laptop layout** | How the width is used: columns, side-by-side prices or steps, a split first screen, a top bar with the key action. Not the phone layout stretched |
 | **Rhythm** | How sections differ from each other: background, width, density, alignment. At least three kinds down the page |
 | **Pictures** | Where real pictures go, size and shape of each placeholder, how a missing one looks intended, not broken |
-| **Movement** | What happens on load, on scroll, on hover and press, when something opens or closes, when a form is sent. Use `motion` in `DESIGN.md` and the minimum in [movement rules](../../../rules/animation.md) |
+| **Background** | The surfaces down the page and the ambient effect behind the first screen, from the "Background and icons" section of `DESIGN.md` |
+| **Movement** | At least **five named effects** (see "A page that responds to the person" in [movement rules](../../../rules/animation.md)), each with the element, the trigger and the timing: on load, on scroll, hover and press of buttons, cards and rows, open and close, form sent. Not "subtle animations" |
+
+**Vary the first screen.** Pick its idea from different families each time and never repeat the last project's: split with a product or place card, huge type over a picture, a bento grid of facts, a marquee or ticker band, a diagonal or shaped cut, a dark stage with a glow, a big number or counter, an editorial layout with a pull quote. Say which family you chose and why.
 
 Also write **the words**: real headlines and button text for the first screen, in the voice of the site.
 

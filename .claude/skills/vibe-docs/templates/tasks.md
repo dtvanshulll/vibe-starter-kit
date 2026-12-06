@@ -34,6 +34,7 @@ Up to five inputs or failures most likely to hurt the person using it, and what 
 - [ ] Step 2: run it, expect it to fail (command and message)
 - [ ] Step 3: write the code (exact signature and file)
 - [ ] Step 4: run the test, expect a pass (command)
+- [ ] Step 4b (screen tasks only): build the movement lines of `docs/design/screens.md` for this screen (every named effect), then run `motion-check.js` in the open page until it says OK
 - [ ] Step 5 (screen tasks only): screenshot review at 390 and 1366 wide against `docs/design/screens.md`, fix what it finds
 - [ ] Step 6: update `progress.md`, `log.md` and `structure.md`, then one commit with the task and its documents (message)
 
