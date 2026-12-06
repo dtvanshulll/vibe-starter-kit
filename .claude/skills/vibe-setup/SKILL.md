@@ -9,7 +9,6 @@ disable-model-invocation: true
 **Ask nothing.** Work it out yourself:
 - From the request: what is being made, for whom, where it runs
 - From the workspace: scan the folder for a README, `package.json`, `requirements.txt` or similar, existing code, `docs/`, the Git history and the installed tools (Git, Node.js, Python: run their version commands)
-- Don't ask how experienced they are. Use simple words and explain a term the first time
 
 Write what you understood in three lines and carry on. **Ask one question only if you still can't tell what is being made**, and give your best guess with it. If the request is very short or vague, suggest `/vibe-prompt`.
 
