@@ -5,6 +5,8 @@ Code that passes tests can still look average. This review is **required** after
 ## 1. Take the pictures
 Start a **fresh** build of the app and confirm the page is the current one (a heading you just wrote is on it); a server left from earlier shows old pages. Save pictures in `.shots/` (git-ignored, never committed). Stop only the server you started, by its port or process id; never kill programs by name.
 
+**Scroll the whole page slowly first** (a few steps down, then back up) so reveal-on-scroll sections have appeared; a full-page picture taken without scrolling shows them blank. Take the 1366 picture with the pointer still, then look at the first screen again for the hover and ambient effects.
+
 Run the app. For every screen take a full-page picture at **390 wide** (phone) and **1366 wide** (laptop), with whatever browser tool you have. No browser tool: say so in one line, then ask the person to send pictures, or to run one command you give them.
 
 ## 2. Open and look at every picture
