@@ -16,7 +16,9 @@ Skip any your tool already loaded.
 [rules/web.md](rules/web.md), [rules/design.md](rules/design.md), [rules/animation.md](rules/animation.md), [interface rules](.claude/skills/vibe-polish/ui-rules.md) and `docs/design/DESIGN.md`.
 
 ## First message
-Do not build or run anything by yourself. If `docs/goal.md` and `docs/progress.md` are missing, say the project isn't set up: "Type `/vibe-setup`, or tell me what you need." Otherwise say where it stands in two or three lines and offer to run on, naming where you would stop.
+**If the person's message starts with `/vibe-` or names a kit command, open that command's `.claude/skills/<name>/SKILL.md` and follow it right away.** Tools without slash commands still work this way.
+
+Otherwise do not build or run anything by yourself. If `docs/goal.md` and `docs/progress.md` are missing, say the project isn't set up: "Type `/vibe-setup`, or tell me what you need." Otherwise say where it stands in two or three lines and offer to run on, naming where you would stop.
 
 ## Commands
 A command or chain starts only when the person types it or clearly says yes. Never install a skill, package or MCP server without a yes. In a running chain, follow [rules/run.md](rules/run.md); otherwise suggest one command, say what it does, and wait.

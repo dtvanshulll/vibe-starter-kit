@@ -20,8 +20,5 @@ Then:
 4. If their AI tool doesn't read `AGENTS.md` or `CLAUDE.md`, create the file it does read with a line pointing to `AGENTS.md` (Gemini CLI: `GEMINI.md` containing `@AGENTS.md`). Check the tool's current documentation first
 5. Don't offer tools, MCP servers, skills, testing helpers or phone preview now. Each comes at its own step, when the project needs it
 
-## Optional token saver
-Mention once, in a line, with the install list: [caveman's full program](../vibe-lean/caveman-full.md) can shrink what the AI reads. Say that messages pass through it and it changes every project on the computer. Install only if the person clearly asks; "no" or silence means no.
-
 ## Always
 - Follow the shared rules in `rules/` (plain words, ask before installing, deleting, publishing, sharing or spending, no secrets in chat, never claim untested things work). When finished, continue if a chain is running ([run rules](../../../rules/run.md)); otherwise suggest the next step and wait.
