@@ -9,7 +9,8 @@ disable-model-invocation: true
 Write no code in this stage.
 
 1. Say the idea back in your own words and ask what is wrong with that.
-2. Ask **at most four** questions, together, one line each with your suggestion, only about what you still don't know and the idea really depends on: the problem, who has it, what the first version must do, what it must leave out. Skip budget and where it runs unless they change the idea.
+2. Walk through the app in your head, screen by screen or command by command, until you could write every task. Wherever the flow has a gap, ask about **what happens**: what comes after this screen or action, what a person sees when it fails or is empty, what is kept and for how long, who can see or change it, what happens to old data, what the first version leaves out.
+   Ask **at most four** of these together, the ones that would change the plan most, one line each with your suggestion. Questions must be specific to this idea, never generic (not "what is the budget?" but "when an expense has no category, should it be refused or filed as 'other'?"). Decide the rest and list it.
 3. If you can search, look for two to four similar products. Report only what you actually found.
 4. Say honestly if the idea is unclear, too big for a first version, or already solved.
 5. Write `docs/goal.md`: the idea in one sentence, who it's for, the problem, how we know it works, and what is not in the first version.

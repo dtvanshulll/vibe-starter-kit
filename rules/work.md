@@ -8,7 +8,7 @@ The person wants an AI that handles the details. **Decide these yourself**, then
 - Anything with a safe, usual answer that is easy to change later
 
 ## Questions
-Ask only what you cannot decide and what shapes the product: **what it does, for whom, rules about their work or money, what the first version leaves out, the look,** and spending, deleting or sharing. Also the stack and how to build, but each as one short "keep this?".
+Ask only what you cannot decide and what shapes the product. In the idea step, ask about **what happens next** in each flow (after a screen, on failure, when empty, what is kept), so the plan and tasks can be written whole: **what it does, for whom, rules about their work or money, what the first version leaves out, the look,** and spending, deleting or sharing. Also the stack and how to build, but each as one short "keep this?".
 
 Before asking, test every question:
 - **Is it about the idea or the people who use it?** If it is about your tools or process (document names, testing helpers, commit style, phone preview, folders, helpers), decide it yourself
