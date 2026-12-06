@@ -1,31 +1,24 @@
 ---
 name: vibe-setup
-description: First-time setup. Asks a few questions about the person and project, checks the computer, and proposes a stack, skills and MCP servers without installing anything until agreed.
+description: First-time setup. Reads the request and scans the workspace and computer without asking questions, then records what it found.
 disable-model-invocation: true
 ---
 
 # Setup
 
-Ask **at most three** questions, together in one message, only if the request doesn't already answer them:
-1. What are you making, in one sentence?
-2. Who uses it, and where (web, phone, computer, terminal)?
-3. Have you built software before (never, a little, a lot)? It sets how much you explain.
+**Ask nothing.** Work it out yourself:
+- From the request: what is being made, for whom, where it runs
+- From the workspace: scan the folder for a README, `package.json`, `requirements.txt` or similar, existing code, `docs/`, the Git history and the installed tools (Git, Node.js, Python: run their version commands)
+- Don't ask how experienced they are. Use simple words and explain a term the first time
 
-Take the rest from the idea: logins, saved data, payments and AI follow from what it does; budget is free unless a paid service is needed; the AI tool is the one running.
+Write what you understood in three lines and carry on. **Ask one question only if you still can't tell what is being made**, and give your best guess with it. If the request is very short or vague, suggest `/vibe-prompt`.
 
 Then:
-
-1. Check what is installed (Git, Node.js, Python) by running their version commands. Report what is missing; don't install it.
-2. Suggest a stack using `../vibe-stack/stacks/`.
-3. Don't offer testing or browser helpers now; that comes at testing. Offer other MCP servers from `.mcp.json.example` only where the project needs one now. Explain what each can access. On a yes, copy the chosen entries into `.mcp.json`, which Git ignores.
-4. Offer extra skills only if there is a real gap.
-5. Make sure `.gitignore` contains `.env` before any secret file exists.
-6. Write the answers to `docs/progress.md`.
-7. If their AI tool doesn't read `AGENTS.md` or `CLAUDE.md`, create the file it does read with a line pointing to `AGENTS.md` (Gemini CLI: `GEMINI.md` containing `@AGENTS.md`). Check the tool's current documentation first.
-
-## Also
-- If the answer to question 2 is short or vague, suggest `/vibe-prompt`.
-- If the app has screens, ask whether they want to try it on a phone while building. If yes, check `cloudflared --version` and explain `/vibe-preview`.
+1. Report what is missing on the computer. Don't install it
+2. Make sure `.gitignore` contains `.env` before any secret file exists
+3. Write what you found to `docs/progress.md`
+4. If their AI tool doesn't read `AGENTS.md` or `CLAUDE.md`, create the file it does read with a line pointing to `AGENTS.md` (Gemini CLI: `GEMINI.md` containing `@AGENTS.md`). Check the tool's current documentation first
+5. Don't offer tools, MCP servers, skills, testing helpers or phone preview now. Each comes at its own step, when the project needs it
 
 ## Optional token saver
 Mention once, in a line, with the install list: [caveman's full program](../vibe-lean/caveman-full.md) can shrink what the AI reads. Say that messages pass through it and it changes every project on the computer. Install only if the person clearly asks; "no" or silence means no.
