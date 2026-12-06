@@ -18,7 +18,7 @@ Before asking, test every question:
 
 Form: **one question at a time in the idea step** (as Superpowers does), **at most four together** anywhere else, the most important first. One line each, your recommendation at the end of the line. No background lectures, no summary of what you already know, no plan of your own steps. If an answer is unclear, say how you read it and carry on.
 
-**Choice questions:** when the answers can be named, check whether your AI tool has a choice question feature (clickable options, a picker, a form) and use it if it does. Claude Code has `AskUserQuestion`; for any other tool, look at the tools you were given and use the matching one (Claude Code: clickable options, up to four questions together, your pick first and marked "(Recommended)", each option with a one-line meaning). Without one, give lettered options in text. Questions that need their own words, such as why they want it, stay open with no options. Keep the whole message short: the tool shows the question, so don't repeat it in text.
+**Choice questions:** when the answers can be named, first check whether your AI tool has a choice question feature (clickable options, a picker, a form) among the tools you were given, and use it if it does. Claude Code's is `AskUserQuestion`. Put your pick first, marked "(Recommended)", give each option a one-line meaning, and ask up to four questions together. If the tool has no such feature, give lettered options in text. Questions that need their own words, such as why they want it, stay open with no options. Keep the message short: the feature shows the question, so don't repeat it in text.
 
 ## Think first
 - State assumptions. If a simpler way exists, say so, and push back when warranted
