@@ -1,6 +1,6 @@
 # Color collection: 373 schemes
 
-**Large file: search it for what you need; don't read all of it.**
+**Large file: search it for what you need; don't read all of it.** Find one: `grep -i -m5 "forest" color-collection.md`.
 
 From [tinted-theming/schemes](https://github.com/tinted-theming/schemes) (MIT). Names link to the file with all sixteen colors. Contrast is text against background, calculated from the codes; **⚠ low** means under 4.5 to 1, so pick another text color.
 

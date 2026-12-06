@@ -21,7 +21,7 @@ disable-model-invocation: true
 - For logic, follow [superpowers-test-driven-development.md](superpowers-test-driven-development.md): failing test, then code ([good tests](writing-good-tests.md))
 - When something breaks, follow [superpowers-systematic-debugging.md](superpowers-systematic-debugging.md): find the cause before fixing
 
-Both are from [Superpowers](https://github.com/obra/superpowers) by Jesse Vincent, version 7.0.2, copied unchanged under the [MIT license](superpowers-LICENSE.txt).
+Both are from [Superpowers](https://github.com/obra/superpowers) by Jesse Vincent, version 7.0.2, copied unchanged under the [MIT license](../../../licenses/superpowers-LICENSE.txt).
 
 **Where this kit differs, the kit wins:**
 - Nothing starts another skill or command by itself. Where the file says to invoke one, suggest the matching `/vibe-` command and wait

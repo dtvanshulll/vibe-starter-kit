@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 The plan is `docs/tasks.md`. Make it detailed enough that a **cheaper model that knows nothing about the project** could build any one task from it.
 
-1. **Read [superpowers-writing-plans.md](superpowers-writing-plans.md) in full, now, before writing anything.** Not optional, and not from memory. It is from [Superpowers](https://github.com/obra/superpowers) by Jesse Vincent, version 7.0.2, copied unchanged under the [MIT license](superpowers-LICENSE.txt).
+1. **Read [superpowers-writing-plans.md](superpowers-writing-plans.md) in full, now, before writing anything.** Not optional, and not from memory. It is from [Superpowers](https://github.com/obra/superpowers) by Jesse Vincent, version 7.0.2, copied unchanged under the [MIT license](../../../licenses/superpowers-LICENSE.txt).
 2. Read `docs/requirements.md` (or `PRD.md`), `docs/stack.md`, `docs/architecture.md` and `docs/structure.md`. If `structure.md` is missing, write it first (see `/vibe-docs`). If no ready-made pieces are chosen in `stack.md`, do `/vibe-pick` first.
 3. Write the plan in the shape of [the template](../vibe-docs/templates/tasks.md): header, global constraints, review focus, then a `### Task N: name` section for every task with files, interfaces and checkable steps.
 4. Order: an empty app that runs with one test, then the main feature from screen to saved data, then everything around it. Each task ends with something that can be tested on its own.

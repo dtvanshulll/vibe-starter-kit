@@ -20,7 +20,7 @@ disable-model-invocation: true
 - Use plain words
 - Supporting files mentioned but not in this folder were not copied
 
-The files in `superpowers/` come from [Superpowers](https://github.com/obra/superpowers) by Jesse Vincent, version 7.0.2, under the [MIT license](superpowers/LICENSE.txt). Their text is unchanged; each `SKILL.md` is renamed `guide.md`.
+The files in `superpowers/` come from [Superpowers](https://github.com/obra/superpowers) by Jesse Vincent, version 7.0.2, under the [MIT license](../../../licenses/superpowers-LICENSE.txt). Their text is unchanged; each `SKILL.md` is renamed `guide.md`.
 
 ## Always
 - Follow the shared rules in `rules/` (plain words, ask before installing, deleting, publishing, sharing or spending, no secrets in chat, never claim untested things work). When finished, continue if a chain is running ([run rules](../../../rules/run.md)); otherwise suggest the next step and wait.

@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # Choose the tools
 
-1. If `docs/stack.md` already exists, show it in two lines, ask "keep or change?" once, and stop here if they keep it. Otherwise read `docs/goal.md` and `docs/requirements.md`. Ask only for what is missing: platform, logins, saved data, payments, AI, budget, what the person already knows.
+1. If `docs/stack.md` already exists, show it in two lines, ask "keep or change?" once, and stop here if they keep it. Otherwise read `docs/goal.md` and `docs/requirements.md`. Ask only for what is missing **and would change the choice**; take the rest from the idea.
 2. Open [stacks/README.md](stacks/README.md), then only the one or two matching files.
 3. Recommend one stack and one alternative in plain words. Say why, for this person.
 4. Check current official docs for setup commands, versions and pricing. If you can't, say the information may be out of date.

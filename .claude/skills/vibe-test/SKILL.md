@@ -36,7 +36,7 @@ If `docs/design/design-lock.json` exists, run the [color check](../vibe-design/c
 
 ## Before saying it works
 
-Follow [superpowers-verification.md](superpowers-verification.md): run the proof, read the output, then claim it. It is from [Superpowers](https://github.com/obra/superpowers) by Jesse Vincent, version 7.0.2, copied unchanged under the [MIT license](superpowers-LICENSE.txt).
+Follow [superpowers-verification.md](superpowers-verification.md): run the proof, read the output, then claim it. It is from [Superpowers](https://github.com/obra/superpowers) by Jesse Vincent, version 7.0.2, copied unchanged under the [MIT license](../../../licenses/superpowers-LICENSE.txt).
 
 ## Default parts
 Check each screen against the six questions in [screen patterns](../vibe-polish/screen-patterns.md).

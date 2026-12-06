@@ -6,15 +6,12 @@ disable-model-invocation: true
 
 # Setup
 
-Ask only what the documents don't already answer, **together in one message**, each with choices and your suggestion:
+Ask **at most three** questions, together in one message, only if the request doesn't already answer them:
+1. What are you making, in one sentence?
+2. Who uses it, and where (web, phone, computer, terminal)?
+3. Have you built software before (never, a little, a lot)? It sets how much you explain.
 
-1. Have you built software before? (never / a little / a lot)
-2. What are you making, in one sentence?
-3. Who uses it, and on what? (web, phone, computer, terminal, browser add-on)
-4. Does it need logins, saved information, payments or AI?
-5. Do you already prefer any language or tool?
-6. What can you spend per month?
-7. Which AI tool are you using?
+Take the rest from the idea: logins, saved data, payments and AI follow from what it does; budget is free unless a paid service is needed; the AI tool is the one running.
 
 Then:
 

@@ -9,7 +9,7 @@ disable-model-invocation: true
 Write no code in this stage.
 
 1. Say the idea back in your own words and ask what is wrong with that.
-2. Ask, together in one message and each with your suggestion, only about what you still don't know: what problem, who has it, what they do today, what the first version must do, what it must not do, budget, and where it should run.
+2. Ask **at most four** questions, together, one line each with your suggestion, only about what you still don't know and the idea really depends on: the problem, who has it, what the first version must do, what it must leave out. Skip budget and where it runs unless they change the idea.
 3. If you can search, look for two to four similar products. Report only what you actually found.
 4. Say honestly if the idea is unclear, too big for a first version, or already solved.
 5. Write `docs/goal.md`: the idea in one sentence, who it's for, the problem, how we know it works, and what is not in the first version.

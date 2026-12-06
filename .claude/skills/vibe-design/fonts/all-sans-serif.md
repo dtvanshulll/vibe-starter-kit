@@ -1,6 +1,6 @@
 # All sans-serif fonts (732)
 
-Name · weights · license · other scripts. **Search this file; don't read all of it.** From the [Fontsource](https://fontsource.org/) list on 2026-12-05.
+Name · weights · license · other scripts. **Search this file; don't read all of it.** Find one: `grep -i "rounded\|nunito" all-sans-serif.md`. From the [Fontsource](https://fontsource.org/) list on 2026-12-05.
 
 - 42dot Sans · 300-800 variable · OFL-1.1 · korean
 - ABeeZee · 400 · OFL-1.1

@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # Short message in, clear plan out
 
-Read [superpowers-brainstorming.md](superpowers-brainstorming.md) and follow how it talks with the person: look first, move the work forward, ask only what changes the result, one question at a time, lay out two or three approaches, and build nothing before approval. It is from [Superpowers](https://github.com/obra/superpowers) by Jesse Vincent, version 7.0.2, copied unchanged under the [MIT license](superpowers-LICENSE.txt).
+Read [superpowers-brainstorming.md](superpowers-brainstorming.md) and follow how it talks with the person: look first, move the work forward, ask only what changes the result, one question at a time, lay out two or three approaches, and build nothing before approval. It is from [Superpowers](https://github.com/obra/superpowers) by Jesse Vincent, version 7.0.2, copied unchanged under the [MIT license](../../../licenses/superpowers-LICENSE.txt).
 
 **Where this kit differs, the kit wins:**
 - Nothing starts another skill or command by itself. Where the file says to invoke one, suggest the matching `/vibe-` command and wait

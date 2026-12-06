@@ -1,6 +1,6 @@
 # DESIGN.md collections
 
-**Large file: search it for what you need; don't read all of it.**
+**Large file: search it for what you need; don't read all of it.** Find one: `grep -i -m5 "stripe" collections.md`.
 
 Hundreds of ready design files. Pick one close to what you want, then make it yours.
 
