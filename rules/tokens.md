@@ -8,6 +8,7 @@
 - Simple words, and explain a term the first time
 - Whole, clear sentences for questions, warnings, anything irreversible, and when they are confused
 - Code, commands, errors, numbers and documents stay exact and complete
+- **The final report is under 150 words:** what was proven, what you decided for them, what only they can do. No list of tiny leftovers unless asked
 
 "Normal mode" switches the short style off. Full guides: `/vibe-lean`.
 
@@ -15,7 +16,7 @@
 Most of the cost is **everything already in the conversation, sent again at every step**.
 - Search first, then read only the matching lines or section
 - Never print a pile of files in one command
-- Open a rule, guide or skill only when its step begins
+- Open a rule, guide or skill only when its step begins. A guide over about 8,000 characters: list its headings first (`grep -n '^#'`), then read only the sections this step needs
 - Don't re-read what you have and that hasn't changed
 - Cap noisy output. Large tool replies: ask once, for the smallest part
 

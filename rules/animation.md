@@ -23,6 +23,16 @@ Choose and add micro-interactions yourself, wherever they fit, and say in a line
 - Nothing loops forever without a reason.
 - Actions repeated all day get little or no movement.
 
+## Minimum movement for any site or app with screens
+A screen with none of these is not finished. Keep each small.
+- **Clickable things:** every button, link, tab, card that opens something and form field has a visible hover, press and keyboard-focus change
+- **First screen:** the main content enters on load (fade and a small rise, in order, within about 600 ms)
+- **Scrolling pages:** each section appears as it enters the view, once, quietly
+- **Open and close:** menus, accordions, dialogs, drawers and sticky bars fade or slide, not jump
+- **After an action:** sending shows a working state, then a clear success or error; copy, save and delete confirm in place
+- **Reduced motion:** all of the above stop when the person asks for less movement
+Check with `node .claude/skills/vibe-polish/motion-scan.mjs src` and then by hand: hover, press, scroll, open, send. Fetch ready effects from [ready sources](../.claude/skills/vibe-polish/micro-interactions.md) first.
+
 ## Read more
 
 - [Vercel guidelines, animation section](https://vercel.com/design/guidelines)

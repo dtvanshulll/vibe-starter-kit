@@ -8,6 +8,8 @@ disable-model-invocation: true
 
 Look, don't touch. Change no code during the audit.
 
+**Start from what is already proven:** read the newest `docs/testing/*-report.md`. Don't repeat those checks; cite them, and spend the audit on what they did not cover.
+
 If a deeper check is wanted, suggest one skill from [audits](https://github.com/dtvanshulll/vibe-coding-handbook/blob/main/resources/guides/audits.md). Don't install it without a yes.
 
 Check, citing file and line for every finding:
@@ -33,11 +35,11 @@ Scanners and safety skills: [quality.md](../vibe-pick/quality.md).
 ## Does the project follow its own rules?
 Go through each of these and give a table: rule, followed or not, proof (file and line).
 
-1. Every rule in `CLAUDE.md`, `AGENTS.md` and `rules/`
+1. Every rule in `CLAUDE.md`, `AGENTS.md` and `rules/`, starting with `rules/security.md`: one row for each rule that applies
 2. `docs/design/DESIGN.md`: colors, fonts, text sizes, spacing, shapes, components, words. Run the [color check](../vibe-design/color-lock.md)
 3. **One place for shared values:** colors, text sizes, spacing, corner shapes, button and input sizes. List every raw value or one-off size, and every piece copied instead of shared
 4. Documents match the code: `docs/structure.md` against real files, and no outdated or contradicting lines in `docs/progress.md`
-5. Screens against [signs of generic design](../vibe-design/design-rules/unslop/signs.md)
+5. **Design:** open the newest `docs/design/review-*.md`. None, or older than the last screen change: do the [screenshot review](../vibe-polish/screenshot-review.md) now and report what it finds (reading code is not a review). Also run `motion-scan.mjs` and report it
 
 Suggest fixes in order of how much they will hurt later. Report color problems; never recolor. If the same mistake keeps showing up, suggest one line for `CLAUDE.md` using the [guide](../vibe-docs/claude-md-guide.md).
 

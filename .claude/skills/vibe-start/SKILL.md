@@ -16,7 +16,7 @@ Order: **setup → prompt → idea → stack → docs → design → pick → pl
 
 1. Read `docs/progress.md` if it exists.
 2. Check each step's gate against the real files, in order. The first gate that fails is where the project is.
-3. In one line say where it will start and stop (see [run rules](../../../rules/run.md)). Ask once: "Run on from here?"
+3. In one line say where it will start and stop (see [run rules](../../../rules/run.md)). Typing `/vibe-start` is the yes: begin at once
 4. On a yes, follow each step's `../vibe-<step>/SKILL.md` and keep going.
 5. When a gate passes, update `docs/progress.md`, report briefly and start the next step. If they prefer step by step, wait after each one.
 

@@ -10,7 +10,7 @@ For a new project, build the plan from the matching type in [test plans](https:/
 
 1. Read `docs/testing/plan.md`. Run the project's test command. Paste the real result.
 2. Try: the normal case, empty input, wrong input, very long input, double click, slow or no internet, logged out, and one user reaching another user's data. Skip what can't apply and say so.
-3. For a screen, open it and use it. If you can't, give the person exact steps and wait for what they saw.
+3. For a screen, open it and use it: **click every button, link, tab, menu and form** (including sending a form) and list anything that did nothing, looked wrong or had no movement. If you can't, give the person exact steps and wait for what they saw.
 4. For each bug: write how to reproduce it, add a failing test, find the cause, fix it, run all tests again.
 5. Never weaken or delete a test to make it pass.
 

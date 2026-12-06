@@ -12,7 +12,7 @@ disable-model-invocation: true
 4. Write the test or check first where you can, then the code.
 5. Change nothing unrelated. Put new ideas under "Later" in `docs/tasks.md`.
 6. Run it. Show the real output.
-7. Save with one commit and a clear message, if the person uses Git and allows it.
+7. Do steps 8 and 9 first, then save **one commit with the task and its documents** and a clear message, if the person uses Git and allows it. No separate "docs" commit.
 8. Update `docs/structure.md` for every file or folder added, renamed, moved or deleted, and for changed main functions, in the same commit ([rules](../../../rules/structure.md)).
 9. Tick the task and update `docs/progress.md`: rewrite what changed and delete lines that are no longer true.
 
@@ -36,6 +36,7 @@ After a task that touches money, logins or personal details, suggest `/vibe-revi
 **Gate:** the task's "done when" is shown to be true. Then suggest `/vibe-test`.
 
 ## While building screens
+- A screen task is done only after the [screenshot review](../vibe-polish/screenshot-review.md) at phone and laptop width, and the movement minimum in [movement rules](../../../rules/animation.md)
 - Follow [the interface rules](../vibe-polish/ui-rules.md). When a screen needs a piece, say which one and why, with its preview code and repo link from [patterns](../vibe-polish/patterns.md), for example: "Use T3 (undo toast) here". Wait for the choice if it isn't settled yet.
 - Before writing a web screen piece, offer to look up the current way with [modern-code.md](../vibe-test/modern-code.md).
 - Once the app runs, mention `/vibe-preview` to try it on a phone.

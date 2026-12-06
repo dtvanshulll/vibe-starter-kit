@@ -1,21 +1,20 @@
 ---
 name: vibe-polish
-description: Reviews screens for missing loading, empty, error, toast, tooltip and animation pieces, suggests which to use with preview and repo links, and adds the ones the person picks.
+description: Makes screens feel finished and look designed. Takes pictures at phone and laptop width, reviews them against the design rules, checks movement, and fixes what it finds.
 disable-model-invocation: true
 ---
 
 # Make it feel finished
 
-1. Read [ui-rules.md](ui-rules.md), `docs/design/DESIGN.md` and `docs/words.md` if present.
-2. Picture each screen and run the six questions in [screen-patterns.md](screen-patterns.md). List the screens. For each, note what is missing: loading, empty, error, success, hints, confirmations, motion, wording.
-3. Report as a table: screen, what's missing, suggested piece (code like `T3`), why.
-4. For each suggestion give the person two ways to see it: the code in [assets/preview.html](assets/preview.html) (they open the file in a browser) and the repo or demo link from [patterns.md](patterns.md).
-5. **Add micro-interactions and small animations directly** ([animation rules](../../../rules/animation.md)). Ask only about larger pieces or anything that needs a paid item or a new install. Add one shared version of each and reuse it everywhere. Never two toast systems.
-6. Check each in the running app: slow network, empty data, a forced failure, keyboard only, phone width.
+1. Read [ui-rules.md](ui-rules.md), `docs/design/DESIGN.md`, `docs/design/screens.md` and `docs/words.md` if present.
+2. **Screenshot review (required):** follow [screenshot-review.md](screenshot-review.md). It takes pictures at 390 and 1366 wide, checks them against the generic-design signs and Hallmark's checklist, and writes `docs/design/review-YYYY-MM-DD.md`. Fix, shoot again, up to three rounds.
+3. **Movement (required):** run `node .claude/skills/vibe-polish/motion-scan.mjs src` and meet the minimum in [movement rules](../../../rules/animation.md). Add micro-interactions yourself ([micro-interactions](micro-interactions.md)); ask only about paid items or new installs. One shared version of each, reused everywhere. Never two toast systems.
+4. Picture each screen and run the six questions in [screen-patterns.md](screen-patterns.md) and the two passes in [slop-checks.md](slop-checks.md). Note what is missing: loading, empty, error, success, hints, confirmations, wording. Suggest pieces with code from [patterns.md](patterns.md) and [assets/preview.html](assets/preview.html).
+5. Check each in the running app: slow network, empty data, a forced failure, keyboard only, phone width.
 
-**Gate:** the screens pass the list at the end of ui-rules.md.
+Locked colors stay as they are; see [color lock](../vibe-design/color-lock.md).
 
-Locked colors stay as they are; see [color lock](../vibe-design/color-lock.md). Check [micro-interactions](micro-interactions.md) on copy, save, delete and switches. Run the two passes in [slop-checks.md](slop-checks.md). Check screens against [signs of generic design](../vibe-design/design-rules/unslop/signs.md).
+**Gate:** `docs/design/review-*.md` exists with every defect fixed, the movement scan has nothing left to fix, and the screens pass the list at the end of ui-rules.md.
 
 ## Always
 - Follow the shared rules in `rules/` (plain words, ask before installing, deleting, publishing, sharing or spending, no secrets in chat, never claim untested things work). When finished, continue if a chain is running ([run rules](../../../rules/run.md)); otherwise suggest the next step and wait.
