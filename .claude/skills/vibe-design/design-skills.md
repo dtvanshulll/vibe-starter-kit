@@ -2,7 +2,7 @@
 
 A **skill** is a set of instructions your AI follows. Install one or two, not all: they disagree with each other, loudly.
 
-Ask the person before installing. Read the `SKILL.md` first.
+Ask the person before installing. Read the `SKILL.md` first. **None of them may change the locked color tokens** ([rule](color-lock.md)); run the color check after every use. Their own checks miss glitches in real parts (an arrow outside its box, library text in an error), so they never replace [component-states.md](../vibe-polish/component-states.md).
 
 | Skill | Good for | Install | Heads-up |
 |---|---|---|---|

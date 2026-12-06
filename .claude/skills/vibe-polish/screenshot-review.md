@@ -24,8 +24,11 @@ Answer in this order:
 9. **Web guidelines:** go through [Vercel's web interface guidelines](web-interface-guidelines.md) (keyboard, forms, focus, animation, layout, content, performance) and list every rule broken. Then measure with [web-vitals.md](web-vitals.md)
 10. **Details:** cut-off tags, overlapping text, tiny tap targets (under 44 px on a phone), unreadable contrast, placeholder pictures that look broken instead of intended
 
+## 2b. Parts, states and errors (required)
+Follow [component-states.md](component-states.md): open every kind of part in every state, run [component-check.js](component-check.js) in each, send every form empty and with wrong values, and read the screen. Then read the **dev server output and the browser console** for each page and fix every warning and error. Add a row for each to the review.
+
 ## 3. Write the review
-Save `docs/design/review-YYYY-MM-DD-N.md` (N counts reviews that day). Every row cites the picture file it came from, and "not looked at" is a failing row, not a pass: a table of screen, width, defect and fix. Say "none" only after you looked at each picture. Include the result of [motion-check.js](motion-check.js) (see [movement rules](../../../rules/animation.md)).
+Save `docs/design/review-YYYY-MM-DD-N.md` (N counts reviews that day). Every row cites the picture file it came from, and "not looked at" is a failing row, not a pass: a table of screen, width, defect and fix. Say "none" only after you looked at each picture. Include the results of [component-check.js](component-check.js), the empty-form test, the terminal and console reading, and [motion-check.js](motion-check.js) (see [movement rules](../../../rules/animation.md)).
 
 ## 4. Fix, shoot again, look again
 Fix the defects, take the pictures again and repeat, up to three rounds. Defects left after round three go in the review file and in your message to the person; ask what to do. Name the file `review-YYYY-MM-DD-N.md` (N counts reviews that day). Locked colors never change; fix with layout, type, spacing, imagery and motion.

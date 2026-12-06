@@ -10,6 +10,9 @@
 - Each page has its own title and description, link-preview tags (Open Graph) and a favicon.
 - A page has a header, a main area and a footer; a business page has its name, address and hours as structured data (`LocalBusiness`) and a skip-to-content link.
 - A field that fails is marked `aria-invalid` and tied to its message.
+- **Every sentence a person reads is written by us.** Never show text that came from a library, validator, database, server or browser (`Too small: expected string to have >=1 characters`, `invalid_type`, `undefined`, a status code, a stack line). Turn each failure into our own sentence that says what to do (`Enter your name`). Where a schema library is used, give every rule its own message in the schema, or map error codes to sentences in one place.
+- **Prove it by trying to break it:** send every form empty, then with wrong values, and read what appears on the screen. Do the same to every API route with a bad body and read the reply. Both must show only our sentences.
+- **The terminal and the browser console must be clean.** Read the dev server output and the browser console on every page. Fix each warning and error (hydration mismatch, wrong project root, deprecated option, missing key, failed request). A warning you cannot fix goes in `docs/log.md` with the reason. "It still runs" is not a reason.
 
 ## Parts most apps need
 A general guide, no need to ask. Add each **where the screen has that situation**; a simple landing page needs few. Say in a line what you left out. Keyboard focus and reduced motion always apply.

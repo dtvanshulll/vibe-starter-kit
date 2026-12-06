@@ -24,6 +24,10 @@ Check, citing file and line for every finding:
 - **Speed:** measured, not guessed.
 - **Documents:** anything in `docs/` that no longer matches the code.
 
+**Backend and data (required if there is a server, form or database):** run the probes in [backend-probes.md](backend-probes.md) against the running app and report each reply. Reading the route code is not enough.
+
+**Parts and states (required if there are screens):** run [component-check.js](../vibe-polish/component-check.js) in every state ([component-states.md](../vibe-polish/component-states.md)), send every form empty and wrong, and read the terminal and console. Report each glitch found.
+
 Write `docs/audits/YYYY-MM-DD-audit.md` (a new file each time): each finding with how serious (must fix, should fix, nice to have), where, why it matters, and the fix. List what you could not check. Then ask which to fix, and fix one at a time.
 
 This is a first look, not a professional security test. Say that in the report.
@@ -36,7 +40,7 @@ Scanners and safety skills: [quality.md](../vibe-pick/quality.md).
 Go through each of these and give a table: rule, followed or not, proof (file and line).
 
 1. Every rule in `CLAUDE.md`, `AGENTS.md` and `rules/`, starting with `rules/security.md`: one row for each rule that applies
-2. `docs/design/DESIGN.md`: colors, fonts, text sizes, spacing, shapes, components, words. Run the [color check](../vibe-design/color-lock.md)
+2. `docs/design/DESIGN.md` (including after any outside design skill ran): colors, fonts, text sizes, spacing, shapes, components, words. Run the [color check](../vibe-design/color-lock.md)
 3. **One place for shared values:** colors, text sizes, spacing, corner shapes, button and input sizes. List every raw value or one-off size, and every piece copied instead of shared
 4. Documents match the code: `docs/structure.md` against real files, and no outdated or contradicting lines in `docs/progress.md`
 5. **Design:** open the newest `docs/design/review-*.md`. None, or older than the last screen change: do the [screenshot review](../vibe-polish/screenshot-review.md) now and report what it finds (reading code is not a review). Check the screens against [the web guidelines](../vibe-polish/web-interface-guidelines.md) and report Lighthouse scores ([web-vitals.md](../vibe-polish/web-vitals.md)). Also run [motion-check.js](../vibe-polish/motion-check.js) in the open page and report its result. A missing review file is a failed design item
@@ -44,7 +48,7 @@ Go through each of these and give a table: rule, followed or not, proof (file an
 Suggest fixes in order of how much they will hurt later. Report color problems; never recolor. If the same mistake keeps showing up, suggest one line for `CLAUDE.md` using the [guide](../vibe-docs/claude-md-guide.md).
 
 ## Is the order of importance right?
-Audit every screen with the table in [visual hierarchy](../vibe-polish/visual-hierarchy.md), including text levels and buttons. Use installed design skills as a second opinion.
+Audit every screen with the table in [visual hierarchy](../vibe-polish/visual-hierarchy.md), including text levels and buttons. Use installed design skills (impeccable, hallmark, taste, unslop and the like) as a second opinion, **review only**, with the line "Do not change the color tokens". Then run the [color check](../vibe-design/color-lock.md); a changed token is a must-fix. These skills do not see glitches in real parts: that is the job of the parts check above.
 
 ## Does it feel like real software?
 Picture each screen and answer the six questions in [screen patterns](../vibe-polish/screen-patterns.md). Report each weak spot with a suggested fix. Then run the two passes in [slop checks](../vibe-polish/slop-checks.md), judging by the kind of site.

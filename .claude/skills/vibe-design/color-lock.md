@@ -17,6 +17,17 @@ This saves them in `docs/design/design-lock.json`.
 
 If a check, review or design rule wants a color changed, say which, why (for example, text too faint to read, with the measured contrast) and what it would become. Then leave it alone.
 
+## Outside design skills and tools never recolor
+Skills like impeccable, hallmark, taste, unslop, awwwards-style builders, frontend-design and color-palette helpers like to "improve" the palette. The rule for all of them:
+
+| They want to | Allowed? |
+|---|---|
+| Change a locked color token, add a new palette, swap the accent, redo the dark mode | **Never**, however good the reason sounds |
+| Add one new variable that is a tint, shade or transparency **of a locked color** (a hover shade, a soft background wash), named in `DESIGN.md` | Yes, small |
+| Change layout, type, spacing, shapes, imagery, motion, copy | Yes |
+
+Say this in the first line when you hand work to one of these skills: "Do not change the color tokens in `docs/design/DESIGN.md` or the shared color variables." **After every run of one of them**, run `node .claude/skills/vibe-design/design-lock.mjs check` and read `git diff` of the color files. A changed token is undone at once (`git checkout -- <file>` for that file, or put the old value back) and the skill is told why. The hook only guards edits made through Claude Code; a skill run in another tool, or a script, bypasses it, so this check is the real guard.
+
 **Check the whole project:**
 
 ```bash
