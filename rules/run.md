@@ -18,7 +18,7 @@ After each step: three to five lines on what you did and decided, update `docs/p
 
 Small animations are never a reason to stop: apply them.
 
-**Your own documents are not a stop.** After the goal, requirements, structure and design documents are written, show a short summary (five lines) and carry on. The person can say "change X" at any time; silence is a yes. Stopping with "waiting for your ok" after a document is wrong inside a chain.
+**The backend plan is told, not asked:** write `docs/backend.md`, say it in a few plain sentences (who gets in and out, what protects it, what you chose) and carry on; the person can change anything. **Your own documents are not a stop.** After the goal, requirements, structure and design documents are written, show a short summary (five lines) and carry on. The person can say "change X" at any time; silence is a yes. Stopping with "waiting for your ok" after a document is wrong inside a chain.
 
 **Missing accounts, keys or the person's own setup** (a database, an email service): build and test everything else, mark those parts "not verified" in the report, and put the exact steps for the person in the final message. They are a reason to pause the live check, not the chain. After the build the chain goes on to polish, test and audit without waiting.
 

@@ -13,6 +13,7 @@ Templates are in `templates/` next to this file.
    - `goal.md`: what and why
    - `requirements.md`: what the first version must do, each item testable
    - `stack.md`: tools chosen, why, cost, and an alternative
+   - `backend.md` (from [templates/backend.md](templates/backend.md)): the server in plain words, who gets in and out, the security measures, how it is organised, and every choice made without asking. Write it from the idea and requirements, **do not ask questions**; show the person a short plain-language summary and say "tell me what feels off". Skip when there is no server
    - `architecture.md`: folders, saved information, who may see it. How it **looks** is `docs/design/DESIGN.md`; never create a second design file
    - `structure.md`: the folder layout that suits **this** project, and what every file does. Start from the "Folders" part of the matching [stack page](../vibe-stack/stacks/README.md), keep only what this project needs, say why, name one alternative and get a yes. In a project that already has code, map what is there instead of rearranging it
    - `testing/plan.md` (from `templates/testing-plan.md`): how we know it works

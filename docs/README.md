@@ -8,6 +8,7 @@ Everything written about your project lives here. The AI reads these before work
 | `requirements.md`, `PRD.md` | What it must do |
 | `stack.md` | Tools and commands |
 | `architecture.md` | How it is built |
+| `backend.md` | The server in plain words: who gets in and out, security, organisation |
 | `design/DESIGN.md` | How it looks |
 | `structure.md` | Which file holds which code |
 | `tasks.md` | Work to do |
