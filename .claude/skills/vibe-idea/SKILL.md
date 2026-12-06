@@ -1,6 +1,6 @@
 ---
 name: vibe-idea
-description: Understands a project idea before any code the way Superpowers brainstorming does: one specific question at a time about what happens next, then writes docs/goal.md.
+description: Understands a project idea before any code, the way Superpowers brainstorming does, asking one specific question at a time about what happens next, then writes docs/goal.md.
 disable-model-invocation: true
 ---
 
