@@ -26,7 +26,7 @@ Plan with [visual hierarchy](../vibe-polish/visual-hierarchy.md): a specific ref
 Before drawing screens, rank the main journeys and set spacing with [space and focus](../vibe-polish/space-and-focus.md).
 
 ## See the screens first
-For a project with screens, once the colors are locked, offer to preview the screens before building. Options, from the lightest: **CodePen** (its connector builds a real HTML preview you can open; free tier limits not verified, see [previews.md](previews.md)), **Penpot** ([penpot.md](penpot.md), a drawing board), or no tool, where `docs/design/screens.md` and the demo page are the preview. Say what each needs, let the person pick. A no is fine.
+For a project with screens, once the colors are locked, offer to preview the screens before building. Options, from the lightest: **CodePen** (builds a Pen, but its full-page preview link is Pro-only: see [previews.md](previews.md)), **Penpot** ([penpot.md](penpot.md), a drawing board), or no tool, where `docs/design/screens.md` and the demo page are the preview. Say what each needs, let the person pick. A no is fine.
 
 ## Rules to design by
 [Design rules](design-rules/README.md) (generic-design signs, strict checks, type rules). Read the one the job needs.

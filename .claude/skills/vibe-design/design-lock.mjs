@@ -94,7 +94,7 @@ function complete() {
   need("motion", ["state-change", "surface-enter", "surface-exit"]);
   need("components", ["button-primary", "button-primary-hover", "button-primary-pressed", "button-primary-focus", "button-primary-disabled", "button-secondary", "button-ghost", "input", "input-focus", "input-error", "list-item", "list-item-hover", "chip-success", "chip-warning", "chip-danger", "checkbox", "checkbox-checked", "tooltip", "toast", "skeleton", "dialog", "banner"]);
   for (const name of ["rounded", "spacing"]) if (!groups[name]?.length) missing.push(`${name}: no values`);
-  for (const title of ["Overview", "Colors", "Typography", "Layout", "Elevation & Depth", "Shapes", "Motion & Micro-interaction", "Voice & Content Strategy", "Components", "Do's and Don'ts"]) {
+  for (const title of ["Overview", "Colors", "Typography", "Layout", "Elevation & Depth", "Shapes", "Motion & Micro-interaction", "Voice & Content Strategy", "Components", "Background and icons", "Do's and Don'ts"]) {
     if (!markdown.includes(`\n## ${title}`)) missing.push(`section: ${title}`);
   }
   console.log(`Missing from DESIGN.md: ${missing.length}${missing.map(item => "\n  " + item).join("")}`);

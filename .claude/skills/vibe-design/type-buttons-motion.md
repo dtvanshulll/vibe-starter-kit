@@ -11,7 +11,7 @@ Do not invent option rows. Take the values from, in this order:
 Show the result on [parts.html](assets/parts.html) (text, buttons in every state, a field with an error), say why in a line each, and ask once: "Keep these, or change any?" Touch screens: buttons at least 44px. Skeletons, tooltips, toasts and empty screens need no question ([the list](../../../rules/web.md)).
 
 ## 4. Fonts (always shown, never skipped)
-Run [font-choosing.md](font-choosing.md): **three pairings that are far apart in character** (for example a serif display, a rounded grotesk, a sharp condensed face), each with a display font, a body font and, where numbers or times matter, a mono. Show them with this project's real words. Inter, Roboto, Arial or the system font as the **only** font is not a choice; use one only as a body font next to a display font with character, and only if the person picks it. A pairing taken from a previous project is not allowed. Say the **text hierarchy** in `DESIGN.md`: display, headline, title, label, body, caption, each with size, weight and where it is used.
+Run [font-choosing.md](font-choosing.md): **three pairings that are far apart in character** (for example a serif display, a rounded grotesk, a sharp condensed face), each with a display font, a body font and, where numbers or times matter, a mono. Show them with this project's real words. Inter, Roboto, Arial or the system font as the **only** font is not a choice; use one only as a body font next to a display font with character, and only if the person picks it. Do not offer a pairing that appears twice in your three. Say the **text hierarchy** in `DESIGN.md`: display, headline, title, label, body, caption, each with size, weight and where it is used.
 
 ## 5. Icons (always chosen, then used)
 Follow "Choose for each project" in [icons.md](icons.md): one set, fetched not drawn. A site with a feature list, contact details, prices or steps uses icons there; text-only lists are a failure of the review. Record the set in a "Background and icons" section of the text part of `DESIGN.md`.
@@ -25,7 +25,7 @@ A flat single colour page reads as dead. Pick one and write it in the same "Back
 | **Shapes** | Large soft blobs, rings or diagonal cuts behind the first screen and between sections, partly off the edge |
 | **Dark and lit** | Dark base with one or two glows or lines of the accent colour, light cards on top |
 
-Build it with [backgrounds.md](backgrounds.md) (plain CSS first, then ready animated ones). Whatever is picked, the background has a slow ambient movement (drift, shimmer, or a glow that follows the pointer) that stops under reduced motion. Locked colors stay; tints and gradients are made from them.
+Build it with [backgrounds.md](backgrounds.md) (catalog search first, plain CSS only if nothing fits). Whatever is picked, the background has a slow ambient movement (drift, shimmer, or a glow that follows the pointer) that stops under reduced motion. Locked colors stay; tints and gradients are made from them.
 
 ## 7. Color roles
 Write which color does which job: primary action, secondary action, text, quiet text, surfaces, lines, success, warning, danger, each button state (hover, pressed, focus, disabled). One accent does the action jobs only.

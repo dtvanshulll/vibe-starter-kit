@@ -25,10 +25,10 @@ Answer in this order:
 10. **Details:** cut-off tags, overlapping text, tiny tap targets (under 44 px on a phone), unreadable contrast, placeholder pictures that look broken instead of intended
 
 ## 3. Write the review
-Save `docs/design/review-YYYY-MM-DD.md`: a table of screen, width, defect and fix. Say "none" only after you looked at each picture. Include the result of [motion-check.js](motion-check.js) (see [movement rules](../../../rules/animation.md)).
+Save `docs/design/review-YYYY-MM-DD-N.md` (N counts reviews that day). Every row cites the picture file it came from, and "not looked at" is a failing row, not a pass: a table of screen, width, defect and fix. Say "none" only after you looked at each picture. Include the result of [motion-check.js](motion-check.js) (see [movement rules](../../../rules/animation.md)).
 
 ## 4. Fix, shoot again, look again
-Fix the defects, take the pictures again and repeat, up to three rounds. Locked colors never change; fix with layout, type, spacing, imagery and motion.
+Fix the defects, take the pictures again and repeat, up to three rounds. Defects left after round three go in the review file and in your message to the person; ask what to do. Name the file `review-YYYY-MM-DD-N.md` (N counts reviews that day). Locked colors never change; fix with layout, type, spacing, imagery and motion.
 
 ## 5. Show the person
 Show the final phone and laptop pictures and the list of what was fixed.

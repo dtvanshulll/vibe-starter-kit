@@ -13,7 +13,7 @@ npx shadcn@4.24.1 view @react-bits/Aurora-TS-TW     # read the code before addin
 npx shadcn@4.24.1 add @react-bits/Aurora-TS-TW      # copy it into the project
 ```
 
-The ending of a React Bits name picks the language and styling (`TS-TW` = TypeScript and Tailwind). It needs the one-time `npx shadcn@4.24.1 init` and a `components.json` first. With the `shadcn` MCP server on ([.mcp.json.example](../../../.mcp.json.example)) the same search happens inside the AI; without it, run the commands. **Either way, search before writing any visible part.**
+The ending of a React Bits name picks the language and styling (`TS-TW` = TypeScript and Tailwind). It needs the one-time `npx shadcn@4.24.1 init` and a `components.json` first. With the `shadcn` MCP server on ([.mcp.json.example](../../../.mcp.json.example)) the same search happens inside the AI; without it, run the commands. **Either way, search before writing any visible part.** The catalogs above are React and Tailwind. For plain HTML, Vue, Svelte or similar, use [transitions.dev](../vibe-polish/micro-interactions.md) and the plain CSS in [backgrounds](../vibe-design/backgrounds.md), or the framework's own registry (`shadcn-vue`, `shadcn-svelte` below).
 
 ## Fetch before you write
 A ready part costs a few words to fetch. Writing the same date picker by hand costs thousands of tokens, then more to fix it.

@@ -279,6 +279,9 @@ Rows and tables don't animate. Nothing loops except a loading indicator. With re
 - **Empty list:** what belongs here, and one button
 - **Icons:** one set, one size and line weight
 
+## Background and icons
+The chosen background (surfaces down the page, gradient stops, pattern, ambient movement and its timing) and the icon set (name, size, stroke), as agreed with the person.
+
 ## Do's and Don'ts
 - Do keep one main action per screen
 - Do label every input

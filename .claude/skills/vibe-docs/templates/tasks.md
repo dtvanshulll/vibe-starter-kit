@@ -6,6 +6,10 @@
 **Requirements:** `requirements.md` or `PRD.md`
 **How to build:** here, or with helpers (the person's choice)
 
+## Ready parts
+| Part | Source | Add command | License |
+|---|---|---|---|
+
 ## Rules for every task
 One line each, with exact values copied from the documents: versions, limits, names, wording, safety rules.
 

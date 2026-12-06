@@ -16,7 +16,8 @@ Made from the locked colors, so nothing new to approve.
 .dots { background-image: radial-gradient(color-mix(in srgb, var(--text) 14%, transparent) 1px, transparent 1px); background-size: 22px 22px; }
 
 /* slow drift: move a big blurred shape; stop it for reduced motion */
-.blob { position:absolute; filter: blur(60px); animation: drift 22s ease-in-out infinite alternate; }
+/* the parent needs overflow:hidden so the blob never makes the page scroll sideways */
+.blob { position:absolute; pointer-events:none; filter: blur(60px); animation: drift 22s ease-in-out infinite alternate; }
 @keyframes drift { to { transform: translate(6%, -4%) scale(1.12); } }
 @media (prefers-reduced-motion: reduce) { .blob { animation: none; } }
 ```

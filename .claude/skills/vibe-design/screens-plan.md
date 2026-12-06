@@ -15,7 +15,7 @@ For **each screen** (one short block each):
 | **Background** | The surfaces down the page and the ambient effect behind the first screen, from the "Background and icons" section of `DESIGN.md` |
 | **Movement** | At least **five named effects** (see "A page that responds to the person" in [movement rules](../../../rules/animation.md)), each with the element, the trigger and the timing: on load, on scroll, hover and press of buttons, cards and rows, open and close, form sent. Not "subtle animations" |
 
-**Vary the first screen.** Pick its idea from different families each time and never repeat the last project's: split with a product or place card, huge type over a picture, a bento grid of facts, a marquee or ticker band, a diagonal or shaped cut, a dark stage with a glow, a big number or counter, an editorial layout with a pull quote. Say which family you chose and why.
+**Vary the first screen.** Pick its idea from a different family than the other options you showed, and read `docs/log.md` for ones already used here: split with a product or place card, huge type over a picture, a bento grid of facts, a marquee or ticker band, a diagonal or shaped cut, a dark stage with a glow, a big number or counter, an editorial layout with a pull quote. Say which family you chose and why.
 
 Also write **the words**: real headlines and button text for the first screen, in the voice of the site.
 
