@@ -16,7 +16,7 @@ Before asking, test every question:
 - **Do the request or the documents already answer it?** Then don't ask
 - **Could the person even know?** If not, decide
 
-Form: **at most four questions** per message, the most important first. One line each, your recommendation at the end of the line. No background lectures, no summary of what you already know, no plan of your own steps. If an answer is unclear, say how you read it and carry on.
+Form: **one question at a time in the idea step** (as Superpowers does), **at most four together** anywhere else, the most important first. One line each, your recommendation at the end of the line. No background lectures, no summary of what you already know, no plan of your own steps. If an answer is unclear, say how you read it and carry on.
 
 ## Think first
 - State assumptions. If a simpler way exists, say so, and push back when warranted

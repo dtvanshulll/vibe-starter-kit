@@ -1,19 +1,23 @@
 ---
 name: vibe-idea
-description: Understands a project idea before any code by asking only what is still unknown, then writes docs/goal.md.
+description: Understands a project idea before any code the way Superpowers brainstorming does: one specific question at a time about what happens next, then writes docs/goal.md.
 disable-model-invocation: true
 ---
 
 # Stage 1: understand the idea
 
-Write no code in this stage.
+Write no code in this stage. **Talk to the person the way [Superpowers brainstorming](../vibe-prompt/superpowers-brainstorming.md) does, and read that file first** (MIT, by Jesse Vincent; same kit rules as in [/vibe-prompt](../vibe-prompt/SKILL.md)).
 
-1. Say the idea back in your own words and ask what is wrong with that.
-2. Walk through the app in your head, screen by screen or command by command, until you could write every task. Wherever the flow has a gap, ask about **what happens**: what comes after this screen or action, what a person sees when it fails or is empty, what is kept and for how long, who can see or change it, what happens to old data, what the first version leaves out.
-   Ask **at most four** of these together, the ones that would change the plan most, one line each with your suggestion. Questions must be specific to this idea, never generic (not "what is the budget?" but "when an expense has no category, should it be refused or filed as 'other'?"). Decide the rest and list it.
-3. If you can search, look for two to four similar products. Report only what you actually found.
-4. Say honestly if the idea is unclear, too big for a first version, or already solved.
-5. Write `docs/goal.md`: the idea in one sentence, who it's for, the problem, how we know it works, and what is not in the first version.
+How it works here:
+1. **Look first.** Scan the workspace and the request. Never ask what they already answer
+2. **First message (about 150 words):** say the idea back in your own words, add anything you found that changes it (a conflict, a cheaper way, something already solved), and ask the one open question that matters most: why they want it, or what a person does when they open it. No example answers on that one
+3. **Then one question at a time**, each built on their last answer and specific to this idea. Walk the flow screen by screen or command by command and ask what happens at each gap: after this action, on failure, when empty, what is kept, who sees it, what the first version leaves out. About four questions is normal; stop as soon as you could write every task. Decide small things yourself and list them
+4. **Play back in chunks** of 150 to 250 words as each part becomes clear: only what they said counts as theirs, what you filled in is marked as your proposal with the reason. End each chunk with "what's wrong or missing?"
+5. If the way to build it matters, give two or three approaches with the trade-off and your pick. If they talk only about results, choose and say so in a line
+6. If they only said "just guess", propose something concrete
+7. If similar products exist and you can search, report only what you found
+8. Say honestly if the idea is unclear, too big for a first version, or already solved
+9. Write `docs/goal.md`: the idea in one sentence, who it's for, the problem, how we know it works, the flows with what happens at each step, and what is not in the first version
 
 **Gate:** the person has read `docs/goal.md` and agreed with it.
 
