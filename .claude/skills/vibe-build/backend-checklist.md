@@ -23,7 +23,7 @@ Read this when a task adds a route, a table, a login, a form that saves, a payme
 | Fetching a link the person gave | Block private addresses and non-web schemes before the request |
 | Secrets | Only in server environment variables; `.env` ignored; `.env.example` with placeholders |
 | Logs | Log what happened, who and why, with an id per request; never log passwords, tokens or card data; errors in full only in logs |
-| Headers and CORS | One place sets the security headers on every reply, including the API; an allow-list for origins, never `*` with cookies; hide `X-Powered-By` |
+| Headers and CORS | One place sets the security headers on every reply, including the API; an allow-list for origins, never `*` with cookies; hide `X-Powered-By`. A strict script policy breaks the dev server (React's dev tools use `eval`): allow `'unsafe-eval'` only when `NODE_ENV` is development, never in production |
 | Dependencies | Exact versions, lock file, `npm audit` clean or each item explained |
 
 ## Tests the task needs before it is done
