@@ -16,7 +16,7 @@ Read this when a task adds a route, a table, a login, a form that saves, a payme
 | Output | Return only the fields the screen needs; our sentences for errors; the same shape every time; the right status code (400, 401, 403, 404, 405, 409, 429) |
 | Login | Use the platform's or a standard library's login; never build your own tokens or password storage; limit failed tries; cookies `httpOnly`, `secure`, `sameSite` |
 | Access | Check "who are you" first, then "is this yours" on every route that takes an id. Prefer `/me/orders` over `/users/123/orders`. Use random ids (UUID), not counting numbers |
-| Database | Row Level Security or an equivalent on every table, deny by default; parameterized queries only; the service key stays on the server |
+| Database | Run a schema file as a whole with the database's own script runner; never cut it into statements by splitting on `;` (a comment or a string with a semicolon breaks it). Row Level Security or an equivalent on every table, deny by default; parameterized queries only; the service key stays on the server |
 | Money and events | Verify signatures on webhooks, store processed event ids, handle failed and cancelled events too |
 | Time and retries | Network calls have a timeout; the request answers fast and slow work goes to a background job; a retry never creates a second row (idempotency key or unique rule) |
 | Files | Check the real type, rename to a random name, store away from the app, limit the size |
